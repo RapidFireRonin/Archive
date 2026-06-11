@@ -1,0 +1,15 @@
+{
+  "start": {
+    "text": "You find yourself in a dark room with two doors. Which door do you take?",
+    "options": ["Left", "Right"]
+  },
+  "Left": {
+    "text": "You enter a room filled with treasure. Congratulations, you win!",
+    "options": []
+  },
+  "Right": {
+    "text": "You fall into a pit and die. Game over.",
+    "options": []
+  }
+}
+

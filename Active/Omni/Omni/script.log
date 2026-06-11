@@ -1,0 +1,23 @@
+2025-03-10 02:18:28,629 - WARNING - Script is not running with admin privileges. Please re-run the script as an administrator.
+2025-03-10 02:18:28,630 - INFO - Starting crawl for URL: https://en.wikipedia.org/wiki/Indiana_Jones
+2025-03-10 02:18:38,981 - INFO - Crawling completed.
+2025-03-10 02:18:38,981 - INFO - Found wife information in page content.
+2025-03-10 02:18:38,981 - INFO - Starting Excel COM application.
+2025-03-10 02:18:39,906 - INFO - Excel file saved as: C:\Users\Garrett\Desktop\EXCELL\IndianaJones.xlsx
+2025-03-10 02:18:39,907 - INFO - Verified: Excel file was successfully created.
+2025-03-10 02:19:04,380 - WARNING - Script is not running with admin privileges. Please run this script as an administrator for full functionality.
+2025-03-10 02:19:04,381 - INFO - Starting crawl for URL: https://en.wikipedia.org/wiki/Indiana_Jones
+2025-03-10 02:19:09,202 - INFO - Crawling completed.
+2025-03-10 02:19:09,202 - INFO - Found wife information in the page content.
+2025-03-10 02:19:09,202 - INFO - Starting Excel COM application.
+2025-03-10 02:19:17,450 - INFO - Excel file saved successfully at: C:\Users\Garrett\Desktop\EXCELL\IndianaJones.xlsx
+2025-03-10 02:19:17,450 - INFO - Verified: Excel file was created.
+2025-03-10 02:19:41,247 - WARNING - Script is not running with admin privileges. Please re-run this script as an administrator.
+2025-03-10 02:19:41,247 - INFO - Starting crawl for URL: https://en.wikipedia.org/wiki/Indiana_Jones
+2025-03-10 02:19:45,432 - INFO - Crawling completed.
+2025-03-10 02:19:45,432 - INFO - Starting Excel COM application.
+2025-03-10 02:19:51,602 - INFO - Excel file saved successfully at: C:\Users\Garrett\Desktop\EXCELL\IndianaJones.xlsx
+2025-03-10 02:19:51,602 - INFO - Verified: Excel file was successfully created.
+2025-03-10 02:21:08,121 - INFO - Starting crawl for URL: https://en.wikipedia.org/wiki/Indiana_Jones
+2025-03-10 02:21:19,635 - INFO - Crawling completed.
+2025-03-10 02:21:19,635 - INFO - Found wife information: Marion Ravenwood

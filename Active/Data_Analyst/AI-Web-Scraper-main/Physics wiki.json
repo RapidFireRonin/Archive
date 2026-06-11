@@ -1,0 +1,1 @@
+{"name": "Physics wiki", "steps": [["click_left", "Google search bar"], ["type", "wikipedia"], ["keyboard", "enter"], ["wait", "3"], ["click_left", "\"Wikipedia\" link"], ["click_left", "wikipedia search bar"], ["type", "Physics"], ["keyboard", "enter"], ["get", "summarize results"]]}

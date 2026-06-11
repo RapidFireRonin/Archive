@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persona/Archetype Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function updateContent(id, value) {
+            document.getElementById(id).textContent = value;
+        }
+    </script>
+</head>
+<body class="bg-gray-100 p-4">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold mb-4">Persona/Archetype</h1>
+        <div class="grid grid-cols-3 gap-4">
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Information</h2>
+                <textarea class="w-full mb-2 p-1 border" placeholder="Background" oninput="updateContent('background', this.value)"></textarea>
+                <input class="w-full mb-2 p-1 border" placeholder="Demographics" oninput="updateContent('demographics', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Identifier 1" oninput="updateContent('identifier1', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Identifier 2" oninput="updateContent('identifier2', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Identifier 3" oninput="updateContent('identifier3', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Quote 1" oninput="updateContent('quote1', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Quote 2" oninput="updateContent('quote2', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Influencers" oninput="updateContent('influencers', this.value)">
+                <input class="w-full mb-2 p-1 border" placeholder="Favorite apps" oninput="updateContent('favoriteApps', this.value)">
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Pains</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Pains" oninput="updateContent('pains', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Gains</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Gains" oninput="updateContent('gains', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Touchpoints and channels</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Touchpoints and channels" oninput="updateContent('touchpoints', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Customer Jobs</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Customer Jobs" oninput="updateContent('customerJobs', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Elevator Pitch</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Elevator Pitch" oninput="updateContent('elevatorPitch', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Common objections</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Common objections" oninput="updateContent('commonObjections', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">What can we do?</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="What can we do?" oninput="updateContent('whatCanWeDo', this.value)"></textarea>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold mb-2">Purchase process and timing</h2>
+                <textarea class="w-full h-40 p-1 border" placeholder="Purchase process and timing" oninput="updateContent('purchaseProcess', this.value)"></textarea>
+            </div>
+        </div>
+        <div class="mt-8">
+            <h2 class="text-xl font-bold mb-4">Generated Content</h2>
+            <div id="output" class="bg-white p-4 rounded shadow">
+                <p><strong>Background:</strong> <span id="background"></span></p>
+                <p><strong>Demographics:</strong> <span id="demographics"></span></p>
+                <p><strong>Identifiers:</strong> <span id="identifier1"></span>, <span id="identifier2"></span>, <span id="identifier3"></span></p>
+                <p><strong>Quotes:</strong> "<span id="quote1"></span>", "<span id="quote2"></span>"</p>
+                <p><strong>Influencers:</strong> <span id="influencers"></span></p>
+                <p><strong>Favorite Apps:</strong> <span id="favoriteApps"></span></p>
+                <p><strong>Pains:</strong> <span id="pains"></span></p>
+                <p><strong>Gains:</strong> <span id="gains"></span></p>
+                <p><strong>Touchpoints and Channels:</strong> <span id="touchpoints"></span></p>
+                <p><strong>Customer Jobs:</strong> <span id="customerJobs"></span></p>
+                <p><strong>Elevator Pitch:</strong> <span id="elevatorPitch"></span></p>
+                <p><strong>Common Objections:</strong> <span id="commonObjections"></span></p>
+                <p><strong>What Can We Do?:</strong> <span id="whatCanWeDo"></span></p>
+                <p><strong>Purchase Process and Timing:</strong> <span id="purchaseProcess"></span></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+    

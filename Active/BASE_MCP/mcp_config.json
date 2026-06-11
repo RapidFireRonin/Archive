@@ -1,0 +1,9 @@
+{
+  "_comment": "Template: under 'mcpServers', add a new entry '\"<name>\"': { 'command': 'python', 'args': ['-m', 'mcp_server_<name>'] }",
+  "mcpServers": {
+    "fetch": {
+      "command": "python",
+      "args": ["-m", "mcp_server_fetch"]
+    }
+  }
+}

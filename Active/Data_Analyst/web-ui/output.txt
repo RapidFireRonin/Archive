@@ -1,0 +1,190 @@
+[
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<https:/docs.crawl4ai.com/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../..>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/quickstart/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../..>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/installation/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/docker-deploymeny/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/quickstart/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/blog/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<https:/github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/simple-crawling/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/crawler-result/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/browser-crawler-config/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/markdown-generation/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/fit-markdown/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/page-interaction/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/content-selection/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/cache-modes/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/local-files/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/core/link-media/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../advanced-features/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../file-downloading/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../lazy-loading/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../hooks-auth/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../proxy-security/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../session-management/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../multi-url-crawling/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../crawl-dispatcher/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<../ssl-certificate/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/extraction/no-llm-strategies/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/extraction/llm-strategies/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/extraction/clustring-strategies/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/extraction/chunking/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/async-webcrawler/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/arun/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/arun_many/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/parameters/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/crawl-result/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/api/strategies/>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#preserve-your-identity-with-crawl4ai>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#1-managed-browsers-your-digital-identity-solution>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#3-using-managed-browsers-in-crawl4ai>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#4-magic-mode-simplified-automation>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#5-comparing-managed-browsers-vs-magic-mode>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<#6-summary>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<http:/www.mkdocs.org>",
+        "error": false
+    },
+    {
+        "link": "https://docs.crawl4ai.com/advanced/identity-based-crawling/<https:/github.com/ntno/mkdocs-terminal>",
+        "error": false
+    }
+]

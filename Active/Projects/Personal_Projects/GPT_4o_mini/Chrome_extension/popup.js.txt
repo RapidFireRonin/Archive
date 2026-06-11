@@ -1,0 +1,22 @@
+document.getElementById("trigger-webhook").addEventListener("click", function() {
+  const webhookUrl = "https://hook.us1.make.com/qmvw5ooln4uewr8i2lhvsgtn13cnciaw"; // Your Make.com Webhook URL
+
+  fetch(webhookUrl, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ message: "Webhook triggered from Chrome extension!" })
+  })
+  .then(response => {
+    if (response.ok) {
+      alert("Webhook triggered successfully!");
+    } else {
+      alert("Failed to trigger webhook. Status: " + response.status);
+    }
+  })
+  .catch(error => {
+    console.error("Error triggering webhook:", error);
+    alert("Failed to trigger webhook. Check the console for errors.");
+  });
+});

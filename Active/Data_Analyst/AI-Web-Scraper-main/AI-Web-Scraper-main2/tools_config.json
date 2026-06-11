@@ -1,0 +1,14 @@
+[
+  {
+    "name": "",
+    "active": false,
+    "tool_mode": "pre-registered",
+    "tool_type": "PyAutoGUI Command"
+  },
+  {
+    "name": "CommandPromptTool",
+    "active": true,
+    "tool_mode": "custom",
+    "script": "import time\nimport pyautogui\n\nclass CustomTool:\n    \"\"\"\n    A tool that uses pyautogui to open the Windows command prompt\n    and sequentially input commands.\n    \n    The run() method expects a task string containing newline\u2011separated commands.\n    \"\"\"\n    def __init__(self):\n        # You can set up default commands here if desired.\n        self.default_commands = []\n\n    def run(self, task: str) -> str:\n        # If a task is provided, split it into individual commands.\n        if task.strip():\n            commands = [cmd.strip() for cmd in task.splitlines() if cmd.strip()]\n        else:\n            commands = self.default_commands\n\n        if not commands:\n            return \"No commands provided.\"\n\n        # --- Open the Command Prompt (assumes Windows) ---\n        pyautogui.hotkey('win', 'r')  # Open the Run dialog.\n        time.sleep(1)  # Wait a moment for the dialog to appear.\n        pyautogui.write('cmd')\n        pyautogui.press('enter')\n        time.sleep(1)  # Wait for the command prompt to open.\n\n        # --- Sequentially input each command ---\n        for command in commands:\n            pyautogui.write(command)\n            pyautogui.press('enter')\n            time.sleep(1)  # Adjust this delay if needed for command execution.\n\n        return f\"Executed commands: {', '.join(commands)}\"\n"
+  }
+]

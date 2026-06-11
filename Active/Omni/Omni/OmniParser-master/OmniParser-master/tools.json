@@ -1,0 +1,32 @@
+{
+    "execute_com_function": {
+        "type": "function",
+        "name": "execute_com_function",
+        "description": "Executes a method on a Windows COM interface using PyWin32.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "prog_id": {
+                    "type": "string",
+                    "description": "The programmatic ID of the COM object (e.g., 'Excel.Application')."
+                },
+                "method": {
+                    "type": "string",
+                    "description": "The method name to call on the COM object."
+                },
+                "params": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "A list of parameters for the method."
+                }
+            },
+            "required": [
+                "prog_id",
+                "method"
+            ],
+            "additionalProperties": false
+        }
+    }
+}

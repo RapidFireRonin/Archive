@@ -1,0 +1,31 @@
+File: hotkey_launcher.py
+Processed: 2026-04-11 16:56:05.605800
+
+### Summary
+This script acts as a background "daemon" for Windows that listens for a global hotkey (`Shift+F9`) to toggle the execution of a secondary script (`agent_ui.py`). It manages the lifecycle of the UI process, ensuring it is launched when triggered and terminated when toggled off.
+
+### Key Functionalities
+*   **Process Management:** Uses `subprocess.Popen` to launch the UI script and maintains a reference to the process object to allow for clean termination.
+*   **Global Hotkey:** Uses the `keyboard` library to intercept key presses globally, even when the launcher is not in focus.
+*   **Platform Handling:** Includes `CREATE_NO_WINDOW` flags for Windows to prevent a console window from spawning every time the UI is launched.
+
+### Potential Issues
+1.  **Zombie Process Risk:** If `agent_ui.py` fails to shut down gracefully upon `terminate()` (e.g., if it is stuck in a blocking operation or waiting on a GUI event loop), the UI might hang in the background, preventing the launcher from re-spawning it. Using `kill()` or a timeout-based `wait()` would be more robust.
+2.  **Resource Leaks:** If the UI script creates sub-processes or thread-based background tasks, `terminate()` might leave child processes orphaned.
+3.  **Privilege Requirements:** The `keyboard` library requires **Administrator privileges** on Windows to hook global keyboard events. If run as a standard user, the script will likely fail silently or crash.
+4.  **No Error Handling for UI Launch:** There is no `try/except` block around `subprocess.Popen`. If `agent_ui.py` has a syntax error or a missing dependency, the launcher will simply fail to open the window without notifying the user.
+5.  **Environment Reliance:** It uses `sys.executable`, which assumes the `agent_ui.py` script is compatible with the exact same Python environment as the launcher. If the user accidentally runs the launcher via a different virtual environment, the UI script may fail due to missing dependencies.
+
+### Recommendation
+Add a check to verify that the script is running with elevated (admin) privileges at startup:
+```python
+import ctypes
+def is_admin():
+    try:
+        return ctypes.windll.shell32.IsUserAnAdmin()
+    except:
+        return False
+
+if not is_admin():
+    sys.exit("❌ This script requires Administrator privileges to hook keys.")
+```

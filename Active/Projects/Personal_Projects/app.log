@@ -1,0 +1,19 @@
+httpx - DEBUG - load_ssl_context verify=True cert=None trust_env=True http2=False
+httpx - DEBUG - load_verify_locations cafile='C:\\Users\\Garrett\\Desktop\\Projects\\Personal_Projects\\claude-env\\Lib\\site-packages\\certifi\\cacert.pem'
+anthropic._base_client - DEBUG - Request options: {'method': 'post', 'url': '/v1/messages', 'timeout': 600, 'files': None, 'json_data': {'max_tokens': 4096, 'messages': [{'role': 'user', 'content': 'create folder'}], 'model': 'claude-3-haiku-20240307', 'system': 'Execute tasks using keyboard hotkeys only using hte keyboard python module. No other text output.', 'temperature': 0.5}}
+httpcore.connection - DEBUG - connect_tcp.started host='api.anthropic.com' port=443 local_address=None timeout=600 socket_options=None
+httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000226D3F27D10>
+httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000226D3E2F2F0> server_hostname='api.anthropic.com' timeout=600
+httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000226D3F27CD0>
+httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+httpcore.http11 - DEBUG - send_request_headers.complete
+httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+httpcore.http11 - DEBUG - send_request_body.complete
+httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 04 May 2024 19:08:43 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'anthropic-ratelimit-requests-limit', b'50'), (b'anthropic-ratelimit-requests-remaining', b'47'), (b'anthropic-ratelimit-requests-reset', b'2024-05-04T19:09:03Z'), (b'anthropic-ratelimit-tokens-limit', b'50000'), (b'anthropic-ratelimit-tokens-remaining', b'50000'), (b'anthropic-ratelimit-tokens-reset', b'2024-05-04T19:09:03Z'), (b'request-id', b'req_01HrBFWsnUmRwc8QeGYFWYWi'), (b'x-cloud-trace-context', b'5bddc718b4f3d99df25e98291d063119'), (b'via', b'1.1 google'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'CF-RAY', b'87eac7edb90576f4-SEA'), (b'Content-Encoding', b'gzip')])
+httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+httpcore.http11 - DEBUG - receive_response_body.complete
+httpcore.http11 - DEBUG - response_closed.started
+httpcore.http11 - DEBUG - response_closed.complete
+anthropic._base_client - DEBUG - HTTP Request: POST https://api.anthropic.com/v1/messages "200 OK"

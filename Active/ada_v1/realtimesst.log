@@ -1,0 +1,29 @@
+2025-04-23 18:54:39.531 - RealTimeSTT: realtimestt - INFO - Starting RealTimeSTT
+2025-04-23 18:54:39.538 - RealTimeSTT: realtimestt - INFO - Initializing audio recording (creating pyAudio input stream, sample rate: 16000 buffer size: 512
+2025-04-23 18:54:39.543 - RealTimeSTT: realtimestt - INFO - Initializing WebRTC voice with Sensitivity 3
+2025-04-23 18:54:39.543 - RealTimeSTT: realtimestt - DEBUG - WebRTC VAD voice activity detection engine initialized successfully
+2025-04-23 18:56:02.030 - RealTimeSTT: realtimestt - DEBUG - Silero VAD voice activity detection engine initialized successfully
+2025-04-23 18:56:02.031 - RealTimeSTT: realtimestt - DEBUG - Starting realtime worker
+2025-04-23 18:56:02.031 - RealTimeSTT: realtimestt - DEBUG - Waiting for main transcription model to start
+2025-04-23 18:56:02.031 - RealTimeSTT: realtimestt - WARNING - Audio queue size exceeds latency limit. Current size: 2309. Discarding old audio chunks.
+2025-04-23 19:50:08.094 - RealTimeSTT: realtimestt - DEBUG - Main transcription model ready
+2025-04-23 19:50:08.094 - RealTimeSTT: realtimestt - DEBUG - RealtimeSTT initialization completed successfully
+2025-04-23 19:50:08.623 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-04-23 19:50:08.623 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-04-23 19:50:08.623 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-04-23 20:02:03.116 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 0
+2025-04-23 20:02:03.116 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'inactive'
+2025-04-23 20:02:26.259 - RealTimeSTT: realtimestt - INFO - Starting RealTimeSTT
+2025-04-23 20:02:26.263 - RealTimeSTT: realtimestt - INFO - Initializing audio recording (creating pyAudio input stream, sample rate: 16000 buffer size: 512
+2025-04-23 20:02:26.267 - RealTimeSTT: realtimestt - INFO - Initializing WebRTC voice with Sensitivity 3
+2025-04-23 20:02:26.267 - RealTimeSTT: realtimestt - DEBUG - WebRTC VAD voice activity detection engine initialized successfully
+2025-04-23 20:02:30.609 - RealTimeSTT: realtimestt - DEBUG - Silero VAD voice activity detection engine initialized successfully
+2025-04-23 20:02:30.609 - RealTimeSTT: realtimestt - DEBUG - Starting realtime worker
+2025-04-23 20:02:30.609 - RealTimeSTT: realtimestt - DEBUG - Waiting for main transcription model to start
+2025-04-23 20:02:57.936 - RealTimeSTT: realtimestt - DEBUG - Main transcription model ready
+2025-04-23 20:02:57.938 - RealTimeSTT: realtimestt - DEBUG - RealtimeSTT initialization completed successfully
+2025-04-23 20:02:58.077 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-04-23 20:02:58.077 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-04-23 20:02:58.077 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-04-23 20:07:37.470 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 0
+2025-04-23 20:07:37.470 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'inactive'

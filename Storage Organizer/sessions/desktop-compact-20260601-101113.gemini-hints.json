@@ -1,0 +1,8 @@
+{
+  "suggestions": [
+    {
+      "path": "%DESKTOP%",
+      "state": "do-not-touch",
+      "confidence": 0.95,
+      "reason": "Desktop root directory containing active system shortcuts, scripts, and library structures.",
+      "note": "Preserve

@@ -1,0 +1,1 @@
+"IF DB_ID(N'TestDB') IS NULL\nBEGIN\n  CREATE DATABASE TestDB;\nEND\nGO\n\nUSE TestDB;\nIF OBJECT_ID(N'Persons', N'U') IS NULL\nBEGIN\n  CREATE TABLE Persons (\n    PersonID int,\n    LastName varchar(255),\n    FirstName varchar(255)\n  );\nEND\nGO"  

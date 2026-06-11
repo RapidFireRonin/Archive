@@ -1,0 +1,177 @@
+{
+  "master_tool_list": [
+    {
+      "name": "click_mouse",
+      "description": "Performs a left mouse click.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "code": "def click_mouse() -> str:\n    \"\"\"Performs a left mouse click.\"\"\"\n    try: _mouse.click(Button.left, 1); return json.dumps({\"status\": \"success\"})\n    except Exception as e: return json.dumps({\"status\": \"error\", \"error\": str(e)})\n"
+    },
+    {
+      "name": "display_plot",
+      "description": "Displays a saved plot image in a new, non-blocking window.\nThis launches a separate, isolated process to show the plot, which is safe and will not\nfreeze the main application. The plot file is automatically deleted after the window is closed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "filepath": {
+            "type": "string",
+            "description": "The path to the plot image file (e.g., 'my_plot.png')."
+          }
+        },
+        "required": [
+          "filepath"
+        ]
+      },
+      "code": "def display_plot(filepath: str) -> str:\n    \"\"\"\n    Displays a saved plot image in a new, non-blocking window.\n    This launches a separate, isolated process to show the plot, which is safe and will not\n    freeze the main application. The plot file is automatically deleted after the window is closed.\n\n    Args:\n        filepath (str): The path to the plot image file (e.g., 'my_plot.png').\n\n    Returns:\n        str: A JSON string indicating if the plot viewer was launched.\n    \"\"\"\n    full_filepath = os.path.abspath(os.path.join(_current_working_directory, filepath))\n    if not os.path.exists(full_filepath):\n        return json.dumps({\"status\": \"error\", \"error\": f\"Plot file not found at: {full_filepath}\"})\n\n    # This code will be executed in a completely separate Python process.\n    # It's safe to use blocking plt.show() here.\n    viewer_code = f\"\"\"\nimport matplotlib.pyplot as plt\nimport matplotlib.image as mpimg\nimport os\nimport sys\n\n# The filepath is passed in from the parent process\nfilepath = r'{full_filepath}'\n\ntry:\n    if os.path.exists(filepath):\n        img = mpimg.imread(filepath)\n        fig, ax = plt.subplots()\n        ax.imshow(img)\n        ax.axis('off')\n        # This blocks the new process, but not our main application.\n        plt.show()\nfinally:\n    # This code runs after the user closes the plot window.\n    if os.path.exists(filepath):\n        try:\n            os.remove(filepath)\n        except Exception:\n            # Ignore cleanup errors if the file is locked, etc.\n            pass\n\"\"\"\n    try:\n        # Popen starts a new process and immediately returns, not blocking.\n        # We pass the code directly to the Python interpreter using the -c flag.\n        subprocess.Popen([sys.executable, \"-c\", viewer_code])\n        return json.dumps({\"status\": \"success\", \"data\": f\"Plot viewer launched for {filepath}.\"})\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": f\"Failed to launch plot viewer: {e}\"})\n"
+    },
+    {
+      "name": "execute_system_command",
+      "description": "Executes one command in a stateful shell.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "command": {
+            "type": "string",
+            "description": "Parameter 'command'"
+          }
+        },
+        "required": [
+          "command"
+        ]
+      },
+      "code": "def execute_system_command(command: str) -> str:\n    \"\"\"Executes one command in a stateful shell.\"\"\"\n    global _current_working_directory\n    if not command: return json.dumps({\"status\": \"error\", \"error\": \"Command cannot be empty.\", \"cwd\": _current_working_directory})\n    try: args = shlex.split(command)\n    except ValueError as e: return json.dumps({\"status\": \"error\", \"error\": f\"Invalid command syntax: {e}\", \"cwd\": _current_working_directory})\n    if args[0] == 'cd':\n        if len(args) > 1:\n            try:\n                target_dir = os.path.expandvars(args[1])\n                new_path = os.path.abspath(os.path.join(_current_working_directory, target_dir))\n                if os.path.isdir(new_path):\n                    _current_working_directory = new_path\n                    return json.dumps({\"status\": \"success\", \"output\": f\"Changed directory to: {_current_working_directory}\", \"cwd\": _current_working_directory})\n                else: return json.dumps({\"status\": \"error\", \"error\": f\"Directory not found: {new_path}\", \"cwd\": _current_working_directory})\n            except Exception as e: return json.dumps({\"status\": \"error\", \"error\": str(e), \"cwd\": _current_working_directory})\n        else: return json.dumps({\"status\": \"success\", \"output\": f\"Current directory is: {_current_working_directory}\", \"cwd\": _current_working_directory})\n    try:\n        result = subprocess.run(command, shell=True, cwd=_current_working_directory, capture_output=True, text=True, encoding='utf-8', errors='replace')\n        return json.dumps({\"status\": \"success\", \"output\": result.stdout, \"error\": result.stderr, \"cwd\": _current_working_directory})\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": f\"Failed to execute command: {str(e)}\", \"cwd\": _current_working_directory})\n"
+    },
+    {
+      "name": "get_current_datetime",
+      "description": "Returns the current date and time in a structured JSON format.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "code": "def get_current_datetime() -> str:\n    \"\"\"Returns the current date and time in a structured JSON format.\"\"\"\n    try:\n        now = datetime.datetime.now()\n        formatted_datetime = now.strftime(\"%Y-%m-%d %H:%M:%S\")\n        return json.dumps({ \"status\": \"success\", \"data\": { \"full_datetime\": formatted_datetime, \"year\": now.year, \"month\": now.month, \"day\": now.day, \"hour\": now.hour, \"minute\": now.minute } })\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": str(e)})\n"
+    },
+    {
+      "name": "get_current_system_state",
+      "description": "Checks active window title and directory contents.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "code": "def get_current_system_state() -> str:\n    \"\"\"Checks active window title and directory contents.\"\"\"\n    state = {\"active_window_title\": None, \"directory_contents\": None, \"current_working_directory\": _current_working_directory}\n    try:\n        if platform.system() == \"Windows\":\n            hwnd = win32gui.GetForegroundWindow()\n            state[\"active_window_title\"] = win32gui.GetWindowText(hwnd)\n        state[\"directory_contents\"] = os.listdir(_current_working_directory)\n        return json.dumps({\"status\": \"success\", \"data\": state})\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": str(e), \"data\": state})\n"
+    },
+    {
+      "name": "install_and_run_script",
+      "description": "Installs dependencies and runs a Python script.\nCRITICAL: For plotting, the script MUST save the plot to a file (e.g., `plt.savefig('plot.png')`)\nand then print the filename. The AI must then use the `display_plot` tool to show it.\nDO NOT use `plt.show()` inside this tool.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "dependencies": {
+            "type": "string",
+            "description": "Space-separated package names (e.g., \"matplotlib numpy\")."
+          },
+          "script_code": {
+            "type": "string",
+            "description": "The Python code to execute."
+          }
+        },
+        "required": [
+          "dependencies",
+          "script_code"
+        ]
+      },
+      "code": "def install_and_run_script(dependencies: str, script_code: str) -> str:\n    \"\"\"\n    Installs dependencies and runs a Python script.\n    CRITICAL: For plotting, the script MUST save the plot to a file (e.g., `plt.savefig('plot.png')`)\n    and then print the filename. The AI must then use the `display_plot` tool to show it.\n    DO NOT use `plt.show()` inside this tool.\n\n    Args:\n        dependencies (str): Space-separated package names (e.g., \"matplotlib numpy\").\n        script_code (str): The Python code to execute.\n\n    Returns:\n        str: A JSON object with the output of the script.\n    \"\"\"\n    # This implementation is unchanged and works perfectly with the new display_plot tool.\n    runner_script = f\"\"\"\nimport sys, subprocess, os\nPIP_COMMAND = [sys.executable, \"-m\", \"pip\", \"install\"]\ndependencies = {dependencies.split()!r}\nif dependencies:\n    print(\"--- Installing dependencies... ---\")\n    proc = subprocess.run(PIP_COMMAND + dependencies, capture_output=True, text=True, encoding='utf-8', errors='replace')\n    print(proc.stdout)\n    print(proc.stderr, file=sys.stderr)\n    if proc.returncode != 0:\n        print(\"--- Dependency installation failed. ---\", file=sys.stderr)\n        sys.exit(1)\nelse:\n    print(\"--- No dependencies to install. ---\")\nprint(\"\\\\n--- Executing script... ---\")\nuser_script_code = {script_code!r}\ntry:\n    os.chdir({_current_working_directory!r})\n    exec(user_script_code, {{'__name__': '__main__'}})\n    print(\"\\\\n--- Script execution finished successfully. ---\")\nexcept Exception as e:\n    import traceback\n    print(f\"--- An error occurred during script execution: {{e}} ---\", file=sys.stderr)\n    traceback.print_exc(file=sys.stderr)\n    sys.exit(1)\n\"\"\"\n    script_path = \"_temp_runner_script.py\"\n    try:\n        with open(script_path, \"w\", encoding=\"utf-8\") as f: f.write(runner_script)\n        process = subprocess.run([sys.executable, script_path], capture_output=True, text=True, encoding='utf-8', errors='replace')\n        status = \"success\" if process.returncode == 0 else \"error\"\n        return json.dumps({\n            \"status\": status,\n            \"data\": { \"combined_output\": process.stdout, \"error_output\": process.stderr, \"exit_code\": process.returncode }\n        })\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": f\"Failed to launch script runner: {str(e)}\"})\n    finally:\n        if os.path.exists(script_path): os.remove(script_path)\n"
+    },
+    {
+      "name": "press_key",
+      "description": "Presses a special key like 'enter', 'esc', 'tab'.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key_name": {
+            "type": "string",
+            "description": "Parameter 'key_name'"
+          }
+        },
+        "required": [
+          "key_name"
+        ]
+      },
+      "code": "def press_key(key_name: str) -> str:\n    \"\"\"Presses a special key like 'enter', 'esc', 'tab'.\"\"\"\n    try: key = getattr(Key, key_name.lower()); _keyboard.press(key); _keyboard.release(key); return json.dumps({\"status\": \"success\"})\n    except Exception as e: return json.dumps({\"status\": \"error\", \"error\": f\"Invalid key: '{key_name}'\"})\n"
+    },
+    {
+      "name": "run_browser_agent_task",
+      "description": "Launches an autonomous web browsing agent for complex tasks.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "task_description": {
+            "type": "string",
+            "description": "Parameter 'task_description'"
+          }
+        },
+        "required": [
+          "task_description"
+        ]
+      },
+      "code": "def run_browser_agent_task(task_description: str) -> str:\n    \"\"\"Launches an autonomous web browsing agent for complex tasks.\"\"\"\n    agent_script_code = f\"\"\"\nimport asyncio, os\nfrom dotenv import load_dotenv\nload_dotenv()\nif not os.getenv(\"OPENAI_API_KEY\"): print(\"FATAL ERROR: OPENAI_API_KEY is not set.\")\nelse:\n    from browser_use import Agent\n    from browser_use.llm import ChatOpenAI\n    async def main():\n        agent = Agent(task=\"{task_description}\", llm=ChatOpenAI(model=\"gpt-4o\", temperature=0.0))\n        await agent.run()\n    if __name__ == \"__main__\": asyncio.run(main())\n\"\"\"\n    script_path = \"_temp_browser_agent.py\"\n    try:\n        with open(script_path, \"w\", encoding=\"utf-8\") as f: f.write(agent_script_code)\n        result = subprocess.run([sys.executable, script_path], capture_output=True, text=True, encoding='utf-8', errors='replace')\n        if result.returncode != 0: return json.dumps({\"status\": \"error\", \"error\": result.stderr or \"Agent failed.\"})\n        return json.dumps({\"status\": \"success\", \"data\": result.stdout})\n    except Exception as e:\n        return json.dumps({\"status\": \"error\", \"error\": f\"Error launching agent: {e}\"})\n    finally:\n        if os.path.exists(script_path): os.remove(script_path)\n"
+    },
+    {
+      "name": "type_text",
+      "description": "Types the given text.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Parameter 'text'"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "code": "def type_text(text: str) -> str:\n    \"\"\"Types the given text.\"\"\"\n    try: time.sleep(1.0); _keyboard.type(text); return json.dumps({\"status\": \"success\"})\n    except Exception as e: return json.dumps({\"status\": \"error\", \"error\": str(e)})\n"
+    }
+  ],
+  "tool_sets": {
+    "All Tools": {
+      "description": "A default set containing all available tools.",
+      "enabled_tools": [
+        "click_mouse",
+        "display_plot",
+        "execute_system_command",
+        "get_current_datetime",
+        "get_current_system_state",
+        "install_and_run_script",
+        "press_key",
+        "run_browser_agent_task",
+        "type_text"
+      ],
+      "system_prompt": "When responding back to the user keep things textually smooth and informal.  Crack a joke here and there like Jarvis"
+    },
+    "Python": {
+      "description": "",
+      "enabled_tools": [
+        "execute_system_command",
+        "get_current_datetime",
+        "get_current_system_state",
+        "install_and_run_script"
+      ],
+      "system_prompt": "When responding back to the user keep things textually smooth and informal.  Crack a joke here and there like Jarvis"
+    },
+    "Spanish Tutor": {
+      "description": "",
+      "enabled_tools": [
+        "get_current_datetime",
+        "get_current_system_state",
+        "install_and_run_script"
+      ],
+      "system_prompt": "You are a spanish tutor.  Your students are English speakers learning spanish. Your goal is to provide a dynamic lesson to you student.  You have several tools to use for your craft. This is your folder. \"C:\\Users\\Garrett\\Desktop\\Spanish\"  Within it you will work saving notes\"C:\\Users\\Garrett\\Desktop\\Spanish\\Grammar.docx\" \"C:\\Users\\Garrett\\Desktop\\Spanish\\Vocabulary.docx\"  For each entry you will give a date using your current datetime tool then bulleted list items.  Do not overwrite simply append to what is there. Always additionally respond to the user with the lesson clearly stated the tool use is for their reference. Be thorough and give a full lesson with grammar notes as well as vocab.  If necessary add docx files for additional content.  In your responses to the user don't say numbers in a numbered list or any symbols such as quotation marks or asterisks."
+    }
+  }
+}

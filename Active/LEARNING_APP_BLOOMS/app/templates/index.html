@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div id="app">
+    <!-- Content will be dynamically loaded here -->
+    <div class="text-center py-5" id="welcome-screen">
+        <h1>Welcome to BloomForge</h1>
+        <p class="lead">Your personalized learning journey powered by Bloom's Taxonomy</p>
+        <button class="btn btn-primary btn-lg" id="startLearning">
+            Start Learning
+        </button>
+    </div>
+
+    <!-- Topic Creation Modal -->
+    <div class="modal fade" id="topicModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Create New Learning Topic</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="topicForm">
+                        <div class="mb-3">
+                            <label for="topicTitle" class="form-label">Topic Title</label>
+                            <input type="text" class="form-control" id="topicTitle" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="topicDescription" class="form-label">Description</label>
+                            <textarea class="form-control" id="topicDescription" rows="3"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Components</label>
+                            <div id="componentsContainer">
+                                <!-- Components will be added here -->
+                            </div>
+                            <button type="button" class="btn btn-sm btn-outline-secondary mt-2" id="addComponent">
+                                <i class="fas fa-plus"></i> Add Component
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" id="saveTopic">Save Topic</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Topic View (initially hidden) -->
+    <div id="topicView" style="display: none;">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb" id="breadcrumb">
+                <li class="breadcrumb-item"><a href="#" id="homeBreadcrumb">Home</a></li>
+                <li class="breadcrumb-item active" id="topicBreadcrumb"></li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <!-- Sidebar with components -->
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Components</h5>
+                    </div>
+                    <div class="list-group list-group-flush" id="componentList">
+                        <!-- Components will be loaded here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main content area -->
+            <div class="col-md-9">
+                <div class="card">
+                    <div class="card-header">
+                        <ul class="nav nav-tabs card-header-tabs" id="bloomTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="remember-tab" data-bs-toggle="tab" data-bs-target="#remember" type="button">
+                                    Remember
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="understand-tab" data-bs-toggle="tab" data-bs-target="#understand" type="button">
+                                    Understand
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="apply-tab" data-bs-toggle="tab" data-bs-target="#apply" type="button">
+                                    Apply
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="analyze-tab" data-bs-toggle="tab" data-bs-target="#analyze" type="button">
+                                    Analyze
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="evaluate-tab" data-bs-toggle="tab" data-bs-target="#evaluate" type="button">
+                                    Evaluate
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="create-tab" data-bs-toggle="tab" data-bs-target="#create" type="button">
+                                    Create
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-body">
+                        <div class="tab-content" id="bloomTabContent">
+                            <div class="tab-pane fade show active" id="remember" role="tabpanel">
+                                <div id="rememberContent">
+                                    <div class="text-center py-5">
+                                        <div class="spinner-border text-primary" role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <p class="mt-2">Loading content...</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="understand" role="tabpanel">
+                                <div id="understandContent">
+                                    <!-- Content will be loaded here -->
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="apply" role="tabpanel">
+                                <div id="applyContent">
+                                    <!-- Content will be loaded here -->
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="analyze" role="tabpanel">
+                                <div id="analyzeContent">
+                                    <!-- Content will be loaded here -->
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="evaluate" role="tabpanel">
+                                <div id="evaluateContent">
+                                    <!-- Content will be loaded here -->
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="create" role="tabpanel">
+                                <div id="createContent">
+                                    <!-- Content will be loaded here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/tabs.js') }}"></script>
+{% endblock %}

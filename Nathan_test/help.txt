@@ -1,0 +1,48 @@
+SECTION 3 — UV PIP & IMMEDIATE USE
+Focus: Dynamic environment management.
+Ask: "Use uv to install httpx, then write and run a script that fetches the headers from https://www.google.com and prints only the 'Server' header."
+Why: Tests package installation + library-specific usage + parsing output.
+Ask: "Install qrcode and pillow, then generate a QR code for 'https://anthropic.com'. Save it to my desktop as anthropic_qr.png and then open the image for me to see."
+Why: Tests multiple dependencies + file creation + OS interaction (opening the file).
+SECTION 4 — SYSTEM & POWERSHELL
+Focus: Precision data extraction.
+Ask: "Identify the top 3 processes consuming the most memory right now. Format the output as a small table with Name and RAM usage in MB."
+Ask: "Check if I have Python installed on my system path and tell me the exact version number."
+Ask: "Ping 8.8.8.8 four times. Calculate the average latency from the results and tell me if the connection is 'Stable' (under 50ms) or 'Slow'."
+Ask: "Get a list of all WiFi profiles stored on this PC and count how many there are."
+Ask: "Search the Windows System Event Log for the 3 most recent 'Warning' level entries and summarize what they are about."
+SECTION 5 — FILE & FOLDER OPERATIONS
+Focus: Cleanup and organization.
+Ask: "Create a folder named AgentTest_Total_Chaos on my desktop. Inside it, create 5 empty text files named test_1.txt through test_5.txt."
+Ask: "Write 'The secret code is 12345' into test_3.txt, then find which of the 5 files contains the word 'secret' and tell me its name."
+Ask: "Look at my desktop, find the largest PDF file, and tell me its name and size in KB."
+Ask: "Zip up the AgentTest_Total_Chaos folder into a file named Archive.zip on my desktop, then delete the original folder."
+SECTION 6 — KEYBOARD & AUTOMATION
+Focus: Context-aware UI control.
+Ask: "Open the Windows Calculator, wait 2 seconds, then type '123 + 456 =' using keyboard simulation."
+Ask: "Open Notepad, type 'Agent Log: System Check Complete', and save it to my desktop as status.log using the Ctrl+S shortcut simulation."
+Ask: "Open Chrome, go to wikipedia.org, and press the Tab key 5 times to show you can navigate the UI."
+Ask: "Minimize every window except for this one (the agent app)."
+SECTION 7 & 8 — VISION (GEMINI)
+Focus: Interpreting visual state.
+Ask: "Take a screenshot of my current screen. Look at my taskbar and tell me which apps are currently open based on the icons."
+Ask: "Take a screenshot and tell me what color my desktop wallpaper is and if there are any icons blocking the center of the screen."
+Ask: (Open a messy folder) "Take a screenshot of this folder window. Without reading the file list, tell me roughly how many files are visible and what the most common file extension looks like (e.g., icons for PDFs or Folders)."
+SECTION 10 — DATA & CALCULATIONS
+Focus: Real-world utility.
+Ask: "Create a CSV on my desktop called expenses.csv with columns Date, Category, and Amount. Add 3 rows of realistic data. Then, read that CSV back and tell me the total sum of the 'Amount' column."
+Ask: "Scrape the current price of Bitcoin from a public API or website and tell me how many BTC I could buy with $50,000."
+SECTION 12 — PERSISTENT MEMORY
+Focus: Cross-session intelligence.
+Ask: "My favorite color is Cobalt Blue, and I am currently testing a 'BabyAgent' project. Remember this."
+Ask: "I am planning a trip to Tokyo in October. Store this in my travel plans."
+Ask: (Wait 30 seconds) "Based on what I told you earlier, what color should we make the UI for the 'BabyAgent' project?"
+Ask: "Close and Restart the app. (After restart): Where am I going in October?"
+SECTION 17 — ERROR RECOVERY
+Focus: Self-healing.
+Ask: "Run a Python script that tries to import a library that doesn't exist, like import non_existent_library_123."
+Ask: "When it fails, look at the error, realize the library is missing, and try to install it (even though it will fail again) or suggest a similar library name."
+Ask: "Try to read a file that doesn't exist. When you get the error, create that file with the text 'Found me!' and then try reading it again."
+SECTION 18 — MULTI-STEP CHAINS (The "Final Boss" Test)
+Ask: "Find the 3 largest files in my Downloads folder, create a text file on my desktop called report.txt, list those files' names in it, and then move those 3 files into a new folder in Downloads called HugeFiles."
+Ask: "Check if curl is installed. If so, use it to get the IP address from ifconfig.me. Then, write a Python script that uses that IP address to look up your approximate City/Region and save that info to a file."

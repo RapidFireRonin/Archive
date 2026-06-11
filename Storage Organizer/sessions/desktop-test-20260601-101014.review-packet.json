@@ -1,0 +1,2267 @@
+{
+  "summary": {
+    "root": "C:\\Users\\Garrett\\Desktop",
+    "scanned_at": "2026-06-01 10:10:14",
+    "total_files": 30800,
+    "total_folders": 8323,
+    "total_size": 73867038703,
+    "items_scanned": 5259,
+    "truncated": false,
+    "max_depth": 5
+  },
+  "contexts": [
+    {
+      "id": "cpr-business",
+      "name": "CPR Business",
+      "aliases": [
+        "cpr",
+        "aed",
+        "bls",
+        "first aid",
+        "aha",
+        "red cross",
+        "peninsula cpr",
+        "hsi",
+        "class roster",
+        "student roster",
+        "course completion"
+      ],
+      "policy": "Business-sensitive. Organize cautiously. Prefer archive/storage destinations only after backup is confirmed.",
+      "backup_required": true
+    },
+    {
+      "id": "software-games",
+      "name": "Software / Games",
+      "aliases": [
+        "steam",
+        "game",
+        "xbox",
+        "epic",
+        "vortex",
+        "mod",
+        "driver",
+        "installer",
+        "setup",
+        "iso"
+      ],
+      "policy": "Installed games and GPU-heavy libraries stay local. Only loose installers or archives are organization candidates.",
+      "backup_required": false
+    },
+    {
+      "id": "homelab",
+      "name": "Homelab",
+      "aliases": [
+        "proxmox",
+        "jellyfin",
+        "docker",
+        "nas",
+        "nginx",
+        "n8n",
+        "server",
+        "homelab"
+      ],
+      "policy": "Keep configs, notes, diagrams, and exports together. Secrets need special handling.",
+      "backup_required": false
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "aliases": [
+        "personal",
+        "family",
+        "medical",
+        "insurance",
+        "resume",
+        "tax",
+        "beneficiary"
+      ],
+      "policy": "Private documents should be reviewed before movement.",
+      "backup_required": false
+    },
+    {
+      "id": "school",
+      "name": "School / Learning",
+      "aliases": [
+        "school",
+        "class",
+        "course",
+        "study",
+        "training",
+        "lesson"
+      ],
+      "policy": "Keep coursework and related assets grouped by course/topic.",
+      "backup_required": false
+    }
+  ],
+  "protocol": [
+    "Do not recommend deletion.",
+    "Preserve hierarchy unless a top-level file is clearly loose.",
+    "Business/CPR files should be defer unless backup is confirmed.",
+    "Installed games and launcher libraries stay local.",
+    "Return concise JSON suggestions only."
+  ],
+  "items": [
+    {
+      "path": "C:\\Users\\Garrett\\Desktop",
+      "type": "folder",
+      "depth": 0,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 24,
+      "folder_count": 24,
+      "size_bytes": 73867038703,
+      "top_extensions": {
+        ".vortex_lnk": 8682,
+        ".py": 3485,
+        ".nif": 2138,
+        ".dds": 2044,
+        "[none]": 1667,
+        ".dll": 1246,
+        ".psc": 1213,
+        ".pex": 1132,
+        ".tri": 954,
+        ".jpg": 739,
+        ".exe": 675,
+        ".txt": 629
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 5,
+      "size_bytes": 23391768808,
+      "top_extensions": {
+        ".py": 527,
+        ".exe": 494,
+        "[none]": 227,
+        ".pdb": 138,
+        ".dll": 129,
+        ".pyd": 128,
+        ".h": 124,
+        ".traineddata": 124,
+        ".txt": 103,
+        ".wav": 98,
+        ".pptx": 81,
+        ".pak": 61
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\OFFICE",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 1,
+      "folder_count": 1,
+      "size_bytes": 1964941624,
+      "top_extensions": {
+        ".iso": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 239,
+      "folder_count": 9,
+      "size_bytes": 1616840007,
+      "top_extensions": {
+        ".pdf": 320,
+        ".jpg": 236,
+        ".docx": 139,
+        ".pptx": 52,
+        ".lut": 27,
+        ".xlsx": 26,
+        ".ijm": 26,
+        ".png": 23,
+        ".txt": 14,
+        ".lnk": 12,
+        ".csv": 4,
+        "[none]": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 10,
+      "folder_count": 7,
+      "size_bytes": 706690830,
+      "top_extensions": {
+        ".jpg": 428,
+        ".pdf": 123,
+        ".xlsx": 40,
+        ".docx": 37,
+        ".png": 28,
+        ".download": 12,
+        ".css": 8,
+        ".jpeg": 5,
+        ".txt": 4,
+        ".xls": 4,
+        ".xlsm": 3,
+        ".doc": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\For later",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 24,
+      "folder_count": 5,
+      "size_bytes": 481235342,
+      "top_extensions": {
+        ".png": 156,
+        ".dll": 138,
+        ".pak": 58,
+        ".pdf": 45,
+        ".jpg": 34,
+        ".xml": 13,
+        ".exe": 11,
+        ".key": 8,
+        ".config": 5,
+        ".signature": 4,
+        ".zip": 3,
+        ".json": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Fiverr Arbitrage and Brokering Blueprint - 11 videos",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 384449718,
+      "top_extensions": {
+        ".mp4": 11
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Keep folder together",
+      "rationale": "Project folders should be moved only as whole units after review.",
+      "signals": [
+        "project/code markers"
+      ],
+      "file_count": 25,
+      "folder_count": 8,
+      "size_bytes": 78145863,
+      "top_extensions": {
+        ".py": 1596,
+        "[none]": 719,
+        ".txt": 142,
+        ".typed": 94,
+        ".pyd": 64,
+        ".pyi": 59,
+        ".exe": 52,
+        ".pyc": 35,
+        ".sample": 28,
+        ".json": 7,
+        ".md": 6,
+        ".dll": 6
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Keep folder together",
+      "rationale": "Project folders should be moved only as whole units after review.",
+      "signals": [
+        "project/code markers"
+      ],
+      "file_count": 12,
+      "folder_count": 11,
+      "size_bytes": 69494328,
+      "top_extensions": {
+        ".py": 1329,
+        "[none]": 695,
+        ".txt": 103,
+        ".typed": 80,
+        ".pyd": 72,
+        ".pyc": 47,
+        ".exe": 35,
+        ".pyi": 31,
+        ".pxi": 27,
+        ".sample": 14,
+        ".cpp": 14,
+        ".hpp": 13
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Drivers",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 2,
+      "folder_count": 1,
+      "size_bytes": 28906939,
+      "top_extensions": {
+        ".zip": 2,
+        ".exe": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\AGENT",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 1,
+      "folder_count": 1,
+      "size_bytes": 26621941,
+      "top_extensions": {
+        ".png": 101,
+        ".exe": 55,
+        ".py": 27,
+        ".pyc": 17,
+        ".sample": 14,
+        "[none]": 13,
+        ".typ": 7,
+        ".pdf": 5,
+        ".json": 3,
+        ".bat": 2,
+        ".txt": 2,
+        ".db": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\snes9x-1.62.3-win32-x64",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 10,
+      "folder_count": 4,
+      "size_bytes": 16812812,
+      "top_extensions": {
+        ".txt": 5,
+        ".bml": 1,
+        "[none]": 1,
+        ".smc": 1,
+        ".000": 1,
+        ".001": 1,
+        ".002": 1,
+        ".003": 1,
+        ".srm": 1,
+        ".exe": 1,
+        ".conf": 1,
+        ".ext": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Microsoft Office 15",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 10554432,
+      "top_extensions": {
+        ".exe": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\DAILY",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 1,
+      "folder_count": 1,
+      "size_bytes": 10441840,
+      "top_extensions": {
+        ".docx": 247,
+        ".xlsx": 247,
+        ".py": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\N8N",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "Homelab",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: Homelab",
+        "match: n8n"
+      ],
+      "file_count": 7,
+      "folder_count": 5,
+      "size_bytes": 6551168,
+      "top_extensions": {
+        ".log": 4,
+        "[none]": 1,
+        ".sqlite": 1,
+        ".yaml": 1,
+        ".json": 1,
+        ".whl": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Storage Organizer",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 3,
+      "folder_count": 2,
+      "size_bytes": 4802420,
+      "top_extensions": {
+        ".txt": 2,
+        ".bat": 1,
+        ".json": 1,
+        ".py": 1,
+        ".pyc": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HOUSE_BUILDING",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 4,
+      "folder_count": 1,
+      "size_bytes": 3106887,
+      "top_extensions": {
+        ".pdf": 18,
+        ".jpeg": 4,
+        ".jpg": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\WEBSITE_HTML",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 1,
+      "folder_count": 2,
+      "size_bytes": 350217,
+      "top_extensions": {
+        ".txt": 64,
+        ".zip": 6
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\MiniTool Partition Wizard 12",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 79700,
+      "top_extensions": {
+        ".png": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data",
+      "type": "folder",
+      "depth": 1,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 13,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Media",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 3,
+      "size_bytes": 11312056474,
+      "top_extensions": {
+        ".pptx": 80,
+        ".pdf": 53,
+        ".aspx": 52,
+        ".jpg": 33,
+        ".mov": 32,
+        ".zip": 9,
+        ".download": 6,
+        ".png": 5,
+        ".css": 4,
+        ".docx": 2,
+        "[none]": 2,
+        ".txt": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Shared",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 7268002636,
+      "top_extensions": {
+        ".wav": 94,
+        ".log": 10,
+        ".m3u": 10,
+        ".docx": 2,
+        ".csv": 1,
+        ".pdf": 1,
+        "[none]": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Projects",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 2531020727,
+      "top_extensions": {
+        ".py": 526,
+        ".exe": 482,
+        "[none]": 223,
+        ".pdb": 138,
+        ".pyd": 128,
+        ".h": 124,
+        ".traineddata": 124,
+        ".dll": 108,
+        ".txt": 93,
+        ".pak": 58,
+        ".pyc": 55,
+        ".json": 54
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Admin",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 2,
+      "size_bytes": 1978198822,
+      "top_extensions": {
+        ".hdd": 8,
+        ".hdi": 8,
+        ".dat": 7,
+        ".txt": 6,
+        ".exe": 4,
+        ".ini": 2,
+        ".xlsx": 2,
+        ".sta": 1,
+        ".zip": 1,
+        ".msg": 1,
+        ".url": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 63,
+      "folder_count": 13,
+      "size_bytes": 833267532,
+      "top_extensions": {
+        ".docx": 104,
+        ".jpg": 96,
+        ".pdf": 61,
+        ".pptx": 52,
+        ".lut": 27,
+        ".ijm": 26,
+        ".xlsx": 25,
+        ".png": 21,
+        ".txt": 14,
+        ".lnk": 11,
+        ".csv": 4,
+        "[none]": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\Outreach",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 29,
+      "folder_count": 6,
+      "size_bytes": 497578078,
+      "top_extensions": {
+        ".jpg": 352,
+        ".pdf": 60,
+        ".xlsx": 34,
+        ".png": 20,
+        ".docx": 17,
+        ".jpeg": 5,
+        ".xls": 4,
+        ".xlsm": 3,
+        ".zip": 2,
+        ".webp": 1,
+        ".svg": 1,
+        ".accdb": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Games",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 51,
+      "folder_count": 1,
+      "size_bytes": 302490149,
+      "top_extensions": {
+        ".url": 51,
+        ".dll": 21,
+        ".exe": 8,
+        ".bin": 4,
+        ".pak": 3,
+        ".txt": 2,
+        ".log": 2,
+        ".png": 2,
+        ".html": 2,
+        ".conf": 1,
+        ".py": 1,
+        ".mp3": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\For later\\tax",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "Personal",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: Personal",
+        "match: tax"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 275480767,
+      "top_extensions": {
+        ".png": 156,
+        ".dll": 138,
+        ".pak": 58,
+        ".xml": 13,
+        ".key": 8,
+        ".exe": 5,
+        ".config": 5,
+        ".signature": 4,
+        ".json": 3,
+        ".bin": 3,
+        ".csv": 2,
+        ".dat": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\ARCHIVED_DOCS",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 1,
+      "folder_count": 4,
+      "size_bytes": 191730652,
+      "top_extensions": {
+        ".pdf": 50,
+        ".jpg": 37,
+        ".docx": 17,
+        ".download": 12,
+        ".css": 8,
+        ".png": 6,
+        ".xlsx": 6,
+        ".doc": 2,
+        "[none]": 2,
+        ".otf": 1,
+        ".txt": 1,
+        ".html": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\venv",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 2,
+      "folder_count": 3,
+      "size_bytes": 74860477,
+      "top_extensions": {
+        ".py": 1551,
+        "[none]": 696,
+        ".txt": 133,
+        ".typed": 94,
+        ".pyd": 64,
+        ".pyi": 59,
+        ".exe": 50,
+        ".pyc": 9,
+        ".dll": 6,
+        ".pyx": 5,
+        ".h": 4,
+        ".md": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\Clinical Research Internship",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 1,
+      "folder_count": 3,
+      "size_bytes": 72618376,
+      "top_extensions": {
+        ".pdf": 69,
+        ".lnk": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\.venv",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 4,
+      "folder_count": 3,
+      "size_bytes": 67131268,
+      "top_extensions": {
+        ".py": 1302,
+        "[none]": 656,
+        ".txt": 99,
+        ".typed": 80,
+        ".pyd": 72,
+        ".exe": 35,
+        ".pyi": 31,
+        ".pxi": 27,
+        ".cpp": 14,
+        ".hpp": 13,
+        ".h": 10,
+        ".pyx": 7
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\For later\\Taxes",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 2,
+      "size_bytes": 54295465,
+      "top_extensions": {
+        ".pdf": 24
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\AGENT\\babyagent_training-main",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: training"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 25920749,
+      "top_extensions": {
+        ".png": 101,
+        ".exe": 55,
+        ".py": 27,
+        ".pyc": 17,
+        ".sample": 14,
+        "[none]": 13,
+        ".typ": 7,
+        ".pdf": 5,
+        ".json": 3,
+        ".bat": 2,
+        ".txt": 2,
+        ".db": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\Clayoquot",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 10,
+      "folder_count": 1,
+      "size_bytes": 12028008,
+      "top_extensions": {
+        ".jpg": 18,
+        ".docx": 6,
+        ".db": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\DAILY\\Productivity",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 247,
+      "size_bytes": 10416744,
+      "top_extensions": {
+        ".docx": 247,
+        ".xlsx": 247
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\PRINTABLES_FOR CLASS",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: School / Learning",
+        "match: class"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 2698430,
+      "top_extensions": {
+        ".pdf": 7
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\snes9x-1.62.3-win32-x64\\Roms",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 2097664,
+      "top_extensions": {
+        ".smc": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\Social Media Images",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 1416624,
+      "top_extensions": {
+        ".jpg": 9,
+        ".png": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\.git",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 6,
+      "folder_count": 5,
+      "size_bytes": 795555,
+      "top_extensions": {
+        ".sample": 14,
+        "[none]": 11,
+        ".idx": 1,
+        ".pack": 1,
+        ".rev": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\Online_Agent_Teams",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Keep folder together",
+      "rationale": "Project folders should be moved only as whole units after review.",
+      "signals": [
+        "project/code markers"
+      ],
+      "file_count": 8,
+      "folder_count": 10,
+      "size_bytes": 739456,
+      "top_extensions": {
+        ".py": 24,
+        ".pyc": 21,
+        ".sample": 14,
+        "[none]": 9,
+        ".txt": 4,
+        ".json": 4,
+        ".example": 1,
+        ".idx": 1,
+        ".pack": 1,
+        ".rev": 1,
+        ".db": 1,
+        ".toml": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\.venv",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 3,
+      "folder_count": 2,
+      "size_bytes": 505957,
+      "top_extensions": {
+        ".bat": 3,
+        "[none]": 2,
+        ".py": 2,
+        ".exe": 2,
+        ".tag": 1,
+        ".pth": 1,
+        ".pyc": 1,
+        ".cfg": 1,
+        ".csh": 1,
+        ".fish": 1,
+        ".nu": 1,
+        ".ps1": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\N8N\\storage",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "Homelab",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: Homelab",
+        "match: n8n"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 345370,
+      "top_extensions": {
+        ".whl": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\WEBSITE_HTML\\peninsula_cpr_carrd_embeds",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 26,
+      "folder_count": 5,
+      "size_bytes": 312706,
+      "top_extensions": {
+        ".txt": 59,
+        ".zip": 5
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\.git",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 7,
+      "folder_count": 5,
+      "size_bytes": 305757,
+      "top_extensions": {
+        "[none]": 38,
+        ".sample": 14,
+        ".idx": 1,
+        ".pack": 1,
+        ".rev": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\web",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 2,
+      "folder_count": 2,
+      "size_bytes": 214026,
+      "top_extensions": {
+        ".pyc": 4,
+        ".py": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\core",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 5,
+      "folder_count": 1,
+      "size_bytes": 193973,
+      "top_extensions": {
+        ".pyc": 10,
+        ".py": 5
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\ui",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 4,
+      "folder_count": 1,
+      "size_bytes": 140783,
+      "top_extensions": {
+        ".pyc": 8,
+        ".py": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\models",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 3,
+      "folder_count": 1,
+      "size_bytes": 89682,
+      "top_extensions": {
+        ".pyc": 6,
+        ".py": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\hitl",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 4,
+      "folder_count": 1,
+      "size_bytes": 76395,
+      "top_extensions": {
+        ".pyc": 8,
+        ".py": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\llm",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 2,
+      "folder_count": 1,
+      "size_bytes": 22105,
+      "top_extensions": {
+        ".pyc": 4,
+        ".py": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\tools",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 1,
+      "folder_count": 1,
+      "size_bytes": 4460,
+      "top_extensions": {
+        ".py": 1,
+        ".pyc": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\N8N\\nodes",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "Homelab",
+      "risk": "medium",
+      "recommendation": "Keep folder together",
+      "rationale": "Project folders should be moved only as whole units after review.",
+      "signals": [
+        "project/code markers",
+        "context: Homelab",
+        "match: n8n"
+      ],
+      "file_count": 1,
+      "folder_count": 0,
+      "size_bytes": 72,
+      "top_extensions": {
+        ".json": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\0c6e4acd",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\2026-04-20",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\2026-05-01",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\408c55cb",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\55ef763e",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\700efa0e",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\704367bb",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\87dbfffa",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\ae2a9aa8",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\b4d1b36f",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\da415568",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\fa19f797",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browse_data\\fa3bcc79",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\University of Washington",
+      "type": "folder",
+      "depth": 2,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 0,
+      "top_extensions": {}
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Media\\Personal",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "Personal",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: Personal",
+        "match: personal"
+      ],
+      "file_count": 0,
+      "folder_count": 5,
+      "size_bytes": 11062043100,
+      "top_extensions": {
+        ".mov": 32,
+        ".jpg": 13,
+        ".zip": 9,
+        ".docx": 1,
+        "[none]": 1,
+        ".webp": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Shared\\ODYSSEY",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 7267961632,
+      "top_extensions": {
+        ".wav": 94,
+        ".log": 10,
+        ".m3u": 10,
+        "[none]": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Admin\\Essential Apps",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 2,
+      "folder_count": 2,
+      "size_bytes": 1978189562,
+      "top_extensions": {
+        ".hdd": 8,
+        ".hdi": 8,
+        ".dat": 7,
+        ".txt": 5,
+        ".exe": 4,
+        ".ini": 2,
+        ".sta": 1,
+        ".zip": 1,
+        ".msg": 1,
+        ".url": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Projects\\Essential_Programs",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 1,
+      "folder_count": 12,
+      "size_bytes": 1654874453,
+      "top_extensions": {
+        ".traineddata": 124,
+        ".dll": 67,
+        ".pdb": 66,
+        ".pyd": 66,
+        ".pak": 58,
+        ".h": 50,
+        ".py": 48,
+        ".exe": 46,
+        "[none]": 25,
+        ".html": 21,
+        ".cmd": 6,
+        ".lib": 6
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Projects\\Active",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 1,
+      "folder_count": 56,
+      "size_bytes": 646138529,
+      "top_extensions": {
+        ".py": 306,
+        "[none]": 170,
+        ".exe": 170,
+        ".txt": 85,
+        ".pyc": 55,
+        ".json": 53,
+        ".md": 47,
+        ".cfg": 33,
+        ".dll": 25,
+        ".toml": 21,
+        ".png": 20,
+        ".tag": 18
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Games\\Games",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 0,
+      "folder_count": 3,
+      "size_bytes": 302478823,
+      "top_extensions": {
+        ".dll": 21,
+        ".exe": 8,
+        ".bin": 4,
+        ".pak": 3,
+        ".txt": 2,
+        ".log": 2,
+        ".png": 2,
+        ".html": 2,
+        ".conf": 1,
+        ".py": 1,
+        ".mp3": 1,
+        ".gpd": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\For later\\tax\\TurboTax",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "Personal",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: Personal",
+        "match: tax"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 275480767,
+      "top_extensions": {
+        ".png": 156,
+        ".dll": 138,
+        ".pak": 58,
+        ".xml": 13,
+        ".key": 8,
+        ".exe": 5,
+        ".config": 5,
+        ".signature": 4,
+        ".json": 3,
+        ".bin": 3,
+        ".csv": 2,
+        ".dat": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Media\\Work",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 99,
+      "folder_count": 3,
+      "size_bytes": 249846140,
+      "top_extensions": {
+        ".pptx": 80,
+        ".pdf": 53,
+        ".aspx": 52,
+        ".jpg": 19,
+        ".download": 6,
+        ".png": 5,
+        ".css": 4,
+        ".txt": 2,
+        ".html": 2,
+        ".tax2024": 1,
+        ".docx": 1,
+        "[none]": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\HIERARCHY\\Projects\\Essential Programs",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 2,
+      "size_bytes": 230007745,
+      "top_extensions": {
+        ".exe": 266,
+        ".py": 172,
+        ".h": 74,
+        ".pdb": 72,
+        ".pyd": 62,
+        "[none]": 28,
+        ".dll": 16,
+        ".lib": 10,
+        ".txt": 5,
+        ".cmd": 3,
+        ".ico": 3,
+        ".sh": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\Outreach\\Marketing_Images",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 9,
+      "folder_count": 4,
+      "size_bytes": 211701817,
+      "top_extensions": {
+        ".jpg": 232,
+        ".png": 5,
+        ".jpeg": 3,
+        ".webp": 1,
+        ".svg": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\ARCHIVED_DOCS\\Historical_Penisula_CPR_OLD_BUSINESS_DOCS",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 35,
+      "folder_count": 2,
+      "size_bytes": 176222154,
+      "top_extensions": {
+        ".pdf": 36,
+        ".jpg": 15,
+        ".xlsx": 4,
+        ".docx": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School\\Final Experiment Photos",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 0,
+      "folder_count": 4,
+      "size_bytes": 77590739,
+      "top_extensions": {
+        ".jpg": 36
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\Outreach\\OFFICIAL",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 14,
+      "folder_count": 2,
+      "size_bytes": 76916985,
+      "top_extensions": {
+        ".jpg": 116,
+        ".pdf": 46,
+        ".png": 14,
+        ".docx": 13,
+        ".zip": 1,
+        ".jpeg": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Nathan_test\\venv\\Lib",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 69316865,
+      "top_extensions": {
+        ".py": 1548,
+        "[none]": 694,
+        ".txt": 133,
+        ".typed": 94,
+        ".pyd": 64,
+        ".pyi": 59,
+        ".dll": 6,
+        ".pyc": 6,
+        ".pyx": 5,
+        ".h": 4,
+        ".md": 3,
+        ".pxd": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\Browseer\\.venv\\Lib",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 65096579,
+      "top_extensions": {
+        ".py": 1299,
+        "[none]": 650,
+        ".txt": 99,
+        ".typed": 80,
+        ".pyd": 72,
+        ".pyi": 31,
+        ".pxi": 27,
+        ".cpp": 14,
+        ".hpp": 13,
+        ".h": 10,
+        ".pyx": 7,
+        ".dll": 6
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\For later\\Taxes\\Lot Loan",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder"
+      ],
+      "file_count": 3,
+      "folder_count": 2,
+      "size_bytes": 47812641,
+      "top_extensions": {
+        ".pdf": 22
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\AGENT\\babyagent_training-main\\babyagent_training-main",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "medium",
+      "recommendation": "Keep folder together",
+      "rationale": "Project folders should be moved only as whole units after review.",
+      "signals": [
+        "project/code markers",
+        "context: School / Learning",
+        "match: training"
+      ],
+      "file_count": 12,
+      "folder_count": 11,
+      "size_bytes": 25920749,
+      "top_extensions": {
+        ".png": 101,
+        ".exe": 55,
+        ".py": 27,
+        ".pyc": 17,
+        ".sample": 14,
+        "[none]": 13,
+        ".typ": 7,
+        ".pdf": 5,
+        ".json": 3,
+        ".bat": 2,
+        ".txt": 2,
+        ".db": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\CPR BUSINESS\\ARCHIVED_DOCS\\Archived_Marketing_Docs",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content"
+      ],
+      "file_count": 36,
+      "folder_count": 3,
+      "size_bytes": 14362648,
+      "top_extensions": {
+        ".jpg": 22,
+        ".docx": 16,
+        ".pdf": 14,
+        ".doc": 2,
+        ".png": 2,
+        ".otf": 1,
+        ".txt": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School\\Organic Chemistry",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 16,
+      "folder_count": 1,
+      "size_bytes": 13693522,
+      "top_extensions": {
+        ".pptx": 9,
+        ".jpg": 5,
+        ".pdf": 4,
+        ".docx": 3,
+        ".png": 2,
+        ".lnk": 1,
+        ".lbk": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School\\Molecular Biology In silico gene project",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 13,
+      "folder_count": 3,
+      "size_bytes": 8636182,
+      "top_extensions": {
+        ".pdf": 7,
+        ".jpg": 7,
+        ".docx": 6,
+        ".lnk": 4,
+        ".txt": 2,
+        ".lbk": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\Clayoquot\\Choropleth",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 9,
+      "folder_count": 1,
+      "size_bytes": 5556284,
+      "top_extensions": {
+        ".jpg": 14,
+        ".db": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School\\Organic Chemistry 2",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "recommendation": "Keep media hierarchy intact",
+      "rationale": "Media libraries often depend on folder names and nested structure.",
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 18,
+      "folder_count": 1,
+      "size_bytes": 4066782,
+      "top_extensions": {
+        ".xlsx": 10,
+        ".jpg": 8,
+        ".docx": 6,
+        ".pdf": 4,
+        ".png": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\Garrett\\Desktop\\School\\School\\IMage J",
+      "type": "folder",
+      "depth": 3,
+      "scanner_hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "medium",
+      "recommendation": "Review as folder group",
+      "rationale": "Nested folders suggest hierarchy has meaning.",
+      "signals": [
+        "structured folder",
+        "context: School / Learning",
+        "match: school"
+      ],
+      "file_count": 0,
+      "folder_count": 1,
+      "size_bytes": 3275270,
+      "top_extensions": {
+        ".lut": 27,
+        ".ijm": 26,
+        ".txt": 12,
+        "[none]": 4,
+        ".jar": 1,
+        ".cfg": 1,
+        ".exe": 1,
+        ".html": 1,
+        ".js": 1,
+        ".csv": 1
+      }
+    }
+  ]
+}

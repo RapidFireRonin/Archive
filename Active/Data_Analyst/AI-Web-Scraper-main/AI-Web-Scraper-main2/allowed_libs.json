@@ -1,0 +1,15 @@
+[
+  "requests",
+  "bs4",
+  "pandas",
+  "numpy",
+  "matplotlib",
+  "os",
+  "subprocess",
+  "webbrowser",
+  "tkcalendar",
+  "tkinter",
+  "tempfile",
+  "json",
+  "datetime"
+]

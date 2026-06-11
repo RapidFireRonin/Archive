@@ -1,0 +1,15 @@
+
+
+
+class IndianaJonesSpider(crapy.pider)
+    name = "indiana_jones"
+    allowed_domains  ["en.wikipedia.rg"
+    start_urls = ["https://en.wikipedia.org/wiki/Indiana_Jones"]
+
+    def parse(self, response):
+        # Extract the first paragraph
+        first_paragraph = response.xpath('//div[@id="w-content-text"]/div[@class="mw-parser-output"]/p[1]/text()').get()
+
+        # Save the paragraph to a file
+        with open('indiana_jones_paragraph.xt','w', encoding='utf-8') as f:
+            f.write(first_paragraph)

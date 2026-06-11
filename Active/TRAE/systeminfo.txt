@@ -1,0 +1,72 @@
+
+Host Name:                     PEREGRIN
+OS Name:                       Microsoft Windows 11 Pro Insider Preview
+OS Version:                    10.0.26200 N/A Build 26200
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              Garrett
+Registered Organization:       
+Product ID:                    00330-80202-01432-AA363
+Original Install Date:         3/28/2025, 8:17:52 PM
+System Boot Time:              6/6/2025, 5:59:31 PM
+System Manufacturer:           Gigabyte Technology Co., Ltd.
+System Model:                  B850I AORUS PRO
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 26 Model 68 Stepping 0 AuthenticAMD ~3900 Mhz
+BIOS Version:                  American Megatrends International, LLC. F2, 10/18/2024
+Windows Directory:             C:\WINDOWS
+System Directory:              C:\WINDOWS\system32
+Boot Device:                   \Device\HarddiskVolume2
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC-08:00) Pacific Time (US & Canada)
+Total Physical Memory:         31,861 MB
+Available Physical Memory:     17,630 MB
+Virtual Memory: Max Size:      33,909 MB
+Virtual Memory: Available:     14,946 MB
+Virtual Memory: In Use:        18,963 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\PEREGRIN
+Hotfix(s):                     4 Hotfix(s) Installed.
+                               [01]: KB5056582
+                               [02]: KB5054156
+                               [03]: KB5058512
+                               [04]: KB5058511
+Network Card(s):               4 NIC(s) Installed.
+                               [01]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+                               [02]: Realtek 8922AE WiFi 7 PCI-E NIC
+                                     Connection Name: Wi-Fi 3
+                                     Status:          Media disconnected
+                               [03]: Realtek PCIe 2.5GbE Family Controller
+                                     Connection Name: Ethernet 2
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.18.1
+                                     IP address(es)
+                                     [01]: 192.168.18.161
+                                     [02]: fe80::f327:e647:50b7:f3e4
+                               [04]: Wintun Userspace Tunnel
+                                     Connection Name: Tailscale
+                                     DHCP Enabled:    No
+                                     IP address(es)
+                                     [01]: 100.126.113.112
+                                     [02]: fe80::c8ff:eb18:5058:4592
+                                     [03]: fd7a:115c:a1e0::ba01:7172
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                               Services Configured:
+                               Services Running:
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.

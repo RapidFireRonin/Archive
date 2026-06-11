@@ -1,0 +1,109 @@
+{
+  "suggestions": [
+    {
+      "path": "%ROOT%",
+      "state": "do-not-touch",
+      "confidence": "high",
+      "reason": "This is the active system Desktop directory root.",
+      "note": "Avoid moving or modifying the actual Desktop system folder."
+    },
+    {
+      "path": "%ROOT%\\HIERARCHY",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Structured project folder containing multiple code files, binaries, and documentation.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\OFFICE",
+      "state": "keep-together",
+      "confidence": "medium",
+      "reason": "Contains software ISO images that should be preserved together.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\School",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Active academic resources and documents should maintain their internal structure.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\CPR BUSINESS",
+      "state": "defer",
+      "confidence": "high",
+      "reason": "Identified as a Business/CPR directory; deferring actions until backup is confirmed.",
+      "note": "Requires manual user confirmation of external backup before organizing."
+    },
+    {
+      "path": "%ROOT%\\For later",
+      "state": "keep-together",
+      "confidence": "medium",
+      "reason": "Contains mixed files, utilities, and libraries that should stay grouped until reviewed manually.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\Fiverr Arbitrage and Brokering Blueprint - 11 videos",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Structured multimedia/training video directory.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\Nathan_test",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Python project folder containing code markers, virtual environments, or scripts.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\Browseer",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Active Python project or software utility structure.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\Drivers",
+      "state": "keep-together",
+      "confidence": "medium",
+      "reason": "Contains system drivers or utility installers that should stay grouped.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\AGENT",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Contains development files, executables, and supporting assets.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\snes9x-1.62.3-win32-x64",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Self-contained emulation program. Relies on internal hierarchy.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\Microsoft Office 15",
+      "state": "do-not-touch",
+      "confidence": "high",
+      "reason": "Installed software directory structure.",
+      "note": "Moving installed application structures can break shortcuts and functionality."
+    },
+    {
+      "path": "%ROOT%\\DAILY",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Structured folder containing personal or business documentation.",
+      "note": null
+    },
+    {
+      "path": "%ROOT%\\N8N",
+      "state": "keep-together",
+      "confidence": "high",
+      "reason": "Local server database/configuration files that require strict local relative paths.",
+      "note": null
+    }
+  ]
+}

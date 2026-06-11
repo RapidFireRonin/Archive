@@ -1,0 +1,23 @@
+﻿# requirements.txt - For Flet + MCP + Pydantic-AI Chat App
+
+# Core application framework & logic
+flet>=0.27          # UI Framework (version from original script comment)
+mcp[cli]            # MCP client & potentially needed CLI dependencies
+pydantic-ai         # Pydantic AI Agent framework
+
+# Environment configuration
+python-dotenv       # Loading .env files
+
+# LLM Provider library (match your .env/script setup)
+openai              # Required by pydantic_ai for OpenAIModel
+
+# Specific MCP Server implementation (required by mcp_config.json)
+mcp-server-fetch    # The server providing the 'fetch' tool
+
+# --- Compatibility Pins ---
+# httpx version required by mcp-server-fetch and potentially others
+# in your original environment. Start with this constraint.
+httpx<0.28
+
+# Note: uv will resolve all the necessary transitive dependencies 
+# (like pydantic, anyio, starlette, etc.) based on the requirements above.

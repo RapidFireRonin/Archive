@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BROWSEE - AI Agent</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Header Component -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <h1>BROWSEE</h1>
+                    <span class="beta-tag">AI Agent with Web Browsing, Code Execution & Memory</span>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot" id="statusDot"></div>
+                    <span id="statusText">Connecting...</span>
+                    <div id="memoryStatus" class="memory-status" style="display: none;">Memory: 0 interactions</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Chat Container -->
+        <main class="chat-container">
+            <!-- Messages Area -->
+            <div class="messages-area" id="messagesArea">
+                <div class="welcome-message">
+                    <div class="welcome-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h2>Welcome to BROWSEE!</h2>
+                    <p>Your AI assistant with web browsing, code execution, visual terminal automation, and memory capabilities</p>
+                    <div class="capabilities">
+                        <div class="capability">
+                            <i class="fas fa-globe"></i>
+                            <span>Web Browsing</span>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-search"></i>
+                            <span>Smart Search</span>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-code"></i>
+                            <span>Code Execution</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Ask BROWSEE anything... (e.g., 'Search for Python news' or 'Calculate fibonacci numbers')"
+                            rows="1"
+                        ></textarea>
+                        <button id="sendButton" class="send-button" disabled>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="input-footer">
+                        <span class="hint">Press Enter to send, Shift+Enter for new line</span>
+                        <div class="quick-actions">
+                            <button class="quick-action" data-action="search">🔍 Search Web</button>
+                            <button class="quick-action" data-action="code">🐍 Run Code</button>
+                            <button class="quick-action" data-action="memory">📚 View Memory</button>
+                            <button class="quick-action danger" data-action="clear-memory">🧹 Clear Memory</button>
+                            <button class="quick-action" data-action="help">❓ Help</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator" style="display: none;">
+            <div class="typing-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <span>BROWSEE is thinking...</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/static/app.js"></script>
+</body>
+</html>

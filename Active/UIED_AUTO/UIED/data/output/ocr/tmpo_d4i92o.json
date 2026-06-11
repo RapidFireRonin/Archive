@@ -1,0 +1,1359 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Docker!",
+            "column_min": 20,
+            "row_min": 61,
+            "column_max": 56,
+            "row_max": 70,
+            "width": 36,
+            "height": 9
+        },
+        {
+            "id": 1,
+            "content": "Desktop)",
+            "column_min": 17,
+            "row_min": 76,
+            "column_max": 58,
+            "row_max": 88,
+            "width": 41,
+            "height": 12
+        },
+        {
+            "id": 2,
+            "content": "File",
+            "column_min": 78,
+            "row_min": 97,
+            "column_max": 96,
+            "row_max": 107,
+            "width": 18,
+            "height": 10
+        },
+        {
+            "id": 3,
+            "content": "AL",
+            "column_min": 72,
+            "row_min": 137,
+            "column_max": 88,
+            "row_max": 146,
+            "width": 16,
+            "height": 9
+        },
+        {
+            "id": 4,
+            "content": "The Expan) ATelitale",
+            "column_min": 5,
+            "row_min": 149,
+            "column_max": 58,
+            "row_max": 183,
+            "width": 53,
+            "height": 34
+        },
+        {
+            "id": 5,
+            "content": "i)",
+            "column_min": 14,
+            "row_min": 206,
+            "column_max": 59,
+            "row_max": 251,
+            "width": 45,
+            "height": 45
+        },
+        {
+            "id": 6,
+            "content": "iWork",
+            "column_min": 19,
+            "row_min": 257,
+            "column_max": 59,
+            "row_max": 266,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 7,
+            "content": "\u00bb ee \\=",
+            "column_min": 14,
+            "row_min": 302,
+            "column_max": 58,
+            "row_max": 349,
+            "width": 44,
+            "height": 47
+        },
+        {
+            "id": 8,
+            "content": "Gloomhav",
+            "column_min": 5,
+            "row_min": 355,
+            "column_max": 59,
+            "row_max": 364,
+            "width": 54,
+            "height": 9
+        },
+        {
+            "id": 9,
+            "content": "Ready",
+            "column_min": 68,
+            "row_min": 944,
+            "column_max": 98,
+            "row_max": 954,
+            "width": 30,
+            "height": 10
+        },
+        {
+            "id": 10,
+            "content": "Home",
+            "column_min": 130,
+            "row_min": 98,
+            "column_max": 164,
+            "row_max": 107,
+            "width": 34,
+            "height": 9
+        },
+        {
+            "id": 11,
+            "content": "Insert",
+            "column_min": 194,
+            "row_min": 98,
+            "column_max": 225,
+            "row_max": 107,
+            "width": 31,
+            "height": 9
+        },
+        {
+            "id": 12,
+            "content": "Book!",
+            "column_min": 269,
+            "row_min": 65,
+            "column_max": 299,
+            "row_max": 74,
+            "width": 30,
+            "height": 9
+        },
+        {
+            "id": 13,
+            "content": "Excel",
+            "column_min": 319,
+            "row_min": 65,
+            "column_max": 343,
+            "row_max": 74,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 14,
+            "content": "Page Layout",
+            "column_min": 257,
+            "row_min": 98,
+            "column_max": 327,
+            "row_max": 110,
+            "width": 70,
+            "height": 12
+        },
+        {
+            "id": 15,
+            "content": "Formulas",
+            "column_min": 357,
+            "row_min": 97,
+            "column_max": 409,
+            "row_max": 107,
+            "width": 52,
+            "height": 10
+        },
+        {
+            "id": 16,
+            "content": "Search",
+            "column_min": 456,
+            "row_min": 65,
+            "column_max": 490,
+            "row_max": 74,
+            "width": 34,
+            "height": 9
+        },
+        {
+            "id": 17,
+            "content": "Data",
+            "column_min": 438,
+            "row_min": 98,
+            "column_max": 463,
+            "row_max": 107,
+            "width": 25,
+            "height": 9
+        },
+        {
+            "id": 18,
+            "content": "Review",
+            "column_min": 493,
+            "row_min": 98,
+            "column_max": 532,
+            "row_max": 107,
+            "width": 39,
+            "height": 9
+        },
+        {
+            "id": 19,
+            "content": "View",
+            "column_min": 559,
+            "row_min": 98,
+            "column_max": 586,
+            "row_max": 107,
+            "width": 27,
+            "height": 9
+        },
+        {
+            "id": 20,
+            "content": "Developer",
+            "column_min": 614,
+            "row_min": 97,
+            "column_max": 673,
+            "row_max": 110,
+            "width": 59,
+            "height": 13
+        },
+        {
+            "id": 21,
+            "content": "Garrett",
+            "column_min": 687,
+            "row_min": 56,
+            "column_max": 723,
+            "row_max": 86,
+            "width": 36,
+            "height": 30
+        },
+        {
+            "id": 22,
+            "content": "Stephenson",
+            "column_min": 728,
+            "row_min": 66,
+            "column_max": 786,
+            "row_max": 78,
+            "width": 58,
+            "height": 12
+        },
+        {
+            "id": 23,
+            "content": "(GY",
+            "column_min": 798,
+            "row_min": 60,
+            "column_max": 822,
+            "row_max": 82,
+            "width": 24,
+            "height": 22
+        },
+        {
+            "id": 24,
+            "content": "Help",
+            "column_min": 701,
+            "row_min": 97,
+            "column_max": 726,
+            "row_max": 110,
+            "width": 25,
+            "height": 13
+        },
+        {
+            "id": 25,
+            "content": "\u2014_",
+            "column_min": 898,
+            "row_min": 68,
+            "column_max": 908,
+            "row_max": 69,
+            "width": 10,
+            "height": 1
+        },
+        {
+            "id": 26,
+            "content": "oo",
+            "column_min": 944,
+            "row_min": 64,
+            "column_max": 954,
+            "row_max": 74,
+            "width": 10,
+            "height": 10
+        },
+        {
+            "id": 27,
+            "content": "Power Pivot",
+            "column_min": 757,
+            "row_min": 98,
+            "column_max": 824,
+            "row_max": 107,
+            "width": 67,
+            "height": 9
+        },
+        {
+            "id": 28,
+            "content": "Script",
+            "column_min": 853,
+            "row_min": 98,
+            "column_max": 886,
+            "row_max": 110,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 29,
+            "content": "ab",
+            "column_min": 891,
+            "row_min": 97,
+            "column_max": 910,
+            "row_max": 107,
+            "width": 19,
+            "height": 10
+        },
+        {
+            "id": 30,
+            "content": "Share",
+            "column_min": 962,
+            "row_min": 97,
+            "column_max": 996,
+            "row_max": 107,
+            "width": 34,
+            "height": 10
+        },
+        {
+            "id": 31,
+            "content": "-\u2014\u2014+ +",
+            "column_min": 833,
+            "row_min": 927,
+            "column_max": 960,
+            "row_max": 962,
+            "width": 127,
+            "height": 35
+        },
+        {
+            "id": 32,
+            "content": "100%",
+            "column_min": 973,
+            "row_min": 943,
+            "column_max": 999,
+            "row_max": 951,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 33,
+            "content": "vied",
+            "column_min": 1408,
+            "row_min": 100,
+            "column_max": 1442,
+            "row_max": 130,
+            "width": 34,
+            "height": 30
+        },
+        {
+            "id": 34,
+            "content": "By 08",
+            "column_min": 1613,
+            "row_min": 106,
+            "column_max": 1685,
+            "row_max": 123,
+            "width": 72,
+            "height": 17
+        },
+        {
+            "id": 35,
+            "content": "=)",
+            "column_min": 1730,
+            "row_min": 102,
+            "column_max": 1751,
+            "row_max": 132,
+            "width": 21,
+            "height": 30
+        },
+        {
+            "id": 36,
+            "content": "ocrpy",
+            "column_min": 1063,
+            "row_min": 155,
+            "column_max": 1104,
+            "row_max": 167,
+            "width": 41,
+            "height": 12
+        },
+        {
+            "id": 37,
+            "content": "run.guipy",
+            "column_min": 1207,
+            "row_min": 151,
+            "column_max": 1277,
+            "row_max": 167,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "X||",
+            "column_min": 1289,
+            "row_min": 151,
+            "column_max": 1299,
+            "row_max": 162,
+            "width": 10,
+            "height": 11
+        },
+        {
+            "id": 39,
+            "content": "runbatchpy 1",
+            "column_min": 1351,
+            "row_min": 141,
+            "column_max": 1451,
+            "row_max": 173,
+            "width": 100,
+            "height": 32
+        },
+        {
+            "id": 40,
+            "content": "ip_region_proposal.py",
+            "column_min": 1523,
+            "row_min": 151,
+            "column_max": 1672,
+            "row_max": 167,
+            "width": 149,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "text_det| Dv",
+            "column_min": 1745,
+            "row_min": 149,
+            "column_max": 1844,
+            "row_max": 165,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "UIED-master",
+            "column_min": 1044,
+            "row_min": 186,
+            "column_max": 1130,
+            "row_max": 197,
+            "width": 86,
+            "height": 11
+        },
+        {
+            "id": 43,
+            "content": "UIED-master",
+            "column_min": 1150,
+            "row_min": 186,
+            "column_max": 1236,
+            "row_max": 197,
+            "width": 86,
+            "height": 11
+        },
+        {
+            "id": 44,
+            "content": "run_guipy % ScreenshotApp",
+            "column_min": 1283,
+            "row_min": 182,
+            "column_max": 1499,
+            "row_max": 201,
+            "width": 216,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "interactive",
+            "column_min": 1536,
+            "row_min": 176,
+            "column_max": 1612,
+            "row_max": 207,
+            "width": 76,
+            "height": 31
+        },
+        {
+            "id": 46,
+            "content": "workflow",
+            "column_min": 1621,
+            "row_min": 185,
+            "column_max": 1681,
+            "row_max": 199,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": "ssistant that",
+            "column_min": 1375,
+            "row_min": 400,
+            "column_max": 1491,
+            "row_max": 412,
+            "width": 116,
+            "height": 12
+        },
+        {
+            "id": 48,
+            "content": "guides",
+            "column_min": 1504,
+            "row_min": 400,
+            "column_max": 1556,
+            "row_max": 415,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 49,
+            "content": "al",
+            "column_min": 1402,
+            "row_min": 423,
+            "column_max": 1418,
+            "row_max": 435,
+            "width": 16,
+            "height": 12
+        },
+        {
+            "id": 50,
+            "content": "is:",
+            "column_min": 1439,
+            "row_min": 427,
+            "column_max": 1445,
+            "row_max": 435,
+            "width": 6,
+            "height": 8
+        },
+        {
+            "id": 51,
+            "content": "'{goal}'.\\n\"",
+            "column_min": 1470,
+            "row_min": 423,
+            "column_max": 1574,
+            "row_max": 438,
+            "width": 104,
+            "height": 15
+        },
+        {
+            "id": 52,
+            "content": "OCR de",
+            "column_min": 1457,
+            "row_min": 446,
+            "column_max": 1501,
+            "row_max": 458,
+            "width": 44,
+            "height": 12
+        },
+        {
+            "id": 53,
+            "content": "data",
+            "column_min": 1587,
+            "row_min": 446,
+            "column_max": 1621,
+            "row_max": 458,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 54,
+            "content": "as a",
+            "column_min": 1633,
+            "row_min": 450,
+            "column_max": 1667,
+            "row_max": 458,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 55,
+            "content": "JSON",
+            "column_min": 1680,
+            "row_min": 447,
+            "column_max": 1708,
+            "row_max": 458,
+            "width": 28,
+            "height": 11
+        },
+        {
+            "id": 56,
+            "content": "content\u2019",
+            "column_min": 1386,
+            "row_min": 470,
+            "column_max": 1445,
+            "row_max": 481,
+            "width": 59,
+            "height": 11
+        },
+        {
+            "id": 57,
+            "content": "field",
+            "column_min": 1466,
+            "row_min": 469,
+            "column_max": 1510,
+            "row_max": 481,
+            "width": 44,
+            "height": 12
+        },
+        {
+            "id": 58,
+            "content": "and",
+            "column_min": 1541,
+            "row_min": 469,
+            "column_max": 1547,
+            "row_max": 481,
+            "width": 6,
+            "height": 12
+        },
+        {
+            "id": 59,
+            "content": "bounding",
+            "column_min": 1559,
+            "row_min": 469,
+            "column_max": 1631,
+            "row_max": 484,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "box coo",
+            "column_min": 1643,
+            "row_min": 473,
+            "column_max": 1704,
+            "row_max": 481,
+            "width": 61,
+            "height": 8
+        },
+        {
+            "id": 61,
+            "content": "bs(texts, indent=2)}\\n\\n\"",
+            "column_min": 1360,
+            "row_min": 492,
+            "column_max": 1583,
+            "row_max": 507,
+            "width": 223,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "will",
+            "column_min": 1365,
+            "row_min": 514,
+            "column_max": 1399,
+            "row_max": 526,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 63,
+            "content": "be",
+            "column_min": 1414,
+            "row_min": 518,
+            "column_max": 1425,
+            "row_max": 520,
+            "width": 11,
+            "height": 2
+        },
+        {
+            "id": 64,
+            "content": "completing",
+            "column_min": 1439,
+            "row_min": 514,
+            "column_max": 1529,
+            "row_max": 529,
+            "width": 90,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "the full",
+            "column_min": 1540,
+            "row_min": 514,
+            "column_max": 1612,
+            "row_max": 526,
+            "width": 72,
+            "height": 12
+        },
+        {
+            "id": 66,
+            "content": "a",
+            "column_min": 1570,
+            "row_min": 404,
+            "column_max": 1574,
+            "row_max": 406,
+            "width": 4,
+            "height": 2
+        },
+        {
+            "id": 67,
+            "content": "UI",
+            "column_min": 1587,
+            "row_min": 401,
+            "column_max": 1602,
+            "row_max": 412,
+            "width": 15,
+            "height": 11
+        },
+        {
+            "id": 68,
+            "content": "automation",
+            "column_min": 1615,
+            "row_min": 404,
+            "column_max": 1704,
+            "row_max": 412,
+            "width": 89,
+            "height": 8
+        },
+        {
+            "id": 69,
+            "content": "task",
+            "column_min": 1716,
+            "row_min": 400,
+            "column_max": 1751,
+            "row_max": 412,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 70,
+            "content": "step-by",
+            "column_min": 1763,
+            "row_min": 401,
+            "column_max": 1822,
+            "row_max": 415,
+            "width": 59,
+            "height": 14
+        },
+        {
+            "id": 71,
+            "content": "tion",
+            "column_min": 1669,
+            "row_min": 610,
+            "column_max": 1704,
+            "row_max": 618,
+            "width": 35,
+            "height": 8
+        },
+        {
+            "id": 72,
+            "content": "would be:\\n\u2019",
+            "column_min": 1716,
+            "row_min": 606,
+            "column_max": 1820,
+            "row_max": 620,
+            "width": 104,
+            "height": 14
+        },
+        {
+            "id": 73,
+            "content": "\"right\": 150,",
+            "column_min": 1680,
+            "row_min": 628,
+            "column_max": 1794,
+            "row_max": 643,
+            "width": 114,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": "\u201cE",
+            "column_min": 1813,
+            "row_min": 628,
+            "column_max": 1822,
+            "row_max": 640,
+            "width": 9,
+            "height": 12
+        },
+        {
+            "id": 75,
+            "content": "TERMINAL]",
+            "column_min": 1372,
+            "row_min": 690,
+            "column_max": 1434,
+            "row_max": 699,
+            "width": 62,
+            "height": 9
+        },
+        {
+            "id": 76,
+            "content": "PORTS",
+            "column_min": 1463,
+            "row_min": 690,
+            "column_max": 1500,
+            "row_max": 699,
+            "width": 37,
+            "height": 9
+        },
+        {
+            "id": 77,
+            "content": "COMMENTS",
+            "column_min": 1530,
+            "row_min": 690,
+            "column_max": 1600,
+            "row_max": 699,
+            "width": 70,
+            "height": 9
+        },
+        {
+            "id": 78,
+            "content": "BJ",
+            "column_min": 1656,
+            "row_min": 692,
+            "column_max": 1666,
+            "row_max": 700,
+            "width": 10,
+            "height": 8
+        },
+        {
+            "id": 79,
+            "content": "Python",
+            "column_min": 1676,
+            "row_min": 691,
+            "column_max": 1716,
+            "row_max": 704,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 80,
+            "content": "OO",
+            "column_min": 1772,
+            "row_min": 687,
+            "column_max": 1788,
+            "row_max": 703,
+            "width": 16,
+            "height": 16
+        },
+        {
+            "id": 81,
+            "content": "+",
+            "column_min": 1830,
+            "row_min": 694,
+            "column_max": 1845,
+            "row_max": 697,
+            "width": 15,
+            "height": 3
+        },
+        {
+            "id": 82,
+            "content": "ax",
+            "column_min": 1861,
+            "row_min": 689,
+            "column_max": 1904,
+            "row_max": 700,
+            "width": 43,
+            "height": 11
+        },
+        {
+            "id": 83,
+            "content": "s] Input: C:\\Users\\Garrett\\AppData\\Local\\Temp\\tmpn_cyg",
+            "column_min": 1364,
+            "row_min": 761,
+            "column_max": 1848,
+            "row_max": 776,
+            "width": 484,
+            "height": 15
+        },
+        {
+            "id": 84,
+            "content": "bn_cygq_r.json",
+            "column_min": 1360,
+            "row_min": 782,
+            "column_max": 1479,
+            "row_max": 797,
+            "width": 119,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "s] Input: C:\\Users\\Garrett\\AppData\\Local\\Temp\\tmpn_cy",
+            "column_min": 1373,
+            "row_min": 803,
+            "column_max": 1848,
+            "row_max": 818,
+            "width": 475,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "bn_cygq_r.json",
+            "column_min": 1360,
+            "row_min": 824,
+            "column_max": 1479,
+            "row_max": 839,
+            "width": 119,
+            "height": 15
+        },
+        {
+            "id": 87,
+            "content": "[Merge Completed] Input:",
+            "column_min": 1051,
+            "row_min": 845,
+            "column_max": 1261,
+            "row_max": 860,
+            "width": 210,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "C:\\Users\\Garrett\\AppData\\Local\\Temp\\tmpn_cygq_r.png Output:",
+            "column_min": 1301,
+            "row_min": 845,
+            "column_max": 1801,
+            "row_max": 860,
+            "width": 500,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "data",
+            "column_min": 1814,
+            "row_min": 845,
+            "column_max": 1848,
+            "row_max": 857,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 90,
+            "content": "/output\\merge\\tmpn_cygq_r-",
+            "column_min": 1049,
+            "row_min": 866,
+            "column_max": 1279,
+            "row_max": 881,
+            "width": 230,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "jpg",
+            "column_min": 1283,
+            "row_min": 870,
+            "column_max": 1309,
+            "row_max": 881,
+            "width": 26,
+            "height": 11
+        },
+        {
+            "id": 92,
+            "content": "LLM",
+            "column_min": 1050,
+            "row_min": 888,
+            "column_max": 1075,
+            "row_max": 899,
+            "width": 25,
+            "height": 11
+        },
+        {
+            "id": 93,
+            "content": "response:",
+            "column_min": 1085,
+            "row_min": 891,
+            "column_max": 1146,
+            "row_max": 902,
+            "width": 61,
+            "height": 11
+        },
+        {
+            "id": 94,
+            "content": "{\u2018action': \u2018click\",",
+            "column_min": 1175,
+            "row_min": 887,
+            "column_max": 1342,
+            "row_max": 902,
+            "width": 167,
+            "height": 15
+        },
+        {
+            "id": 95,
+            "content": "\u2018left",
+            "column_min": 1358,
+            "row_min": 887,
+            "column_max": 1398,
+            "row_max": 899,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 96,
+            "content": "click_type\u2019:",
+            "column_min": 1049,
+            "row_min": 908,
+            "column_max": 1144,
+            "row_max": 923,
+            "width": 95,
+            "height": 15
+        },
+        {
+            "id": 97,
+            "content": "\u2018left'}",
+            "column_min": 1175,
+            "row_min": 908,
+            "column_max": 1227,
+            "row_max": 923,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 98,
+            "content": "Step",
+            "column_min": 1049,
+            "row_min": 930,
+            "column_max": 1084,
+            "row_max": 944,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 99,
+            "content": "1:",
+            "column_min": 1105,
+            "row_min": 939,
+            "column_max": 1108,
+            "row_max": 941,
+            "width": 3,
+            "height": 2
+        },
+        {
+            "id": 100,
+            "content": "Executing",
+            "column_min": 1121,
+            "row_min": 929,
+            "column_max": 1201,
+            "row_max": 944,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 101,
+            "content": "left click at",
+            "column_min": 1211,
+            "row_min": 929,
+            "column_max": 1326,
+            "row_max": 941,
+            "width": 115,
+            "height": 12
+        },
+        {
+            "id": 102,
+            "content": "(135, 160)",
+            "column_min": 1338,
+            "row_min": 929,
+            "column_max": 1424,
+            "row_max": 944,
+            "width": 86,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": ":",
+            "column_min": 1411,
+            "row_min": 897,
+            "column_max": 1414,
+            "row_max": 899,
+            "width": 3,
+            "height": 2
+        },
+        {
+            "id": 104,
+            "content": "110, \u2018top\u2019: 150, \u2018right\u2019: 160,",
+            "column_min": 1427,
+            "row_min": 887,
+            "column_max": 1693,
+            "row_max": 902,
+            "width": 266,
+            "height": 15
+        },
+        {
+            "id": 105,
+            "content": "\u2018bottom\u2019:",
+            "column_min": 1709,
+            "row_min": 887,
+            "column_max": 1783,
+            "row_max": 899,
+            "width": 74,
+            "height": 12
+        },
+        {
+            "id": 106,
+            "content": "170,",
+            "column_min": 1796,
+            "row_min": 888,
+            "column_max": 1828,
+            "row_max": 902,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 107,
+            "content": "A",
+            "column_min": 1891,
+            "row_min": 721,
+            "column_max": 1907,
+            "row_max": 737,
+            "width": 16,
+            "height": 16
+        },
+        {
+            "id": 108,
+            "content": "cit",
+            "column_min": 901,
+            "row_min": 963,
+            "column_max": 937,
+            "row_max": 976,
+            "width": 36,
+            "height": 13
+        },
+        {
+            "id": 109,
+            "content": "GopoT",
+            "column_min": 923,
+            "row_min": 997,
+            "column_max": 961,
+            "row_max": 1006,
+            "width": 38,
+            "height": 9
+        },
+        {
+            "id": 110,
+            "content": "Bm Google",
+            "column_min": 901,
+            "row_min": 1027,
+            "column_max": 960,
+            "row_max": 1041,
+            "width": 59,
+            "height": 14
+        },
+        {
+            "id": 111,
+            "content": "Bm Google",
+            "column_min": 901,
+            "row_min": 1059,
+            "column_max": 959,
+            "row_max": 1073,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 112,
+            "content": "Drive",
+            "column_min": 964,
+            "row_min": 1061,
+            "column_max": 990,
+            "row_max": 1070,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 113,
+            "content": "@oA2",
+            "column_min": 1017,
+            "row_min": 971,
+            "column_max": 1077,
+            "row_max": 986,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "Qin",
+            "column_min": 1296,
+            "row_min": 971,
+            "column_max": 1347,
+            "row_max": 986,
+            "width": 51,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "282,",
+            "column_min": 1353,
+            "row_min": 975,
+            "column_max": 1378,
+            "row_max": 986,
+            "width": 25,
+            "height": 11
+        },
+        {
+            "id": 116,
+            "content": "CRLF",
+            "column_min": 1577,
+            "row_min": 975,
+            "column_max": 1608,
+            "row_max": 985,
+            "width": 31,
+            "height": 10
+        },
+        {
+            "id": 117,
+            "content": "{}",
+            "column_min": 1627,
+            "row_min": 972,
+            "column_max": 1640,
+            "row_max": 985,
+            "width": 13,
+            "height": 13
+        },
+        {
+            "id": 118,
+            "content": "Python",
+            "column_min": 1650,
+            "row_min": 975,
+            "column_max": 1693,
+            "row_max": 988,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 119,
+            "content": "3.12.9",
+            "column_min": 1711,
+            "row_min": 975,
+            "column_max": 1747,
+            "row_max": 985,
+            "width": 36,
+            "height": 10
+        },
+        {
+            "id": 120,
+            "content": "(.venv\u2019: venv)",
+            "column_min": 1752,
+            "row_min": 975,
+            "column_max": 1835,
+            "row_max": 987,
+            "width": 83,
+            "height": 12
+        },
+        {
+            "id": 121,
+            "content": "tetzimage",
+            "column_min": 1164,
+            "row_min": 994,
+            "column_max": 1221,
+            "row_max": 1006,
+            "width": 57,
+            "height": 12
+        },
+        {
+            "id": 122,
+            "content": "ation",
+            "column_min": 1583,
+            "row_min": 995,
+            "column_max": 1608,
+            "row_max": 1003,
+            "width": 25,
+            "height": 8
+        },
+        {
+            "id": 123,
+            "content": "14 1:27 PM",
+            "column_min": 1452,
+            "row_min": 984,
+            "column_max": 1515,
+            "row_max": 1012,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 124,
+            "content": "unicharambigs.5",
+            "column_min": 1165,
+            "row_min": 1015,
+            "column_max": 1251,
+            "row_max": 1039,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 125,
+            "content": "11/10/2024 11:25 PM",
+            "column_min": 1405,
+            "row_min": 1022,
+            "column_max": 1512,
+            "row_max": 1031,
+            "width": 107,
+            "height": 9
+        },
+        {
+            "id": 126,
+            "content": "Chrome HTML Do.",
+            "column_min": 1549,
+            "row_min": 1022,
+            "column_max": 1644,
+            "row_max": 1031,
+            "width": 95,
+            "height": 9
+        },
+        {
+            "id": 127,
+            "content": "21 KB",
+            "column_min": 1706,
+            "row_min": 1022,
+            "column_max": 1733,
+            "row_max": 1031,
+            "width": 27,
+            "height": 9
+        },
+        {
+            "id": 128,
+            "content": "unicharset5",
+            "column_min": 1165,
+            "row_min": 1050,
+            "column_max": 1228,
+            "row_max": 1059,
+            "width": 63,
+            "height": 9
+        },
+        {
+            "id": 129,
+            "content": "wi",
+            "column_min": 1405,
+            "row_min": 1050,
+            "column_max": 1425,
+            "row_max": 1059,
+            "width": 20,
+            "height": 9
+        },
+        {
+            "id": 130,
+            "content": "02411:25PM",
+            "column_min": 1445,
+            "row_min": 1050,
+            "column_max": 1512,
+            "row_max": 1059,
+            "width": 67,
+            "height": 9
+        },
+        {
+            "id": 131,
+            "content": "Chrome",
+            "column_min": 1549,
+            "row_min": 1050,
+            "column_max": 1591,
+            "row_max": 1059,
+            "width": 42,
+            "height": 9
+        },
+        {
+            "id": 132,
+            "content": "HTML",
+            "column_min": 1597,
+            "row_min": 1040,
+            "column_max": 1623,
+            "row_max": 1068,
+            "width": 26,
+            "height": 28
+        },
+        {
+            "id": 133,
+            "content": "Do.",
+            "column_min": 1631,
+            "row_min": 1050,
+            "column_max": 1644,
+            "row_max": 1059,
+            "width": 13,
+            "height": 9
+        },
+        {
+            "id": 134,
+            "content": "64",
+            "column_min": 1855,
+            "row_min": 971,
+            "column_max": 1906,
+            "row_max": 987,
+            "width": 51,
+            "height": 16
+        }
+    ]
+}

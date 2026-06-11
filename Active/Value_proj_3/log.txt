@@ -1,0 +1,14 @@
+2025-08-15 15:13:04 - INFO - Kokoro English TTS Pipeline initialized successfully.
+2025-08-15 15:13:05 - INFO - Kokoro Spanish TTS Pipeline initialized successfully.
+2025-08-15 15:13:13 - INFO - Starting turn. Active set: 'All Tools'. Tools: 9
+2025-08-15 15:13:15 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 15:13:15 - INFO - AI Final Response: Hey there! How can I help you today? Need anything done on your computer or just want to chat?
+2025-08-15 15:13:26 - INFO - Starting turn. Active set: 'All Tools'. Tools: 9
+2025-08-15 15:13:28 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 15:13:28 - INFO - AI Final Response: Hi again! What's up? Need any assistance with your computer today?
+2025-08-15 15:13:36 - INFO - Starting turn. Active set: 'All Tools'. Tools: 9
+2025-08-15 15:13:38 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 15:13:38 - INFO - AI Final Response: Testing, testing… 1, 2, 3! Need me to help run any specific tests or check anything on your computer?
+2025-08-15 15:13:58 - INFO - Starting turn. Active set: 'All Tools'. Tools: 9
+2025-08-15 15:14:05 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 15:14:05 - INFO - AI Final Response: Claro! "Prueba, prueba... 1, 2, 3!" (That's how you test in Spanish). Let me know if there's anything else you'd like done.

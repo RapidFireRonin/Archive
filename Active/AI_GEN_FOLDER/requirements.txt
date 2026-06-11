@@ -1,0 +1,4 @@
+pydantic-ai[logfire]
+requests
+brave-search==0.1.1
+python-dotenv

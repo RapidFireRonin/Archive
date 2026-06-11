@@ -1,0 +1,747 @@
+{
+  "root": "C:\\Users\\Garrett\\Desktop",
+  "summary": {
+    "total_files": 30801,
+    "total_folders": 8323,
+    "total_size": 73867100623,
+    "items_scanned": 5259,
+    "truncated": false
+  },
+  "rules": "No deletion. Preserve hierarchy. Business/CPR defer unless backup confirmed. Installed games stay local.",
+  "items": [
+    {
+      "path": "%DESKTOP%",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        24,
+        24
+      ],
+      "ext": {
+        ".vortex_lnk": 8682,
+        ".py": 3485,
+        ".nif": 2138,
+        ".dds": 2044,
+        "[none]": 1667,
+        ".dll": 1246,
+        ".psc": 1213,
+        ".pex": 1132,
+        ".tri": 954,
+        ".jpg": 739,
+        ".exe": 675,
+        ".txt": 629
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        5
+      ],
+      "ext": {
+        ".py": 527,
+        ".exe": 494,
+        "[none]": 227,
+        ".pdb": 138,
+        ".dll": 129,
+        ".pyd": 128,
+        ".h": 124,
+        ".traineddata": 124,
+        ".txt": 103,
+        ".wav": 98,
+        ".pptx": 81,
+        ".pak": 61
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\OFFICE",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        1,
+        1
+      ],
+      "ext": {
+        ".iso": 2
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\School",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "counts": [
+        239,
+        9
+      ],
+      "ext": {
+        ".pdf": 320,
+        ".jpg": 236,
+        ".docx": 139,
+        ".pptx": 52,
+        ".lut": 27,
+        ".xlsx": 26,
+        ".ijm": 26,
+        ".png": 23,
+        ".txt": 14,
+        ".lnk": 12,
+        ".csv": 4,
+        "[none]": 4
+      },
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\CPR BUSINESS",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        10,
+        7
+      ],
+      "ext": {
+        ".jpg": 428,
+        ".pdf": 123,
+        ".xlsx": 40,
+        ".docx": 37,
+        ".png": 28,
+        ".download": 12,
+        ".css": 8,
+        ".jpeg": 5,
+        ".txt": 4,
+        ".xls": 4,
+        ".xlsm": 3,
+        ".doc": 2
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\For later",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        24,
+        5
+      ],
+      "ext": {
+        ".png": 156,
+        ".dll": 138,
+        ".pak": 58,
+        ".pdf": 45,
+        ".jpg": 34,
+        ".xml": 13,
+        ".exe": 11,
+        ".key": 8,
+        ".config": 5,
+        ".signature": 4,
+        ".zip": 3,
+        ".json": 3
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Fiverr Arbitrage and Brokering Blueprint - 11 videos",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        1
+      ],
+      "ext": {
+        ".mp4": 11
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Nathan_test",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        25,
+        8
+      ],
+      "ext": {
+        ".py": 1596,
+        "[none]": 719,
+        ".txt": 142,
+        ".typed": 94,
+        ".pyd": 64,
+        ".pyi": 59,
+        ".exe": 52,
+        ".pyc": 35,
+        ".sample": 28,
+        ".json": 7,
+        ".md": 6,
+        ".dll": 6
+      },
+      "signals": [
+        "project/code markers"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Browseer",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        12,
+        11
+      ],
+      "ext": {
+        ".py": 1329,
+        "[none]": 695,
+        ".txt": 103,
+        ".typed": 80,
+        ".pyd": 72,
+        ".pyc": 47,
+        ".exe": 35,
+        ".pyi": 31,
+        ".pxi": 27,
+        ".sample": 14,
+        ".cpp": 14,
+        ".hpp": 13
+      },
+      "signals": [
+        "project/code markers"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Drivers",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        2,
+        1
+      ],
+      "ext": {
+        ".zip": 2,
+        ".exe": 1
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\AGENT",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        1,
+        1
+      ],
+      "ext": {
+        ".png": 101,
+        ".exe": 55,
+        ".py": 27,
+        ".pyc": 17,
+        ".sample": 14,
+        "[none]": 13,
+        ".typ": 7,
+        ".pdf": 5,
+        ".json": 3,
+        ".bat": 2,
+        ".txt": 2,
+        ".db": 2
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\snes9x-1.62.3-win32-x64",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        10,
+        4
+      ],
+      "ext": {
+        ".txt": 5,
+        ".bml": 1,
+        "[none]": 1,
+        ".smc": 1,
+        ".000": 1,
+        ".001": 1,
+        ".002": 1,
+        ".003": 1,
+        ".srm": 1,
+        ".exe": 1,
+        ".conf": 1,
+        ".ext": 1
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Microsoft Office 15",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        0,
+        1
+      ],
+      "ext": {
+        ".exe": 2
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\DAILY",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        1,
+        1
+      ],
+      "ext": {
+        ".docx": 247,
+        ".xlsx": 247,
+        ".py": 1
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\N8N",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "Homelab",
+      "risk": "medium",
+      "counts": [
+        7,
+        5
+      ],
+      "ext": {
+        ".log": 4,
+        "[none]": 1,
+        ".sqlite": 1,
+        ".yaml": 1,
+        ".json": 1,
+        ".whl": 1
+      },
+      "signals": [
+        "structured folder",
+        "context: Homelab",
+        "match: n8n"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Storage Organizer",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        3,
+        2
+      ],
+      "ext": {
+        ".txt": 2,
+        ".json": 2,
+        ".bat": 1,
+        ".py": 1,
+        ".pyc": 1
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HOUSE_BUILDING",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        4,
+        1
+      ],
+      "ext": {
+        ".pdf": 18,
+        ".jpeg": 4,
+        ".jpg": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\WEBSITE_HTML",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        1,
+        2
+      ],
+      "ext": {
+        ".txt": 64,
+        ".zip": 6
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\MiniTool Partition Wizard 12",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        1
+      ],
+      "ext": {
+        ".png": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Browse_data",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        0,
+        13
+      ],
+      "ext": {},
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY\\Media",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        3
+      ],
+      "ext": {
+        ".pptx": 80,
+        ".pdf": 53,
+        ".aspx": 52,
+        ".jpg": 33,
+        ".mov": 32,
+        ".zip": 9,
+        ".download": 6,
+        ".png": 5,
+        ".css": 4,
+        ".docx": 2,
+        "[none]": 2,
+        ".txt": 2
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY\\Shared",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        4
+      ],
+      "ext": {
+        ".wav": 94,
+        ".log": 10,
+        ".m3u": 10,
+        ".docx": 2,
+        ".csv": 1,
+        ".pdf": 1,
+        "[none]": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY\\Projects",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        0,
+        4
+      ],
+      "ext": {
+        ".py": 526,
+        ".exe": 482,
+        "[none]": 223,
+        ".pdb": 138,
+        ".pyd": 128,
+        ".h": 124,
+        ".traineddata": 124,
+        ".dll": 108,
+        ".txt": 93,
+        ".pak": 58,
+        ".pyc": 55,
+        ".json": 54
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY\\Admin",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        0,
+        2
+      ],
+      "ext": {
+        ".hdd": 8,
+        ".hdi": 8,
+        ".dat": 7,
+        ".txt": 6,
+        ".exe": 4,
+        ".ini": 2,
+        ".xlsx": 2,
+        ".sta": 1,
+        ".zip": 1,
+        ".msg": 1,
+        ".url": 1
+      },
+      "signals": [
+        "structured folder"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\School\\School",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "School / Learning",
+      "risk": "high",
+      "counts": [
+        63,
+        13
+      ],
+      "ext": {
+        ".docx": 104,
+        ".jpg": 96,
+        ".pdf": 61,
+        ".pptx": 52,
+        ".lut": 27,
+        ".ijm": 26,
+        ".xlsx": 25,
+        ".png": 21,
+        ".txt": 14,
+        ".lnk": 11,
+        ".csv": 4,
+        "[none]": 4
+      },
+      "signals": [
+        "media/library content",
+        "context: School / Learning",
+        "match: school"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\CPR BUSINESS\\Outreach",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        29,
+        6
+      ],
+      "ext": {
+        ".jpg": 352,
+        ".pdf": 60,
+        ".xlsx": 34,
+        ".png": 20,
+        ".docx": 17,
+        ".jpeg": 5,
+        ".xls": 4,
+        ".xlsm": 3,
+        ".zip": 2,
+        ".webp": 1,
+        ".svg": 1,
+        ".accdb": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\HIERARCHY\\Games",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        51,
+        1
+      ],
+      "ext": {
+        ".url": 51,
+        ".dll": 21,
+        ".exe": 8,
+        ".bin": 4,
+        ".pak": 3,
+        ".txt": 2,
+        ".log": 2,
+        ".png": 2,
+        ".html": 2,
+        ".conf": 1,
+        ".py": 1,
+        ".mp3": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\For later\\tax",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "Personal",
+      "risk": "high",
+      "counts": [
+        0,
+        1
+      ],
+      "ext": {
+        ".png": 156,
+        ".dll": 138,
+        ".pak": 58,
+        ".xml": 13,
+        ".key": 8,
+        ".exe": 5,
+        ".config": 5,
+        ".signature": 4,
+        ".json": 3,
+        ".bin": 3,
+        ".csv": 2,
+        ".dat": 2
+      },
+      "signals": [
+        "media/library content",
+        "context: Personal",
+        "match: tax"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\CPR BUSINESS\\ARCHIVED_DOCS",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "high",
+      "counts": [
+        1,
+        4
+      ],
+      "ext": {
+        ".pdf": 50,
+        ".jpg": 37,
+        ".docx": 17,
+        ".download": 12,
+        ".css": 8,
+        ".png": 6,
+        ".xlsx": 6,
+        ".doc": 2,
+        "[none]": 2,
+        ".otf": 1,
+        ".txt": 1,
+        ".html": 1
+      },
+      "signals": [
+        "media/library content"
+      ]
+    },
+    {
+      "path": "%DESKTOP%\\Nathan_test\\venv",
+      "type": "folder",
+      "hint": "keep-together",
+      "context": "",
+      "risk": "medium",
+      "counts": [
+        2,
+        3
+      ],
+      "ext": {
+        ".py": 1551,
+        "[none]": 696,
+        ".txt": 133,
+        ".typed": 94,
+        ".pyd": 64,
+        ".pyi": 59,
+        ".exe": 50,
+        ".pyc": 9,
+        ".dll": 6,
+        ".pyx": 5,
+        ".h": 4,
+        ".md": 3
+      },
+      "signals": [
+        "structured folder"
+      ]
+    }
+  ]
+}

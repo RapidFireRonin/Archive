@@ -1,0 +1,109 @@
+{
+  "id": "247ec530",
+  "name": "create_calendar_entry",
+  "slug": "create_calendar_entry",
+  "desc": "Create a folder named 'calendar' on the desktop and add a text file entry for a specific day.",
+  "variables": [
+    "date_content"
+  ],
+  "preconditions": [],
+  "postconditions": [],
+  "tags": "calendar,desktop,automation",
+  "steps": [
+    {
+      "action": "command",
+      "target": "Create calendar folder on desktop",
+      "value": "",
+      "field_name": "",
+      "url": "",
+      "repair_hints": [],
+      "result": "ok"
+    },
+    {
+      "action": "run",
+      "target": "Create text file in calendar folder",
+      "value": "echo \"Meeting on {date_content}.\" > \"C:\\Users\\Garrett\\Desktop\\calendar\\{date_content}.txt\"",
+      "field_name": "Date Content",
+      "url": "",
+      "repair_hints": [],
+      "result": "ok"
+    }
+  ],
+  "saved": "2026-04-08T04:07:46.045545",
+  "runs": 0,
+  "last_run": null,
+  "versions": [
+    {
+      "id": "247ec530",
+      "name": "create_calendar_entry",
+      "slug": "create_calendar_entry",
+      "desc": "Create a folder named 'calendar' on the desktop and add a text file entry for a specific day.",
+      "variables": [
+        "date_content"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "tags": "calendar,desktop,automation",
+      "steps": [
+        {
+          "action": "command",
+          "target": "Create calendar folder on desktop",
+          "value": "",
+          "field_name": "",
+          "url": "",
+          "repair_hints": [],
+          "result": "ok"
+        },
+        {
+          "action": "run",
+          "target": "Create text file in calendar folder",
+          "value": "{date_content}",
+          "field_name": "Date Content",
+          "url": "",
+          "repair_hints": [],
+          "result": "ok"
+        }
+      ],
+      "saved": "2026-04-07T04:56:17.606312",
+      "runs": 0,
+      "last_run": null,
+      "version_saved": "2026-04-07T04:58:28.408221"
+    },
+    {
+      "id": "247ec530",
+      "name": "create_calendar_entry",
+      "slug": "create_calendar_entry",
+      "desc": "Create a folder named 'calendar' on the desktop and add a text file entry for a specific day.",
+      "variables": [
+        "date_content"
+      ],
+      "preconditions": [],
+      "postconditions": [],
+      "tags": "calendar,desktop,automation",
+      "steps": [
+        {
+          "action": "command",
+          "target": "Create calendar folder on desktop",
+          "value": "",
+          "field_name": "",
+          "url": "",
+          "repair_hints": [],
+          "result": "ok"
+        },
+        {
+          "action": "run",
+          "target": "Create text file in calendar folder",
+          "value": "echo \"Had a nice day yesterday.\" > \"C:\\\\Users\\\\Garrett\\\\Desktop\\\\calendar\\\\2026-04-05.txt\"",
+          "field_name": "Date Content",
+          "url": "",
+          "repair_hints": [],
+          "result": "ok"
+        }
+      ],
+      "saved": "2026-04-07T04:58:28.408221",
+      "runs": 0,
+      "last_run": null,
+      "version_saved": "2026-04-08T04:07:46.045545"
+    }
+  ]
+}

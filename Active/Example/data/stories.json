@@ -1,0 +1,128 @@
+[
+  {
+    "protagonist": "Sample Protagonist",
+    "days": 7,
+    "events": [
+      {
+        "day": 1,
+        "scenes": [
+          {
+            "name": "Breakfast",
+            "characters": [
+              "Mom",
+              "Dad"
+            ],
+            "description": "You wake up to breakfast.",
+            "choices": [
+              "Talk to Mom",
+              "Talk to Dad"
+            ]
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "scenes": [
+          {
+            "name": "School",
+            "characters": [
+              "Friend"
+            ],
+            "description": "You head to school.",
+            "choices": [
+              "Talk to Friend"
+            ]
+          }
+        ]
+      }
+    ],
+    "success_ending": "You correctly identify the infected!",
+    "failure_endings": [
+      "You are infected.",
+      "You failed to identify the infected."
+    ]
+  },
+  {
+    "protagonist": "Bob Rodenhauer",
+    "description": "Bob is a simple man working at a construction company.  He doesn't have any family at home.  He hates his job but isn't smart enough to do anything else.",
+    "days": 2,
+    "events": [
+      {
+        "day": 1,
+        "scenes": [
+          {
+            "name": "1st shift",
+            "description": "his work shift.",
+            "characters": [],
+            "choices": [
+              "is Erica a monster?"
+            ]
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "scenes": [
+          {
+            "name": "1st shift",
+            "description": "shift at work.",
+            "characters": [],
+            "choices": [
+              "Is Erica infected."
+            ]
+          }
+        ]
+      }
+    ],
+    "success_ending": "",
+    "failure_endings": []
+  },
+  {
+    "protagonist": "Marisa",
+    "description": "A beautiful girl with curly black hair.  She has 1 son and a husband;.",
+    "days": 7,
+    "events": [
+      {
+        "day": 1,
+        "scenes": [
+          {
+            "name": "In bed",
+            "description": "Marisa and her husband wake up in bed.",
+            "characters": [
+              "Garrett"
+            ],
+            "choices": [
+              "Get up"
+            ]
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "scenes": []
+      },
+      {
+        "day": 3,
+        "scenes": []
+      },
+      {
+        "day": 4,
+        "scenes": []
+      },
+      {
+        "day": 5,
+        "scenes": []
+      },
+      {
+        "day": 6,
+        "scenes": []
+      },
+      {
+        "day": 7,
+        "scenes": []
+      }
+    ],
+    "success_ending": "",
+    "failure_endings": []
+  }
+]

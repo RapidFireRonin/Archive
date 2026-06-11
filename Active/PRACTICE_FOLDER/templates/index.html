@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom's Taxonomy Learning App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="/static/css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid min-vh-100 d-flex align-items-center justify-content-center bg-gradient-primary">
+        <div class="row w-100">
+            <div class="col-lg-8 col-xl-6 mx-auto">
+                <div class="card shadow-lg border-0 rounded-4">
+                    <div class="card-header bg-primary text-white text-center py-4 rounded-top-4">
+                        <h1 class="display-5 fw-bold mb-2">
+                            <i class="fas fa-brain me-3"></i>
+                            Bloom's Taxonomy Learning
+                        </h1>
+                        <p class="lead mb-0">Master any topic through the six levels of learning</p>
+                    </div>
+                    <div class="card-body p-5">
+                        <form id="learningForm" class="needs-validation" novalidate>
+                            <div class="row g-4">
+                                <div class="col-12">
+                                    <label for="topic" class="form-label fw-semibold text-primary">
+                                        <i class="fas fa-book me-2"></i>What do you want to learn?
+                                    </label>
+                                    <input type="text" class="form-control form-control-lg" id="topic" name="topic" required>
+                                    <div class="invalid-feedback">Please enter a learning topic.</div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="learning_objectives" class="form-label fw-semibold text-primary">
+                                        <i class="fas fa-target me-2"></i>Learning Objectives
+                                    </label>
+                                    <textarea class="form-control" id="learning_objectives" name="learning_objectives" rows="3" placeholder="What specific outcomes do you want to achieve?" required></textarea>
+                                    <div class="invalid-feedback">Please enter learning objectives.</div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="target_audience" class="form-label fw-semibold text-primary">
+                                        <i class="fas fa-users me-2"></i>Target Audience
+                                    </label>
+                                    <select class="form-select" id="target_audience" name="target_audience" required>
+                                        <option value="">Choose...</option>
+                                        <option value="elementary">Elementary School</option>
+                                        <option value="middle_school">Middle School</option>
+                                        <option value="high_school">High School</option>
+                                        <option value="college">College</option>
+                                        <option value="adult_learner">Adult Learner</option>
+                                        <option value="professional">Professional</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select target audience.</div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="time_constraint" class="form-label fw-semibold text-primary">
+                                        <i class="fas fa-clock me-2"></i>Time Available
+                                    </label>
+                                    <select class="form-select" id="time_constraint" name="time_constraint" required>
+                                        <option value="">Choose...</option>
+                                        <option value="30_minutes">30 minutes</option>
+                                        <option value="1_hour">1 hour</option>
+                                        <option value="2_hours">2 hours</option>
+                                        <option value="half_day">Half day</option>
+                                        <option value="full_day">Full day</option>
+                                        <option value="multiple_days">Multiple days</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select time constraint.</div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="learning_style" class="form-label fw-semibold text-primary">
+                                        <i class="fas fa-palette me-2"></i>Preferred Learning Style
+                                    </label>
+                                    <div class="row g-2">
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="learning_style" id="visual" value="visual" required>
+                                                <label class="form-check-label" for="visual">
+                                                    <i class="fas fa-eye me-2"></i>Visual
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="learning_style" id="auditory" value="auditory" required>
+                                                <label class="form-check-label" for="auditory">
+                                                    <i class="fas fa-ear me-2"></i>Auditory
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="learning_style" id="kinesthetic" value="kinesthetic" required>
+                                                <label class="form-check-label" for="kinesthetic">
+                                                    <i class="fas fa-hand-paper me-2"></i>Kinesthetic
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="invalid-feedback d-block">Please select a learning style.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="row mt-5">
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100 py-3 fw-bold">
+                                        <i class="fas fa-rocket me-2"></i>
+                                        Start Learning Journey
+                                        <i class="fas fa-arrow-right ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Form validation and submission
+        document.getElementById('learningForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            
+            console.log('Form submission started...');
+            
+            // Check if form is valid
+            if (this.checkValidity()) {
+                console.log('Form is valid, submitting...');
+                const formData = new FormData(this);
+                const profile = Object.fromEntries(formData.entries());
+                
+                console.log('Profile data:', profile);
+                
+                try {
+                    console.log('Sending request to /api/set-profile...');
+                    const response = await fetch('/api/set-profile', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(profile)
+                    });
+                    
+                    console.log('Response status:', response.status);
+                    console.log('Response headers:', response.headers);
+                    
+                    if (response.ok) {
+                        const responseData = await response.json();
+                        console.log('Response data:', responseData);
+                        // Store profile in localStorage for the dashboard
+                        localStorage.setItem('userProfile', JSON.stringify(profile));
+                        console.log('Redirecting to dashboard...');
+                        window.location.href = '/dashboard';
+                    } else {
+                        const errorData = await response.text();
+                        console.error('Server error:', errorData);
+                        alert('Error saving profile. Please try again.');
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    alert('Error saving profile. Please try again.');
+                }
+            } else {
+                console.log('Form validation failed');
+            }
+            
+            this.classList.add('was-validated');
+        });
+    </script>
+</body>
+</html>

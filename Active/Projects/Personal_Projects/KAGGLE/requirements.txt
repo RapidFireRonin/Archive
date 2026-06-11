@@ -1,0 +1,6 @@
+PyQt5
+SQLAlchemy
+openai
+anthropic
+requests
+python-dotenv

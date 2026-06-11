@@ -1,0 +1,72 @@
+2024-06-13 22:09:55,276:INFO:Mouse moved to position (500, 458)
+2024-06-13 22:10:21,021:INFO:Mouse moved to position (500, 458)
+2024-06-13 22:10:28,898:INFO:Mouse moved to position (500, 458)
+2024-06-13 22:10:41,962:INFO:Mouse moved to position (500, 458)
+2024-06-13 22:10:43,555:INFO:Mouse clicked at position (500, 458)
+2024-06-13 22:10:46,718:INFO:Typed text: Hello
+2024-06-13 22:10:51,567:INFO:Typed text: Hello
+2024-06-13 22:10:53,021:INFO:Typed text: Hello
+2024-06-13 22:10:54,573:INFO:Typed text: Hello
+2024-06-13 22:11:04,047:INFO:Opened browser and navigated to google.com
+2024-06-13 22:11:12,160:INFO:Opened browser and navigated to google.com
+2024-06-13 22:14:39,198:ERROR:unknown file extension: 
+2024-06-13 22:14:48,059:ERROR:unknown file extension: 
+2024-06-13 22:14:58,072:INFO:Opened application: notepad
+2024-06-13 22:15:05,179:INFO:Opened application: google
+2024-06-13 22:15:12,650:INFO:Opened application: steam
+2024-06-13 22:15:29,482:INFO:Pressed hotkey: z + u
+2024-06-13 22:15:31,017:INFO:Pressed hotkey: z + u
+2024-06-13 22:15:31,850:INFO:Pressed hotkey: z + u
+2024-06-13 22:15:32,506:INFO:Pressed hotkey: z + u
+2024-06-13 22:15:41,893:INFO:Mouse dragged to (500, 500)
+2024-06-13 22:15:47,146:INFO:Mouse dragged to (500, 500)
+2024-06-13 22:15:54,475:INFO:Mouse moved to (500, 500)
+2024-06-13 22:17:15,274:INFO:Opened application: gobbly gord
+2024-06-13 22:17:30,166:INFO:Opened application: age of empires
+2024-06-13 22:17:38,106:INFO:Opened application: DOTA 2
+2024-06-13 22:17:50,822:INFO:Opened application: HALO
+2024-06-13 22:18:30,719:INFO:Added custom action: Test - Command: move_mouse - Args: 500, 100
+2024-06-13 22:18:35,418:INFO:Mouse moved to (500,  100)
+2024-06-13 22:18:50,394:INFO:Added custom action: testy - Command: click mouse - Args: 300, 100
+2024-06-13 22:18:54,427:INFO:Mouse moved to (500,  100)
+2024-06-13 22:18:58,501:ERROR:Error executing action 'testy': 'AutomationApp' object has no attribute 'click mouse'
+2024-06-13 22:19:02,938:INFO:Mouse moved to (500,  100)
+2024-06-13 22:19:05,252:ERROR:Error executing action 'testy': 'AutomationApp' object has no attribute 'click mouse'
+2024-06-13 22:19:20,856:INFO:Added custom action: move - Command: move_mouse - Args: 500, 500
+2024-06-13 22:19:23,423:INFO:Mouse moved to (500,  100)
+2024-06-13 22:19:25,758:ERROR:Error executing action 'testy': 'AutomationApp' object has no attribute 'click mouse'
+2024-06-13 22:19:26,911:INFO:Mouse moved to (500,  500)
+2024-06-13 22:19:40,490:INFO:Added custom action: test - Command: move_mouse - Args: 300, 300
+2024-06-13 22:19:51,539:INFO:Added custom action: bon - Command: move_mouse - Args: 200, 300
+2024-06-13 22:19:54,635:INFO:Mouse moved to (300,  300)
+2024-06-13 22:19:55,792:INFO:Mouse moved to (200,  300)
+2024-06-13 22:21:26,233:INFO:Added custom action: s - Command: screenshot - Args: 
+2024-06-13 22:25:45,916:INFO:Added action: create - Command: file - Args: Text
+2024-06-13 22:25:51,798:ERROR:Error executing action 'create': 'AutomationApp' object has no attribute 'file'
+2024-06-13 22:30:15,976:INFO:Added action: Test - Command: create_file - Args: Files
+2024-06-13 22:30:18,264:INFO:Created file: Files
+2024-06-13 22:30:48,940:INFO:Created file: Files
+2024-06-13 22:30:49,747:INFO:Created file: Files
+2024-06-13 22:35:43,131:INFO:Added action: test - Command: create_file - Target: Hello - Content: This is a test
+2024-06-13 22:35:45,863:INFO:Created file: C:\Users\Garrett\Desktop\path\Hello with content: This is a test
+2024-06-13 22:36:01,295:INFO:Created file: C:\Users\Garrett\Desktop\path\Hello with content: This is a test
+2024-06-13 22:37:01,452:INFO:Added action: Test - Command: create_folder - Target: HTR - Content: TH
+2024-06-13 22:37:04,475:INFO:Created folder: C:\Users\Garrett\Desktop\path\HTR
+2024-06-13 22:41:36,331:INFO:Added action: Test - Command: create_folder - Target: C:/Users/Garrett/Desktop/path/HTR - Content: 
+2024-06-13 22:41:38,637:INFO:Created folder: C:/Users/Garrett/Desktop/path/HTR
+2024-06-13 22:41:48,287:INFO:Created folder: C:/Users/Garrett/Desktop/path/HTR
+2024-06-13 22:41:49,727:INFO:Created folder: C:/Users/Garrett/Desktop/path/HTR
+2024-06-13 22:42:04,609:INFO:Edited action: Test - Command: create_folder - Target: GOT - Content: 
+2024-06-13 22:42:06,910:INFO:Created folder: C:\Users\Garrett\Desktop\path\GOT
+2024-06-13 22:42:26,376:INFO:Edited action: Test - Command: create_file - Target: C:/Users/Garrett/Desktop/path/GOT - Content: TEST
+2024-06-13 22:42:28,713:INFO:Created file: C:/Users/Garrett/Desktop/path/GOT.txt with content: TEST
+2024-06-13 22:45:51,214:INFO:Added action: Test - Command: create_file - Target: C:/Users/Garrett/Desktop/path/GOT - Content: textst
+2024-06-13 22:45:54,123:INFO:Created file: C:/Users/Garrett/Desktop/path/GOT.txt with content: textst
+2024-06-13 22:48:28,588:INFO:Added action: GET - Command: create_file - Target: C:/Users/Garrett/Desktop/path/HTR - Content: HTY
+2024-06-13 22:48:30,736:INFO:Created file: C:/Users/Garrett/Desktop/path/HTR.txt with content: HTY
+2024-06-13 22:48:54,461:INFO:Edited action: GET - Command: create_file - Target: C:/Users/Garrett/Desktop/path/HTR - Content: HTY HELLLO
+2024-06-13 22:48:58,123:INFO:Created file: C:/Users/Garrett/Desktop/path/HTR.txt with content: HTY HELLLO
+2024-06-13 22:51:45,241:INFO:Added action: jok - Command: create_file - Target: C:/Users/Garrett/Desktop/path/HTR - Content: mik
+2024-06-13 22:51:47,392:INFO:Created file: C:/Users/Garrett/Desktop/path/HTR.txt with content: mik
+2024-06-13 22:52:13,618:INFO:Edited action: jok - Command: create_folder - Target: C:/Users/Garrett/Desktop/path/HTR - Content: mik
+2024-06-13 22:52:15,764:INFO:Created folder: C:/Users/Garrett/Desktop/path/HTR

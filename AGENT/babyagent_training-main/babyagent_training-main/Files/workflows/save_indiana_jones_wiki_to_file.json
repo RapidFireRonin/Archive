@@ -1,0 +1,81 @@
+{
+  "id": "70e53643",
+  "name": "save_indiana_jones_wiki_to_file",
+  "slug": "save_indiana_jones_wiki_to_file",
+  "desc": "Go to Wikipedia page, copy all text, save to desktop as text file.",
+  "variables": [
+    "application_name",
+    "file_path"
+  ],
+  "tags": "wikipedia,file,save,text",
+  "steps": [
+    {
+      "action": "run_command",
+      "target": "Fetch Wikipedia text and save to file via Command Prompt",
+      "value": "cmd /c \"curl -s https://en.wikipedia.org/wiki/Indiana_Jones | powershell -command \\\"$input | Out-String\\\"\" > \"{file_path}\"",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "run_command",
+      "target": "Confirm file was saved",
+      "value": "cmd /c dir \"{file_path}\"",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "hotkey",
+      "target": "Copy selected text",
+      "value": "ctrl+c",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "run_command",
+      "target": "Open Notepad",
+      "value": "{application_name}",
+      "field_name": "Application Name",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "hotkey",
+      "target": "Paste text into Notepad",
+      "value": "ctrl+v",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "hotkey",
+      "target": "Open save dialog in Notepad",
+      "value": "ctrl+s",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "type",
+      "target": "Type file name in save dialog",
+      "value": "{file_path}",
+      "field_name": "File Path",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "press",
+      "target": "Press Enter to save",
+      "value": "enter",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    }
+  ],
+  "saved": "2026-04-07T02:45:30.247192",
+  "runs": 1,
+  "last_run": "2026-04-07T02:47:07.999959"
+}9"
+}

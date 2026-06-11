@@ -1,0 +1,368 @@
+{
+  "open_browser": {
+    "code": "import webbrowser\nwebbrowser.open(url)\nprint(f'Opened: {url}')",
+    "args": {
+      "url": "str"
+    },
+    "description": "Open the given URL in the default web browser and print confirmation",
+    "dependencies": []
+  },
+  "search_google": {
+    "code": "import webbrowser\nwebbrowser.open(f'https://www.google.com/search?q={query}')",
+    "args": {
+      "query": "str"
+    },
+    "description": "Search Google for the given query",
+    "dependencies": []
+  },
+  "download_file": {
+    "code": "import urllib.request\nurllib.request.urlretrieve(url, dest)",
+    "args": {
+      "url": "str",
+      "dest": "str"
+    },
+    "description": "Download a file from a URL to a destination path",
+    "dependencies": []
+  },
+  "download_youtube": {
+    "code": "from pytube import YouTube\nYouTube(url).streams.first().download(dest)",
+    "args": {
+      "url": "str",
+      "dest": "str"
+    },
+    "description": "Download a YouTube video to the destination folder",
+    "dependencies": [
+      "pytube"
+    ]
+  },
+  "ping": {
+    "code": "import os\nos.system(f'ping {host}')",
+    "args": {
+      "host": "str"
+    },
+    "description": "Ping a host (domain or IP) and show the result",
+    "dependencies": []
+  },
+  "get_ip": {
+    "code": "import socket\nprint(socket.gethostbyname(socket.gethostname()))",
+    "args": {},
+    "description": "Get your local IP address",
+    "dependencies": []
+  },
+  "speedtest": {
+    "code": "import speedtest\nst = speedtest.Speedtest()\nprint(f\"Download: {st.download()/1000000:.2f} Mbps, Upload: {st.upload()/1000000:.2f} Mbps\")",
+    "args": {},
+    "description": "Run a speedtest for download and upload speeds",
+    "dependencies": [
+      "speedtest-cli"
+    ]
+  },
+  "battery_status": {
+    "code": "import psutil\nbattery = psutil.sensors_battery()\nif battery:\n    print(f\"Charge: {battery.percent}%, Plugged in: {battery.power_plugged}\")\nelse:\n    print(\"Battery information not available.\")",
+    "args": {},
+    "description": "Show battery status and percentage",
+    "dependencies": [
+      "psutil"
+    ]
+  },
+  "cpu_usage": {
+    "code": "import psutil\nprint(f\"CPU Usage: {psutil.cpu_percent(interval=1)}%\")",
+    "args": {},
+    "description": "Show current CPU usage percent",
+    "dependencies": [
+      "psutil"
+    ]
+  },
+  "memory_usage": {
+    "code": "import psutil\nmem = psutil.virtual_memory()\nprint(f\"Total: {mem.total // (1024**3)}GB, Used: {mem.used // (1024**3)}GB, Percent: {mem.percent}%\")",
+    "args": {},
+    "description": "Show current memory (RAM) usage",
+    "dependencies": [
+      "psutil"
+    ]
+  },
+  "disk_usage": {
+    "code": "import psutil\ndu = psutil.disk_usage(drive)\nprint(f\"Disk {drive} - Total: {du.total // (1024**3)}GB, Used: {du.used // (1024**3)}GB, Free: {du.free // (1024**3)}GB, Percent: {du.percent}%\")",
+    "args": {
+      "drive": "str"
+    },
+    "description": "Show disk usage for a given drive (e.g., C:/ or /)",
+    "dependencies": [
+      "psutil"
+    ]
+  },
+  "list_windows": {
+    "code": "import pygetwindow as gw\nprint([w.title for w in gw.getAllWindows() if w.title])",
+    "args": {},
+    "description": "List all open window titles",
+    "dependencies": [
+      "PyGetWindow"
+    ]
+  },
+  "focus_window": {
+    "code": "import pygetwindow as gw\nwins = gw.getWindowsWithTitle(title)\nif wins:\n    wins[0].activate()\n    print(f\"Focused window: {title}\")\nelse:\n    print(f\"Window with title '{title}' not found.\")",
+    "args": {
+      "title": "str"
+    },
+    "description": "Focus a window by its title",
+    "dependencies": [
+      "PyGetWindow"
+    ]
+  },
+  "close_window": {
+    "code": "import pygetwindow as gw\nwins = gw.getWindowsWithTitle(title)\nif wins:\n    wins[0].close()\n    print(f\"Closed window: {title}\")\nelse:\n    print(f\"Window with title '{title}' not found.\")",
+    "args": {
+      "title": "str"
+    },
+    "description": "Close a window by its title",
+    "dependencies": [
+      "PyGetWindow"
+    ]
+  },
+  "exec_terminal": {
+    "code": "import subprocess\nresult = subprocess.run(command, shell=True, capture_output=True, text=True, check=False)\noutput = result.stdout if result.stdout else ''\nerror = result.stderr if result.stderr else ''\nif output and error:\n    print(f\"Output:\\n{output}\\nError:\\n{error}\")\nelif output:\n    print(output)\nelif error:\n    print(f\"Error:\\n{error}\")\nelse:\n    print(\"Command executed with no output or error.\")",
+    "args": {
+      "command": "str"
+    },
+    "description": "Execute a terminal command and print output/errors",
+    "dependencies": []
+  },
+  "os_info": {
+    "code": "import platform\nprint(platform.platform())",
+    "args": {},
+    "description": "Show operating system information",
+    "dependencies": []
+  },
+  "env_var": {
+    "code": "import os\nprint(os.environ.get(var, f\"Environment variable '{var}' not found.\"))",
+    "args": {
+      "var": "str"
+    },
+    "description": "Get the value of an environment variable",
+    "dependencies": []
+  },
+  "list_users": {
+    "code": "import subprocess\nif os.name == 'nt':\n    print(subprocess.getoutput('net user'))\nelse:\n    print(\"List users is currently Windows only (net user).\")",
+    "args": {},
+    "description": "List all users on the system (Windows only)",
+    "dependencies": []
+  },
+  "open_file": {
+    "code": "import os\nimport subprocess\nimport sys\nif sys.platform == 'win32':\n    os.startfile(path)\nelif sys.platform == 'darwin': # macOS\n    subprocess.call(['open', path])\nelse: # Linux and other UNIX-like\n    subprocess.call(['xdg-open', path])\nprint(f\"Attempted to open: {path}\")",
+    "args": {
+      "path": "str"
+    },
+    "description": "Open a file or folder at the given path with the default application",
+    "dependencies": []
+  },
+  "create_folder": {
+    "code": "import os\nos.makedirs(folder, exist_ok=True)\nprint(f'Created folder (or it already existed): {folder}')",
+    "args": {
+      "folder": "str"
+    },
+    "description": "Create a folder at the given path",
+    "dependencies": []
+  },
+  "delete_file": {
+    "code": "import os\nif os.path.exists(path):\n    os.remove(path)\n    print(f\"Deleted file: {path}\")\nelse:\n    print(f\"File not found: {path}\")",
+    "args": {
+      "path": "str"
+    },
+    "description": "Delete a file at the given path",
+    "dependencies": []
+  },
+  "move_file": {
+    "code": "import shutil\nshutil.move(src, dst)\nprint(f\"Moved {src} to {dst}\")",
+    "args": {
+      "src": "str",
+      "dst": "str"
+    },
+    "description": "Move a file from src to dst",
+    "dependencies": []
+  },
+  "copy_file": {
+    "code": "import shutil\nshutil.copy(src, dst)\nprint(f\"Copied {src} to {dst}\")",
+    "args": {
+      "src": "str",
+      "dst": "str"
+    },
+    "description": "Copy a file from src to dst",
+    "dependencies": []
+  },
+  "list_files": {
+    "code": "import os\nprint(os.listdir(folder))",
+    "args": {
+      "folder": "str"
+    },
+    "description": "List all files and folders in the given directory",
+    "dependencies": []
+  },
+  "shutdown": {
+    "code": "import os\nif os.name == 'nt':\n    os.system('shutdown /s /t 1')\nelse:\n    os.system('sudo shutdown now') # May require passwordless sudo for this user\nprint(\"Initiated shutdown sequence.\")",
+    "args": {},
+    "description": "Shutdown the computer (Windows: immediate, Linux: 'sudo shutdown now')",
+    "dependencies": []
+  },
+  "restart": {
+    "code": "import os\nif os.name == 'nt':\n    os.system('shutdown /r /t 1')\nelse:\n    os.system('sudo reboot') # May require passwordless sudo for this user\nprint(\"Initiated restart sequence.\")",
+    "args": {},
+    "description": "Restart the computer (Windows: immediate, Linux: 'sudo reboot')",
+    "dependencies": []
+  },
+  "lock": {
+    "code": "import os\nimport ctypes\nif os.name == 'nt':\n    ctypes.windll.user32.LockWorkStation()\n    print(\"Workstation locked (Windows only).\")\nelse:\n    # Common lock commands for Linux desktop environments\n    # This might not cover all cases\n    commands = [\n        'gnome-screensaver-command -l', # GNOME\n        'mate-screensaver-command -l',  # MATE\n        'cinnamon-screensaver-command -l', # Cinnamon\n        'qdbus org.freedesktop.ScreenSaver /ScreenSaver Lock', # KDE via D-Bus\n        'xscreensaver-command -lock' # XScreenSaver\n    ]\n    locked = False\n    for cmd in commands:\n        if os.system(cmd + ' >/dev/null 2>&1') == 0:\n            print(f\"Attempted to lock screen using: {cmd.split()[0]}\")\n            locked = True\n            break\n    if not locked:\n        print(\"Could not determine how to lock the screen on this Linux system.\")",
+    "args": {},
+    "description": "Lock the computer (Windows: direct, Linux: tries common DE commands)",
+    "dependencies": []
+  },
+  "show_time": {
+    "code": "from datetime import datetime\nprint(datetime.now().strftime('%Y-%m-%d %H:%M:%S'))",
+    "args": {},
+    "description": "Show the current date and time",
+    "dependencies": []
+  },
+  "tasklist": {
+    "code": "import os\nif os.name == 'nt':\n    os.system('tasklist')\nelse:\n    os.system('ps aux') # Common Linux equivalent\nprint(\"Displayed process list.\")",
+    "args": {},
+    "description": "Show all running processes (Windows: tasklist, Linux: ps aux)",
+    "dependencies": []
+  },
+  "kill_process": {
+    "code": "import os\nif os.name == 'nt':\n    os.system(f'taskkill /IM \"{process}\" /F')\nelse:\n    os.system(f'pkill -f \"{process}\"') # Kills processes matching name/command line\nprint(f\"Attempted to kill process(es) matching: {process}\")",
+    "args": {
+      "process": "str"
+    },
+    "description": "Kill a process by name (Windows: taskkill, Linux: pkill -f)",
+    "dependencies": []
+  },
+  "play_sound": {
+    "code": "import os\nif os.name == 'nt':\n    import winsound\n    winsound.PlaySound(sound_path, winsound.SND_FILENAME)\n    print(f\"Played sound: {sound_path} (Windows only)\")\nelse:\n    # Linux options: paplay (PulseAudio), aplay (ALSA)\n    if os.system(f'paplay \"{sound_path}\" >/dev/null 2>&1') == 0:\n        print(f\"Played sound with paplay: {sound_path}\")\n    elif os.system(f'aplay \"{sound_path}\" >/dev/null 2>&1') == 0:\n        print(f\"Played sound with aplay: {sound_path}\")\n    else:\n        print(f\"Could not play sound on Linux: {sound_path}. Try installing paplay or aplay.\")",
+    "args": {
+      "sound_path": "str"
+    },
+    "description": "Play a .wav sound file (Windows: direct, Linux: tries paplay/aplay)",
+    "dependencies": []
+  },
+  "speak_text": {
+    "code": "engine = None\ntry:\n    import pyttsx3\n    engine = pyttsx3.init()\nexcept ImportError:\n    print(\"pyttsx3 library not found. Please install it: pip install pyttsx3\")\nexcept Exception as e:\n    print(f\"Error initializing pyttsx3: {e}\")\n\nif engine:\n    engine.say(text)\n    engine.runAndWait()\n    print(f\"Spoke: {text}\")\nelse:\n    # Fallback for systems without pyttsx3 or where it fails\n    import os\n    if os.name == 'nt':\n        print(\"pyttsx3 failed, Windows TTS not implemented as fallback here.\")\n    elif sys.platform == 'darwin': # macOS\n        os.system(f'say \"{text}\"')\n        print(f\"Spoke (using macOS say): {text}\")\n    else: # Linux, try espeak\n        if os.system(f'espeak \"{text}\" >/dev/null 2>&1') == 0:\n            print(f\"Spoke (using espeak): {text}\")\n        else:\n            print(\"Text-to-speech failed. pyttsx3 not working and no simple fallback available.\")",
+    "args": {
+      "text": "str"
+    },
+    "description": "Speak the given text aloud using text-to-speech (pyttsx3, with OS fallbacks)",
+    "dependencies": [
+      "pyttsx3"
+    ]
+  },
+  "calc": {
+    "code": "import ast\nimport operator as op\n# Supported operators\noperators = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul,\n             ast.Div: op.truediv, ast.Pow: op.pow, ast.BitXor: op.xor,\n             ast.USub: op.neg}\ndef eval_expr(node):\n    if isinstance(node, ast.Num):\n        return node.n\n    elif isinstance(node, ast.BinOp):\n        return operators[type(node.op)](eval_expr(node.left), eval_expr(node.right))\n    elif isinstance(node, ast.UnaryOp):\n        return operators[type(node.op)](eval_expr(node.operand))\n    else:\n        raise TypeError(node)\ntry:\n    result = eval_expr(ast.parse(expression, mode='eval').body)\n    print(result)\nexcept (TypeError, SyntaxError, KeyError):\n    print(f\"Invalid or unsupported math expression: {expression}\")\nexcept Exception as e:\n    print(f\"Error calculating '{expression}': {e}\")",
+    "args": {
+      "expression": "str"
+    },
+    "description": "Evaluate a safe math expression and print the result (supports +, -, *, /, **)",
+    "dependencies": []
+  },
+  "clipboard_copy": {
+    "code": "import pyperclip\npyperclip.copy(text)\nprint(\"Text copied to clipboard.\")",
+    "args": {
+      "text": "str"
+    },
+    "description": "Copy text to the clipboard",
+    "dependencies": [
+      "pyperclip"
+    ]
+  },
+  "clipboard_paste": {
+    "code": "import pyperclip\nprint(pyperclip.paste())",
+    "args": {},
+    "description": "Paste and print the current clipboard contents",
+    "dependencies": [
+      "pyperclip"
+    ]
+  },
+  "take_screenshot": {
+    "code": "try:\n    import pyautogui\n    screenshot = pyautogui.screenshot()\n    screenshot.save(path)\n    print(f\"Screenshot saved to {path}\")\nexcept ImportError:\n    print(\"pyautogui library not found. Please install it: pip install pyautogui\")\nexcept Exception as e:\n    print(f\"Error taking screenshot: {e}. Ensure you have a display server (e.g., not in a headless SSH session without X forwarding). On Linux, you might need to install 'scrot' or 'gnome-screenshot'.\")",
+    "args": {
+      "path": "str"
+    },
+    "description": "Take a screenshot and save to the specified path (uses pyautogui).",
+    "dependencies": [
+      "pyautogui"
+    ]
+  },
+  "send_email": {
+    "code": "import smtplib\nfrom email.message import EmailMessage\nmsg = EmailMessage()\nmsg['Subject'] = subject\nmsg['From'] = sender_email\nmsg['To'] = recipient_email\nmsg.set_content(body)\n\n# Example for Gmail, adapt for other providers\n# For Gmail, you'll likely need an App Password if 2FA is enabled.\nsmtp_server = 'smtp.gmail.com'\nsmtp_port = 587 # For TLS\n\ntry:\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls() # Secure the connection\n        server.login(sender_email, password)\n        server.send_message(msg)\n    print(f\"Email sent to {recipient_email}\")\nexcept Exception as e:\n    print(f\"Failed to send email: {e}\")",
+    "args": {
+      "sender_email": "str",
+      "password": "str",
+      "recipient_email": "str",
+      "subject": "str",
+      "body": "str"
+    },
+    "description": "Send an email using Gmail SMTP (requires sender's email, app password, recipient, subject, body)",
+    "dependencies": []
+  },
+  "say_hello": {
+    "code": "print(f'Hello, {name}!')",
+    "args": {
+      "name": "str"
+    },
+    "description": "Say hello",
+    "dependencies": []
+  },
+  "minimize_all_windows": {
+    "code": "import keyboard\nkeyboard.send('windows+d') # 'windows+m' also works, 'windows+d' is toggle show desktop\nprint(\"Sent minimize all windows command (Win+D).\")",
+    "args": {},
+    "description": "Minimize all windows on the desktop using the keyboard module (sends Win+D).",
+    "dependencies": [
+      "keyboard"
+    ]
+  },
+  "open_command_prompt": {
+    "code": "import subprocess\nif os.name == 'nt':\n    subprocess.Popen('cmd.exe', creationflags=subprocess.CREATE_NEW_CONSOLE)\n    print(\"Opened new Command Prompt window.\")\nelse:\n    # This is more complex on Linux/macOS as it depends on the terminal emulator\n    # Try common ones. This may not work on all systems or may open in background.\n    terminals = ['gnome-terminal', 'konsole', 'xfce4-terminal', 'xterm', 'terminator', 'kitty', 'alacritty']\n    opened = False\n    for term_cmd in terminals:\n        try:\n            subprocess.Popen([term_cmd])\n            print(f\"Attempted to open terminal using {term_cmd}.\")\n            opened = True\n            break\n        except FileNotFoundError:\n            continue\n    if not opened:\n        print(\"Could not automatically open a terminal. Please open one manually.\")",
+    "args": {},
+    "description": "Open Command Prompt (Windows) or a new terminal window (Linux/macOS, best effort).",
+    "dependencies": []
+  },
+  "type_keys": {
+    "code": "import keyboard\nimport ctypes\nimport time\nimport re\n\ndef type_keys_command_logic(text_param, wait_time_param):\n    try:\n        is_admin = (ctypes.windll.shell32.IsUserAnAdmin() != 0)\n    except AttributeError:\n        is_admin = False\n    if os.name == 'nt' and not is_admin:\n        print(\"Warning: type_keys may not function correctly without administrator privileges on Windows.\")\n        # Not raising error to allow non-admin attempts, but it might fail for some global hotkeys/apps\n    \n    time.sleep(float(wait_time_param))\n\n    def parse_text_for_keys_and_strings(input_val):\n        # Handles string or list of strings, parsing each string for special keys\n        segments = []\n        if isinstance(input_val, str):\n            # Regex to find {key} sequences, or text between them, or text at start/end\n            pattern = r\"({[^}]+})\"\n            parts = re.split(pattern, input_val)\n            segments.extend([p for p in parts if p]) # Filter empty strings from split\n        elif isinstance(input_val, list):\n            for item_in_list in input_val:\n                if isinstance(item_in_list, str):\n                    parts = re.split(r\"({[^}]+})\", item_in_list)\n                    segments.extend([p for p in parts if p])\n                else:\n                    segments.append(str(item_in_list)) # Convert non-string list items to string\n        else:\n            # Fallback for other types: convert to string and parse as if it was a single string input\n            parts = re.split(r\"({[^}]+})\", str(input_val))\n            segments.extend([p for p in parts if p])\n        return segments\n\n    keys_to_process = parse_text_for_keys_and_strings(text_param)\n\n    for item in keys_to_process:\n        if isinstance(item, str) and item.startswith('{') and item.endswith('}'):\n            special_key_name = item[1:-1] # Don't lowercase, case might matter for keyboard.send (e.g. 'Ctrl+Shift+a')\n            try:\n                keyboard.send(special_key_name)\n            except Exception as e:\n                print(f\"Error sending special key '{special_key_name}': {e}. Ensure it's a valid key for 'keyboard.send'.\")\n        elif item: # If it's a non-empty text segment\n            keyboard.write(str(item), delay=0.01) # Slightly faster delay\n\ntype_keys_command_logic(text, wait_time)",
+    "args": {
+      "text": "str",
+      "wait_time": "float"
+    },
+    "description": "Waits 'wait_time' secs, then types 'text'. 'text' can be a string with {key} (e.g. 'Hello{enter}World{ctrl+a}'), or list of strings. Case for special keys like '{Ctrl+Shift+Esc}' is preserved. Admin rights recommended on Windows.",
+    "dependencies": [
+      "keyboard"
+    ]
+  },
+  "show_windows_popup": {
+    "code": "import ctypes\nimport os\nif os.name == 'nt':\n    # MB_OK = 0x00000000L\n    # MB_ICONINFORMATION = 0x00000040L (optional)\n    ctypes.windll.user32.MessageBoxW(0, text, title, 0x00000040)\n    print(f\"Displayed Windows popup: Title='{title}', Text='{text}'\")\nelse:\n    # Basic cross-platform alternative using print or a simple GUI if available\n    # For a real GUI popup on Linux/macOS, would need a library like tkinter, PyQt, or platform-specific tools\n    print(f\"--- POPUP (Emulated for non-Windows) ---\")\n    print(f\"Title: {title}\")\n    print(f\"Text: {text}\")\n    print(f\"---------------------------------------\")",
+    "args": {
+      "title": "str",
+      "text": "str"
+    },
+    "description": "Display a native Windows popup with specified title and text. On other OS, prints to console.",
+    "dependencies": []
+  },
+  "manage_file_operations": {
+    "code": "import os\n\nif operation == 'read':\n    with open(file_path, 'r') as file:\n        return file.read()\nelif operation == 'write':\n    with open(file_path, 'w') as file:\n        file.write(content)\nelif operation == 'append':\n    with open(file_path, 'a') as file:\n        file.write(content)\nelif operation == 'delete':\n    os.remove(file_path)\nelif operation == 'list':\n    return os.listdir(directory_path)\nelse:\n    raise ValueError('Invalid operation specified')",
+    "args": {
+      "operation": "str",
+      "file_path": "str",
+      "content": "str",
+      "directory_path": "str"
+    },
+    "description": "Perform file operations such as read, write, append, delete, and list files in a directory.",
+    "dependencies": []
+  },
+  "move_mouse": {
+    "code": "mouse.move(x, y, absolute=True, duration=0.2)",
+    "args": {
+      "x": "int",
+      "y": "int"
+    },
+    "description": "Move the mouse cursor to the specified x and y coordinates.",
+    "dependencies": [
+      "mouse"
+    ]
+  }
+}

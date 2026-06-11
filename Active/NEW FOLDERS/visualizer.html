@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Visualizer - Preview Before Export</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f0f0f;
+            --bg-panel: #1a1a1a;
+            --bg-editor: #0d0d0d;
+            --accent: #6366f1;
+            --accent-glow: rgba(99, 102, 241, 0.3);
+            --success: #22c55e;
+            --warning: #f59e0b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border: rgba(255, 255, 255, 0.08);
+            --border-active: rgba(99, 102, 241, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 1.5rem;
+            background: var(--bg-panel);
+            border-bottom: 1px solid var(--border);
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--accent), #8b5cf6);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .btn-primary:hover {
+            background: #5558e3;
+            box-shadow: 0 4px 12px var(--accent-glow);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-secondary);
+            border-color: var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-primary);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-success {
+            background: var(--success);
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #16a34a;
+            box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+        }
+
+        /* Split Panes */
+        .main-container {
+            display: flex;
+            height: calc(100vh - 56px);
+        }
+
+        .pane {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .pane-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1rem;
+            background: var(--bg-panel);
+            border-bottom: 1px solid var(--border);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+        }
+
+        .pane-header .status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 400;
+            text-transform: none;
+            font-size: 0.75rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--success);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .resizer {
+            width: 6px;
+            background: var(--bg-panel);
+            cursor: col-resize;
+            transition: background 0.2s;
+            position: relative;
+        }
+
+        .resizer:hover,
+        .resizer.active {
+            background: var(--accent);
+        }
+
+        .resizer::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 2px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 2px;
+        }
+
+        /* Editor */
+        .editor-container {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #code-editor {
+            width: 100%;
+            height: 100%;
+            background: var(--bg-editor);
+            color: var(--text-primary);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            padding: 1rem;
+            border: none;
+            resize: none;
+            outline: none;
+            tab-size: 2;
+        }
+
+        #code-editor::placeholder {
+            color: var(--text-muted);
+        }
+
+        /* Preview */
+        .preview-container {
+            flex: 1;
+            background: white;
+            overflow: hidden;
+        }
+
+        #preview-frame {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background: white;
+        }
+
+        /* File Loader */
+        .file-loader {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .file-select {
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.875rem;
+            font-family: inherit;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .file-select:hover {
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .file-select:focus {
+            border-color: var(--accent);
+        }
+
+        /* Toast Notifications */
+        .toast-container {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .toast {
+            padding: 0.875rem 1.25rem;
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            animation: slideIn 0.3s ease;
+            font-size: 0.875rem;
+        }
+
+        .toast.success {
+            border-color: var(--success);
+        }
+
+        .toast.warning {
+            border-color: var(--warning);
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* Device Frame Toggle */
+        .device-toggle {
+            display: flex;
+            background: var(--bg-dark);
+            border-radius: 8px;
+            padding: 3px;
+            border: 1px solid var(--border);
+        }
+
+        .device-btn {
+            padding: 0.4rem 0.75rem;
+            border: none;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+
+        .device-btn:hover {
+            color: var(--text-secondary);
+        }
+
+        .device-btn.active {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* Character Counter */
+        .char-count {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: var(--bg-panel);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            max-width: 500px;
+            width: 90%;
+            padding: 1.5rem;
+            animation: fadeUp 0.3s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal h3 {
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .modal p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.75rem;
+        }
+
+        /* Keyboard shortcuts hint */
+        .shortcuts-hint {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            background: var(--bg-dark);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            margin-left: auto;
+        }
+
+        kbd {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.1rem 0.3rem;
+            border-radius: 3px;
+            font-size: 0.7rem;
+            font-family: inherit;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">👁️</div>
+            <span>HTML Visualizer</span>
+        </div>
+
+        <div class="file-loader">
+            <select class="file-select" id="file-select">
+                <option value="">-- Load HTML File --</option>
+                <option value="wordpress_export.html">wordpress_export.html</option>
+                <option value="index.html">index.html</option>
+            </select>
+            <button class="btn btn-secondary" onclick="loadFile()">
+                📂 Load
+            </button>
+        </div>
+
+        <div class="header-controls">
+            <div class="device-toggle">
+                <button class="device-btn active" data-width="100%" title="Full Width">🖥️ Desktop</button>
+                <button class="device-btn" data-width="768px" title="Tablet">📱 Tablet</button>
+                <button class="device-btn" data-width="375px" title="Mobile">📱 Mobile</button>
+            </div>
+
+            <button class="btn btn-secondary" onclick="refreshPreview()">
+                🔄 Refresh
+            </button>
+            <button class="btn btn-success" onclick="copyToClipboard()">
+                📋 Copy HTML
+            </button>
+            <button class="btn btn-primary" onclick="downloadHTML()">
+                ⬇️ Export
+            </button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Editor Pane -->
+        <div class="pane" id="editor-pane">
+            <div class="pane-header">
+                <span>📝 HTML Editor</span>
+                <div class="status">
+                    <span class="char-count" id="char-count">0 chars | 0 lines</span>
+                    <span class="shortcuts-hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> to refresh</span>
+                </div>
+            </div>
+            <div class="editor-container">
+                <textarea id="code-editor" placeholder="Paste or type your HTML here...
+
+Example:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Page</title>
+</head>
+<body>
+    <h1>Hello World!</h1>
+</body>
+</html>" spellcheck="false"></textarea>
+            </div>
+        </div>
+
+        <!-- Resizer -->
+        <div class="resizer" id="resizer"></div>
+
+        <!-- Preview Pane -->
+        <div class="pane" id="preview-pane">
+            <div class="pane-header">
+                <span>👁️ Live Preview</span>
+                <div class="status">
+                    <div class="status-dot"></div>
+                    Auto-updating
+                </div>
+            </div>
+            <div class="preview-container" id="preview-container">
+                <iframe id="preview-frame" sandbox="allow-scripts allow-same-origin"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Export Modal -->
+    <div class="modal-overlay" id="export-modal">
+        <div class="modal">
+            <h3>📦 Export HTML</h3>
+            <p>Your HTML is ready to export. The file will be downloaded with all styles and scripts included.</p>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                <button class="btn btn-primary" onclick="confirmExport()">Download File</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Elements
+        const codeEditor = document.getElementById('code-editor');
+        const previewFrame = document.getElementById('preview-frame');
+        const previewContainer = document.getElementById('preview-container');
+        const charCount = document.getElementById('char-count');
+        const editorPane = document.getElementById('editor-pane');
+        const resizer = document.getElementById('resizer');
+        const fileSelect = document.getElementById('file-select');
+
+        // Debounce timer
+        let debounceTimer;
+
+        // Update preview with debounce
+        function updatePreview() {
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+                const code = codeEditor.value;
+                const previewDoc = previewFrame.contentDocument || previewFrame.contentWindow.document;
+                previewDoc.open();
+                previewDoc.write(code);
+                previewDoc.close();
+            }, 300);
+        }
+
+        // Refresh preview immediately
+        function refreshPreview() {
+            const code = codeEditor.value;
+            const previewDoc = previewFrame.contentDocument || previewFrame.contentWindow.document;
+            previewDoc.open();
+            previewDoc.write(code);
+            previewDoc.close();
+            showToast('Preview refreshed!', 'success');
+        }
+
+        // Update character count
+        function updateCharCount() {
+            const code = codeEditor.value;
+            const chars = code.length;
+            const lines = code.split('\n').length;
+            charCount.textContent = `${chars.toLocaleString()} chars | ${lines.toLocaleString()} lines`;
+        }
+
+        // Event listeners for editor
+        codeEditor.addEventListener('input', () => {
+            updatePreview();
+            updateCharCount();
+        });
+
+        // Keyboard shortcuts
+        codeEditor.addEventListener('keydown', (e) => {
+            // Ctrl/Cmd + Enter to refresh
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                e.preventDefault();
+                refreshPreview();
+            }
+
+            // Tab key for indentation
+            if (e.key === 'Tab') {
+                e.preventDefault();
+                const start = codeEditor.selectionStart;
+                const end = codeEditor.selectionEnd;
+                codeEditor.value = codeEditor.value.substring(0, start) + '  ' + codeEditor.value.substring(end);
+                codeEditor.selectionStart = codeEditor.selectionEnd = start + 2;
+                updatePreview();
+            }
+        });
+
+        // Resizable panes
+        let isResizing = false;
+
+        resizer.addEventListener('mousedown', (e) => {
+            isResizing = true;
+            resizer.classList.add('active');
+            document.body.style.cursor = 'col-resize';
+            document.body.style.userSelect = 'none';
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (!isResizing) return;
+
+            const containerWidth = document.querySelector('.main-container').offsetWidth;
+            const newWidth = (e.clientX / containerWidth) * 100;
+
+            if (newWidth > 20 && newWidth < 80) {
+                editorPane.style.flex = 'none';
+                editorPane.style.width = `${newWidth}%`;
+            }
+        });
+
+        document.addEventListener('mouseup', () => {
+            isResizing = false;
+            resizer.classList.remove('active');
+            document.body.style.cursor = '';
+            document.body.style.userSelect = '';
+        });
+
+        // Device toggle
+        document.querySelectorAll('.device-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.device-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                previewContainer.style.maxWidth = btn.dataset.width;
+                previewContainer.style.margin = btn.dataset.width === '100%' ? '0' : '0 auto';
+            });
+        });
+
+        // Load file with cache-busting
+        async function loadFile() {
+            const filename = fileSelect.value;
+            if (!filename) {
+                showToast('Please select a file first', 'warning');
+                return;
+            }
+
+            try {
+                // Add cache-busting query string
+                const cacheBuster = '?t=' + Date.now();
+                const response = await fetch(filename + cacheBuster);
+                if (!response.ok) throw new Error('File not found');
+                const content = await response.text();
+                codeEditor.value = content;
+                updatePreview();
+                updateCharCount();
+                showToast(`Loaded ${filename} (fresh)`, 'success');
+            } catch (error) {
+                showToast(`Error loading file: ${error.message}`, 'warning');
+            }
+        }
+
+        // Copy to clipboard
+        async function copyToClipboard() {
+            try {
+                await navigator.clipboard.writeText(codeEditor.value);
+                showToast('HTML copied to clipboard!', 'success');
+            } catch (error) {
+                showToast('Failed to copy', 'warning');
+            }
+        }
+
+        // Download HTML
+        function downloadHTML() {
+            document.getElementById('export-modal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('export-modal').classList.remove('active');
+        }
+
+        function confirmExport() {
+            const code = codeEditor.value;
+            const blob = new Blob([code], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'exported_page.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            closeModal();
+            showToast('HTML file exported!', 'success');
+        }
+
+        // Toast notifications
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `
+                <span>${type === 'success' ? '✅' : '⚠️'}</span>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.animation = 'slideIn 0.3s ease reverse';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Close modal on outside click
+        document.getElementById('export-modal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeModal();
+            }
+        });
+
+        // Initialize
+        updateCharCount();
+    </script>
+</body>
+
+</html>

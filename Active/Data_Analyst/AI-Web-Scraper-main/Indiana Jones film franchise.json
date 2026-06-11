@@ -1,0 +1,1 @@
+{"name": "Indiana Jones Search", "steps": [["click", "google search bar"], ["type", "wikipedia"], ["keyboard", "enter"], ["wait", "5"], ["click", "Wikipedia link"], ["click", "wikipedia search bar"], ["type", "Indiana Jones"], ["keyboard", "enter"], ["get", "4 words in the result"]]}

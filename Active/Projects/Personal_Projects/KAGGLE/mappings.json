@@ -1,0 +1,42 @@
+{
+    "0": {
+        "type": "Mouse",
+        "key": "right_click"
+    },
+    "1": {
+        "type": "Mouse",
+        "key": "left_click"
+    },
+    "2": {
+        "type": "Keyboard",
+        "key": "g"
+    },
+    "3": {
+        "type": "Keyboard",
+        "key": "m"
+    },
+    "4": {
+        "type": "Keyboard",
+        "key": "space"
+    },
+    "5": {
+        "type": "Keyboard",
+        "key": "ctrl"
+    },
+    "6": {
+        "type": "Keyboard",
+        "key": "esc"
+    },
+    "7": {
+        "type": "Keyboard",
+        "key": "enter"
+    },
+    "8": {
+        "type": "Keyboard",
+        "key": "c"
+    },
+    "9": {
+        "type": "Keyboard",
+        "key": "v"
+    }
+}

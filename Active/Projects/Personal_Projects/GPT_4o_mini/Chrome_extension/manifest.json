@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Make.com Webhook Automator",
+    "version": "1.0",
+    "description": "Automate online interactions using Make.com webhooks.",
+    "action": {
+      "default_icon": {
+        "16": "images/Button.png",
+        "48": "images/Button.png",
+        "128": "images/Button.png"
+      },
+      "default_popup": "popup.html"
+    },
+    "permissions": [
+      "activeTab",
+      "scripting",
+      "storage"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "icons": {
+      "16": "images/Button.png",
+      "48": "images/Button.png",
+      "128": "images/Button.png"
+    }
+  }
+  

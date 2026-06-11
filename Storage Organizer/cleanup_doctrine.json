@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-01 10:30:09",
+  "mission": "Guided cleanup with Codex as reasoning layer and this app as scanner, memory, and safe executor.",
+  "hard_rules": [
+    "No permanent deletion from this app.",
+    "Delete-worthy items are moved only to Desktop/Delete Review.",
+    "Every executed action writes a JSONL manifest and undo PowerShell script.",
+    "Preserve folder hierarchy unless the evidence strongly says files are loose standalone inbox items.",
+    "Ask Garrett only for ambiguous decisions that materially change the action.",
+    "Business/CPR records require backup confirmation before archival movement.",
+    "Installed games, Steam libraries, Vortex mods, GPU-heavy game data, and launcher-managed folders stay local.",
+    "Project/code folders stay together."
+  ],
+  "storage_policy": {
+    "source_of_truth": "NAS for stored/archive files unless a functional reason keeps them local.",
+    "business_backup": "Business archive should be backed up to Google Drive Business in addition to NAS.",
+    "local_exceptions": [
+      "active Desktop work",
+      "daily-use files",
+      "front-facing command/control files",
+      "GPU-heavy games",
+      "installed applications",
+      "launcher-managed libraries"
+    ],
+    "important_docs": "All super-important documents go to IMPORTANT in Marisa shared NAS folder.",
+    "standard_archive": "Everything else stored/archive goes to Garrett shared NAS folder.",
+    "local_command_root": "C:\\Command",
+    "desktop_rule": "Desktop is a launch surface, not storage. Keep shortcuts only; organize local-functional material under C:\\Command.",
+    "command_pc_local_structure": [
+      "C:\\Command\\00_Inbox",
+      "C:\\Command\\01_Daily",
+      "C:\\Command\\02_Projects",
+      "C:\\Command\\03_Homelab",
+      "C:\\Command\\04_Tools",
+      "C:\\Command\\05_Games_Local",
+      "C:\\Command\\06_Media_Working",
+      "C:\\Command\\07_Staging",
+      "C:\\Command\\99_Archive_Ready"
+    ]
+  },
+  "staging": {
+    "organize_prefix": "Organized Staging - YYYYMMDD-HHMMSS",
+    "delete_review_root": "C:\\Users\\Garrett\\Desktop\\Delete Review",
+    "needs_decision_prefix": "Needs Decision - YYYYMMDD-HHMMSS"
+  },
+  "naming": {
+    "dated": "YYYY-MM-DD - Topic",
+    "business": "YYYY-MM-DD - Client or Class - Document Type",
+    "avoid": [
+      "Misc",
+      "Stuff",
+      "New Folder"
+    ]
+  },
+  "learned_rules": []
+}

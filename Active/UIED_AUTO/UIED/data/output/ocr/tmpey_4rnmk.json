@@ -1,0 +1,759 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "om & BD Recycle Bin HIERARCHY juggler AUTOLSTR... main - Shortcut",
+            "column_min": 305,
+            "row_min": 0,
+            "column_max": 668,
+            "row_max": 85,
+            "width": 363,
+            "height": 85
+        },
+        {
+            "id": 1,
+            "content": "| Docker Desktop",
+            "column_min": 14,
+            "row_min": 18,
+            "column_max": 59,
+            "row_max": 95,
+            "width": 45,
+            "height": 77
+        },
+        {
+            "id": 2,
+            "content": "LNK Files",
+            "column_min": 239,
+            "row_min": 48,
+            "column_max": 293,
+            "row_max": 80,
+            "width": 54,
+            "height": 32
+        },
+        {
+            "id": 3,
+            "content": "By 08",
+            "column_min": 1530,
+            "row_min": 108,
+            "column_max": 1602,
+            "row_max": 125,
+            "width": 72,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "=)",
+            "column_min": 1647,
+            "row_min": 104,
+            "column_max": 1668,
+            "row_max": 133,
+            "width": 21,
+            "height": 29
+        },
+        {
+            "id": 5,
+            "content": "The",
+            "column_min": 6,
+            "row_min": 159,
+            "column_max": 23,
+            "row_max": 168,
+            "width": 17,
+            "height": 9
+        },
+        {
+            "id": 6,
+            "content": "Expanse",
+            "column_min": 30,
+            "row_min": 148,
+            "column_max": 70,
+            "row_max": 176,
+            "width": 40,
+            "height": 28
+        },
+        {
+            "id": 7,
+            "content": "oO",
+            "column_min": 895,
+            "row_min": 146,
+            "column_max": 925,
+            "row_max": 184,
+            "width": 30,
+            "height": 38
+        },
+        {
+            "id": 8,
+            "content": "ocr.py",
+            "column_min": 980,
+            "row_min": 146,
+            "column_max": 1021,
+            "row_max": 174,
+            "width": 41,
+            "height": 28
+        },
+        {
+            "id": 9,
+            "content": "run_gui.py",
+            "column_min": 1124,
+            "row_min": 153,
+            "column_max": 1194,
+            "row_max": 169,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "run_batch.py",
+            "column_min": 1268,
+            "row_min": 145,
+            "column_max": 1353,
+            "row_max": 173,
+            "width": 85,
+            "height": 28
+        },
+        {
+            "id": 11,
+            "content": "ip_region_proposal.py",
+            "column_min": 1440,
+            "row_min": 153,
+            "column_max": 1589,
+            "row_max": 169,
+            "width": 149,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "textdet|",
+            "column_min": 1663,
+            "row_min": 153,
+            "column_max": 1718,
+            "row_max": 167,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 13,
+            "content": "D>",
+            "column_min": 1752,
+            "row_min": 156,
+            "column_max": 1761,
+            "row_max": 161,
+            "width": 9,
+            "height": 5
+        },
+        {
+            "id": 14,
+            "content": "ATeltale..",
+            "column_min": 8,
+            "row_min": 174,
+            "column_max": 67,
+            "row_max": 183,
+            "width": 59,
+            "height": 9
+        },
+        {
+            "id": 15,
+            "content": "UIED-master",
+            "column_min": 961,
+            "row_min": 188,
+            "column_max": 1047,
+            "row_max": 199,
+            "width": 86,
+            "height": 11
+        },
+        {
+            "id": 16,
+            "content": "UIED-master",
+            "column_min": 1067,
+            "row_min": 188,
+            "column_max": 1153,
+            "row_max": 199,
+            "width": 86,
+            "height": 11
+        },
+        {
+            "id": 17,
+            "content": "run_gui-py",
+            "column_min": 1200,
+            "row_min": 187,
+            "column_max": 1270,
+            "row_max": 203,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": ">...",
+            "column_min": 1277,
+            "row_min": 188,
+            "column_max": 1300,
+            "row_max": 199,
+            "width": 23,
+            "height": 11
+        },
+        {
+            "id": 19,
+            "content": "Interactive",
+            "column_min": 590,
+            "row_min": 220,
+            "column_max": 629,
+            "row_max": 229,
+            "width": 39,
+            "height": 9
+        },
+        {
+            "id": 20,
+            "content": "UI",
+            "column_min": 650,
+            "row_min": 228,
+            "column_max": 653,
+            "row_max": 229,
+            "width": 3,
+            "height": 1
+        },
+        {
+            "id": 21,
+            "content": "Workflow",
+            "column_min": 675,
+            "row_min": 228,
+            "column_max": 678,
+            "row_max": 229,
+            "width": 3,
+            "height": 1
+        },
+        {
+            "id": 22,
+            "content": "with LLM",
+            "column_min": 717,
+            "row_min": 220,
+            "column_max": 762,
+            "row_max": 229,
+            "width": 45,
+            "height": 9
+        },
+        {
+            "id": 23,
+            "content": "aC)",
+            "column_min": 12,
+            "row_min": 206,
+            "column_max": 64,
+            "row_max": 266,
+            "width": 52,
+            "height": 60
+        },
+        {
+            "id": 24,
+            "content": "self,",
+            "column_min": 1366,
+            "row_min": 315,
+            "column_max": 1408,
+            "row_max": 330,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 25,
+            "content": "\"LLM",
+            "column_min": 1422,
+            "row_min": 315,
+            "column_max": 1456,
+            "row_max": 327,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 26,
+            "content": "Error\", \"Unrecognized",
+            "column_min": 1467,
+            "row_min": 315,
+            "column_max": 1659,
+            "row_max": 330,
+            "width": 192,
+            "height": 15
+        },
+        {
+            "id": 27,
+            "content": "action",
+            "column_min": 1670,
+            "row_min": 315,
+            "column_max": 1723,
+            "row_max": 327,
+            "width": 53,
+            "height": 12
+        },
+        {
+            "id": 28,
+            "content": "Gloomhaven",
+            "column_min": 5,
+            "row_min": 345,
+            "column_max": 72,
+            "row_max": 373,
+            "width": 67,
+            "height": 28
+        },
+        {
+            "id": 29,
+            "content": "LLM Mode!",
+            "column_min": 603,
+            "row_min": 355,
+            "column_max": 651,
+            "row_max": 364,
+            "width": 48,
+            "height": 9
+        },
+        {
+            "id": 30,
+            "content": "Claude",
+            "column_min": 20,
+            "row_min": 453,
+            "column_max": 56,
+            "row_max": 462,
+            "width": 36,
+            "height": 9
+        },
+        {
+            "id": 31,
+            "content": "PORTS",
+            "column_min": 1380,
+            "row_min": 692,
+            "column_max": 1417,
+            "row_max": 701,
+            "width": 37,
+            "height": 9
+        },
+        {
+            "id": 32,
+            "content": "COMMENTS",
+            "column_min": 1447,
+            "row_min": 692,
+            "column_max": 1518,
+            "row_max": 701,
+            "width": 71,
+            "height": 9
+        },
+        {
+            "id": 33,
+            "content": "BJ",
+            "column_min": 1573,
+            "row_min": 694,
+            "column_max": 1583,
+            "row_max": 702,
+            "width": 10,
+            "height": 8
+        },
+        {
+            "id": 34,
+            "content": "Python",
+            "column_min": 1593,
+            "row_min": 693,
+            "column_max": 1633,
+            "row_max": 706,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 35,
+            "content": "OO",
+            "column_min": 1689,
+            "row_min": 689,
+            "column_max": 1706,
+            "row_max": 705,
+            "width": 17,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "+",
+            "column_min": 1747,
+            "row_min": 696,
+            "column_max": 1762,
+            "row_max": 699,
+            "width": 15,
+            "height": 3
+        },
+        {
+            "id": 37,
+            "content": "appear",
+            "column_min": 1020,
+            "row_min": 720,
+            "column_max": 1051,
+            "row_max": 728,
+            "width": 31,
+            "height": 8
+        },
+        {
+            "id": 38,
+            "content": "here",
+            "column_min": 1056,
+            "row_min": 717,
+            "column_max": 1077,
+            "row_max": 726,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 39,
+            "content": "intimeWarning:",
+            "column_min": 1362,
+            "row_min": 742,
+            "column_max": 1475,
+            "row_max": 757,
+            "width": 113,
+            "height": 15
+        },
+        {
+            "id": 40,
+            "content": "overflow encountered in scalar",
+            "column_min": 1488,
+            "row_min": 742,
+            "column_max": 1757,
+            "row_max": 754,
+            "width": 269,
+            "height": 12
+        },
+        {
+            "id": 41,
+            "content": "clip. shape[0]:",
+            "column_min": 1371,
+            "row_min": 784,
+            "column_max": 1493,
+            "row_max": 799,
+            "width": 122,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": ":",
+            "column_min": 1365,
+            "row_min": 809,
+            "column_max": 1367,
+            "row_max": 817,
+            "width": 2,
+            "height": 8
+        },
+        {
+            "id": 43,
+            "content": "C:\\Users\\Garrett\\AppData\\Local\\Temp\\tmpcfjk",
+            "column_min": 1380,
+            "row_min": 805,
+            "column_max": 1765,
+            "row_max": 820,
+            "width": 385,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "ison",
+            "column_min": 1362,
+            "row_min": 830,
+            "column_max": 1397,
+            "row_max": 841,
+            "width": 35,
+            "height": 11
+        },
+        {
+            "id": 45,
+            "content": "[Merge /output\\merge\\tmpcfjkphot C:\\Users\\Garrett \\Desktop\\HIERARCHY\\Projects\\Active\\UIED_AUTO\\UIED> Completed] Input: C:\\Users\\Garrett\\AppData\\Local\\Temp\\tmpcfjkphot.png jpg & c:/Users/Garrett/ Output: data",
+            "column_min": 966,
+            "row_min": 847,
+            "column_max": 1765,
+            "row_max": 911,
+            "width": 799,
+            "height": 64
+        },
+        {
+            "id": 46,
+            "content": ".",
+            "column_min": 1193,
+            "row_min": 878,
+            "column_max": 1196,
+            "row_max": 880,
+            "width": 3,
+            "height": 2
+        },
+        {
+            "id": 47,
+            "content": "Desktop/HIERARCHY/Projects/Active/UIED_AUTO/UIED/.venv/Scripts/python.exe c:/Users/Garret",
+            "column_min": 966,
+            "row_min": 910,
+            "column_max": 1765,
+            "row_max": 925,
+            "width": 799,
+            "height": 15
+        },
+        {
+            "id": 48,
+            "content": "t/Desktop/HIERARCHY/Projects/Active/UIED_AUTO/UIED/UIED-master/UIED-master/run_gui.py",
+            "column_min": 966,
+            "row_min": 931,
+            "column_max": 1730,
+            "row_max": 946,
+            "width": 764,
+            "height": 15
+        },
+        {
+            "id": 49,
+            "content": "\u201cxX @oA2",
+            "column_min": 881,
+            "row_min": 972,
+            "column_max": 994,
+            "row_max": 988,
+            "width": 113,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "Spaces:4",
+            "column_min": 1359,
+            "row_min": 977,
+            "column_max": 1417,
+            "row_max": 990,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 51,
+            "content": "UTF-8",
+            "column_min": 1437,
+            "row_min": 977,
+            "column_max": 1474,
+            "row_max": 987,
+            "width": 37,
+            "height": 10
+        },
+        {
+            "id": 52,
+            "content": "CRLF",
+            "column_min": 1494,
+            "row_min": 977,
+            "column_max": 1525,
+            "row_max": 987,
+            "width": 31,
+            "height": 10
+        },
+        {
+            "id": 53,
+            "content": "{}",
+            "column_min": 1544,
+            "row_min": 974,
+            "column_max": 1557,
+            "row_max": 987,
+            "width": 13,
+            "height": 13
+        },
+        {
+            "id": 54,
+            "content": "Python",
+            "column_min": 1567,
+            "row_min": 977,
+            "column_max": 1610,
+            "row_max": 990,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 55,
+            "content": "3.129(venv:venvy)",
+            "column_min": 1628,
+            "row_min": 977,
+            "column_max": 1753,
+            "row_max": 989,
+            "width": 125,
+            "height": 12
+        },
+        {
+            "id": 56,
+            "content": "fs",
+            "column_min": 901,
+            "row_min": 995,
+            "column_max": 917,
+            "row_max": 1008,
+            "width": 16,
+            "height": 13
+        },
+        {
+            "id": 57,
+            "content": "GoDoT",
+            "column_min": 923,
+            "row_min": 997,
+            "column_max": 962,
+            "row_max": 1006,
+            "width": 39,
+            "height": 9
+        },
+        {
+            "id": 58,
+            "content": "itetzimage",
+            "column_min": 1145,
+            "row_min": 994,
+            "column_max": 1222,
+            "row_max": 1006,
+            "width": 77,
+            "height": 12
+        },
+        {
+            "id": 59,
+            "content": "27",
+            "column_min": 1481,
+            "row_min": 1001,
+            "column_max": 1486,
+            "row_max": 1003,
+            "width": 5,
+            "height": 2
+        },
+        {
+            "id": 60,
+            "content": "PM",
+            "column_min": 1510,
+            "row_min": 995,
+            "column_max": 1512,
+            "row_max": 997,
+            "width": 2,
+            "height": 2
+        },
+        {
+            "id": 61,
+            "content": "Application",
+            "column_min": 1549,
+            "row_min": 997,
+            "column_max": 1608,
+            "row_max": 1003,
+            "width": 59,
+            "height": 6
+        },
+        {
+            "id": 62,
+            "content": "SO",
+            "column_min": 1707,
+            "row_min": 997,
+            "column_max": 1717,
+            "row_max": 1003,
+            "width": 10,
+            "height": 6
+        },
+        {
+            "id": 63,
+            "content": "KE",
+            "column_min": 1722,
+            "row_min": 994,
+            "column_max": 1733,
+            "row_max": 1003,
+            "width": 11,
+            "height": 9
+        },
+        {
+            "id": 64,
+            "content": "Bn Goole",
+            "column_min": 901,
+            "row_min": 1027,
+            "column_max": 960,
+            "row_max": 1041,
+            "width": 59,
+            "height": 14
+        },
+        {
+            "id": 65,
+            "content": "unicharambigs5",
+            "column_min": 1165,
+            "row_min": 1022,
+            "column_max": 1252,
+            "row_max": 1034,
+            "width": 87,
+            "height": 12
+        },
+        {
+            "id": 66,
+            "content": "un",
+            "column_min": 1406,
+            "row_min": 1022,
+            "column_max": 1425,
+            "row_max": 1032,
+            "width": 19,
+            "height": 10
+        },
+        {
+            "id": 67,
+            "content": "Chrome HTML",
+            "column_min": 1549,
+            "row_min": 1022,
+            "column_max": 1625,
+            "row_max": 1031,
+            "width": 76,
+            "height": 9
+        },
+        {
+            "id": 68,
+            "content": "Do.",
+            "column_min": 1631,
+            "row_min": 1009,
+            "column_max": 1645,
+            "row_max": 1042,
+            "width": 14,
+            "height": 33
+        },
+        {
+            "id": 69,
+            "content": "unicharsetS",
+            "column_min": 1161,
+            "row_min": 1040,
+            "column_max": 1228,
+            "row_max": 1069,
+            "width": 67,
+            "height": 29
+        },
+        {
+            "id": 70,
+            "content": "11/10/202411:25 PM",
+            "column_min": 1405,
+            "row_min": 1050,
+            "column_max": 1513,
+            "row_max": 1060,
+            "width": 108,
+            "height": 10
+        },
+        {
+            "id": 71,
+            "content": "Chrome HTML Do...",
+            "column_min": 1549,
+            "row_min": 1050,
+            "column_max": 1654,
+            "row_max": 1059,
+            "width": 105,
+            "height": 9
+        },
+        {
+            "id": 72,
+            "content": "24KB",
+            "column_min": 1706,
+            "row_min": 1050,
+            "column_max": 1734,
+            "row_max": 1059,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 73,
+            "content": "Google",
+            "column_min": 923,
+            "row_min": 1061,
+            "column_max": 960,
+            "row_max": 1073,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 74,
+            "content": "Drive",
+            "column_min": 964,
+            "row_min": 1061,
+            "column_max": 990,
+            "row_max": 1070,
+            "width": 26,
+            "height": 9
+        }
+    ]
+}

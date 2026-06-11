@@ -1,0 +1,39 @@
+{
+  "id": "6ad82ade",
+  "name": "weather_in_gig_harbor_this_week",
+  "slug": "weather_in_gig_harbor_this_week",
+  "desc": "Look up the weather forecast for Gig Harbor for the current week.",
+  "variables": [
+    "search_box"
+  ],
+  "tags": "weather,gig-harbor,forecast",
+  "steps": [
+    {
+      "action": "navigate",
+      "target": "Browser to Google",
+      "value": "",
+      "field_name": "",
+      "url": "https://www.google.com",
+      "result": "ok"
+    },
+    {
+      "action": "type",
+      "target": "Google search bar",
+      "value": "{search_box}",
+      "field_name": "Search Box",
+      "url": "",
+      "result": "ok"
+    },
+    {
+      "action": "press",
+      "target": "Enter key",
+      "value": "enter",
+      "field_name": "",
+      "url": "",
+      "result": "ok"
+    }
+  ],
+  "saved": "2026-04-05T22:40:23.821723",
+  "runs": 3,
+  "last_run": "2026-04-05T22:42:13.835041"
+}

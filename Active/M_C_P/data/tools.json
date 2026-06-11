@@ -1,0 +1,17 @@
+{
+    "browser_use_tool": {
+        "name": "browser_use_tool",
+        "description": "Default tool for browser use tool functionality.",
+        "function_file_path": "browser_use_tool.py"
+    },
+    "open_interpreter_tool": {
+        "name": "open_interpreter_tool",
+        "description": "Default tool for open interpreter tool functionality.",
+        "function_file_path": "open_interpreter_tool.py"
+    },
+    "multi_url_crawler_tool": {
+        "name": "multi_url_crawler_tool",
+        "description": "\"Crawl and extract content from multiple websites concurrently. Provide a list of URLs, and this tool will intelligently scrape each one in parallel. It returns short summaries or error messages for each site. Use this tool when you need to gather content or check status across many web pages efficiently.\"",
+        "function_file_path": "multi_url_crawler_tool.py"
+    }
+}

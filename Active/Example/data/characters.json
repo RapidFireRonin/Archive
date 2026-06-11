@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Mom",
+    "relationship": "Mother",
+    "infected": false,
+    "tells": [
+      "She seems a bit distant."
+    ]
+  },
+  {
+    "name": "Dad",
+    "relationship": "Father",
+    "infected": true,
+    "tells": [
+      "He avoids eye contact."
+    ]
+  },
+  {
+    "name": "Friend",
+    "relationship": "Friend",
+    "infected": false,
+    "tells": [
+      "Talks about a strange dream."
+    ]
+  },
+  {
+    "name": "Erica",
+    "relationship": "His boss at work.",
+    "infected": true,
+    "tells": [
+      "shivering",
+      "streak of blood on bottom lip."
+    ]
+  },
+  {
+    "name": "Garrett",
+    "relationship": "Husband",
+    "description": "A strong sleeper and massive man with a hard lisp",
+    "infected": true,
+    "tells": [
+      "A limp"
+    ]
+  }
+]

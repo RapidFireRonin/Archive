@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmolAgent Chat (Single File)</title>
+    <style>
+        :root {
+            --background-color: #f0f2f5;
+            --container-background: #ffffff;
+            --text-color: #1c1e21;
+            --user-message-color: #007bff;
+            --agent-message-color: #28a745;
+            --border-color: #dddfe2;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --input-background: #f0f2f5; /* Lighter than body for input field */
+            --button-background: #007bff;
+            --button-text-color: #ffffff;
+            --button-hover-background: #0056b3;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        #chat-container {
+            background-color: var(--container-background);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            height: calc(100vh - 40px);
+            max-height: 700px; /* Max height for very tall screens */
+        }
+
+        .chat-header {
+            padding: 15px 20px;
+            border-bottom: 1px solid var(--border-color);
+            background-color: var(--container-background);
+        }
+
+        .chat-header h1 {
+            margin: 0;
+            font-size: 1.5em;
+            text-align: center;
+        }
+
+        #message-area {
+            flex-grow: 1;
+            padding: 20px;
+            overflow-y: auto;
+            border-bottom: 1px solid var(--border-color); /* Line between messages and input */
+        }
+
+        .message {
+            margin-bottom: 12px;
+            padding: 8px 12px;
+            border-radius: 18px; /* More bubbly */
+            max-width: 80%;
+            word-wrap: break-word; /* Prevent long words from breaking layout */
+            line-height: 1.4;
+        }
+
+        .message.user {
+            background-color: var(--user-message-color);
+            color: var(--button-text-color);
+            margin-left: auto; /* Align to the right */
+            border-bottom-right-radius: 4px; /* Flat edge for "tail" effect */
+        }
+
+        .message.agent {
+            background-color: var(--input-background); /* Agent messages slightly different bg */
+            color: var(--text-color);
+            margin-right: auto; /* Align to the left */
+            border-bottom-left-radius: 4px; /* Flat edge for "tail" effect */
+        }
+
+        /* Optional: Add sender prefix text styling if you were to add sender name */
+        /* .message-sender {
+            font-weight: bold;
+            font-size: 0.8em;
+            margin-bottom: 4px;
+            display: block;
+            color: #666;
+        } */
+
+        .input-area {
+            padding: 15px 20px;
+            background-color: var(--container-background); /* Consistent background */
+        }
+
+        #chat-form {
+            display: flex;
+            gap: 10px; /* Space between input and button */
+        }
+
+        #userInput {
+            flex-grow: 1;
+            padding: 10px 15px;
+            font-size: 1em;
+            border: 1px solid var(--border-color);
+            border-radius: 20px; /* Rounded input */
+            background-color: var(--input-background);
+        }
+
+        #userInput:focus {
+            outline: none;
+            border-color: var(--user-message-color);
+            box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+        }
+
+        #sendBtn {
+            padding: 10px 20px;
+            font-size: 1em;
+            background-color: var(--button-background);
+            color: var(--button-text-color);
+            border: none;
+            border-radius: 20px; /* Rounded button */
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            white-space: nowrap; /* Prevent text wrapping on button */
+        }
+
+        #sendBtn:hover, #sendBtn:focus {
+            background-color: var(--button-hover-background);
+        }
+
+        #sendBtn:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        
+        .loading-indicator {
+            display: none; /* by default handled in JS */
+        }
+
+        /* Screen-reader only text */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+    </style>
+</head>
+<body>
+    <main id="chat-container">
+        <header class="chat-header">
+            <h1>SmolAgent Chat</h1>
+        </header>
+        <div id="message-area" role="log" aria-live="polite">
+            <!-- Messages will be appended here -->
+        </div>
+        <footer class="input-area">
+            <form id="chat-form">
+                <label for="userInput" class="sr-only">Your Message</label>
+                <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off" required aria-label="User message input">
+                <button type="submit" id="sendBtn">
+                    <span class="send-text">Send</span>
+                    <span class="loading-indicator" style="display: none;">Sending...</span>
+                </button>
+            </form>
+        </footer>
+    </main>
+
+    <script type="text/javascript" src="/eel.js"></script>
+    <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', () => {
+            const messageArea = document.getElementById('message-area');
+            const chatForm = document.getElementById('chat-form');
+            const userInput = document.getElementById('userInput');
+            const sendBtn = document.getElementById('sendBtn');
+            const sendText = sendBtn.querySelector('.send-text');
+            const loadingIndicator = sendBtn.querySelector('.loading-indicator');
+
+            function addMessageToUI(text, senderType) {
+                const messageDiv = document.createElement('div');
+                messageDiv.classList.add('message', senderType);
+                
+                // Using textContent is safer against XSS than innerHTML if text is purely text
+                messageDiv.textContent = text; 
+                // If you wanted to show "You: " or "Agent: " prefix, you could do:
+                // messageDiv.textContent = (senderType === 'user' ? 'You: ' : 'Agent: ') + text;
+                // Or use a separate element for the prefix as in previous CSS.
+
+                messageArea.appendChild(messageDiv);
+                messageArea.scrollTop = messageArea.scrollHeight; // Auto-scroll
+            }
+
+            function toggleLoadingState(isLoading) {
+                if (isLoading) {
+                    sendBtn.disabled = true;
+                    if(sendText) sendText.style.display = 'none';
+                    if(loadingIndicator) loadingIndicator.style.display = 'inline';
+                } else {
+                    sendBtn.disabled = false;
+                    if(sendText) sendText.style.display = 'inline';
+                    if(loadingIndicator) loadingIndicator.style.display = 'none';
+                    userInput.focus(); // Re-focus input
+                }
+            }
+
+            async function handleSendMessage(event) {
+                if(event) event.preventDefault(); // Prevent form submission if it's a form
+
+                const messageText = userInput.value.trim();
+                if (!messageText) return;
+
+                addMessageToUI(messageText, 'user');
+                userInput.value = ''; // Clear input
+                toggleLoadingState(true);
+
+                try {
+                    // Eel expose'd functions return a promise-like structure
+                    // that needs to be called again to get the actual promise
+                    const response = await eel.process_input(messageText)(); 
+                    
+                    if (response !== null && response !== undefined) {
+                        addMessageToUI(String(response), 'agent');
+                    } else {
+                        addMessageToUI("Agent returned no explicit message.", 'agent');
+                    }
+                } catch (error) {
+                    console.error('Eel call failed:', error);
+                    addMessageToUI('Error: Could not reach agent. Check console.', 'agent');
+                } finally {
+                    toggleLoadingState(false);
+                }
+            }
+
+            if (chatForm) {
+                chatForm.addEventListener('submit', handleSendMessage);
+            } else { // Fallback for robustness, though form is preferred
+                sendBtn.addEventListener('click', handleSendMessage);
+                userInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault(); 
+                        handleSendMessage(); // Pass no event, or pass 'e' if needed by handler
+                    }
+                });
+            }
+            
+            userInput.focus(); // Initial focus on the input field
+        });
+    </script>
+</body>
+</html>

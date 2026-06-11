@@ -1,0 +1,141 @@
+{
+  "created_at": "2026-06-01 10:40:14",
+  "root": "C:\\Users\\Garrett\\Desktop",
+  "name": "Desktop Cleanup Phase 1 - Codex Plan",
+  "intent": "Clean loose Desktop items while preserving hierarchy, keeping game/performance items local, and blocking business/sensitive items until review.",
+  "rules": [
+    "No permanent deletion; delete candidates go to Desktop/Delete Review.",
+    "Existing folders stay intact until reviewed section-by-section.",
+    "Business/CPR files are blocked until backup confirmation.",
+    "Secrets and identity documents are blocked until explicit review.",
+    "Game/performance folders stay local on the command PC."
+  ],
+  "rows": [
+    {
+      "action": "stage-delete",
+      "source": "C:\\Users\\Garrett\\Desktop\\New Text Document.txt",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Delete Review\\2026-06-01\\C\\Users\\Garrett\\Desktop\\New Text Document.txt",
+      "reason": "Zero-byte loose Desktop file with generic default name. Stage only for Delete Review, not permanent deletion.",
+      "risk": "low",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "stage-delete",
+      "source": "C:\\Users\\Garrett\\Desktop\\New Text Document (2).txt",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Delete Review\\2026-06-01\\C\\Users\\Garrett\\Desktop\\New Text Document (2).txt",
+      "reason": "Zero-byte loose Desktop file with generic default name. Stage only for Delete Review, not permanent deletion.",
+      "risk": "low",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\BASIC_GEMINI.txt",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Tech And AI Notes\\BASIC_GEMINI.txt",
+      "reason": "Loose AI/model note. Move to staging so it can later live under a tech/AI notes archive instead of the Desktop.",
+      "risk": "low",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Homelab Map.url",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Homelab Shortcuts\\Homelab Map.url",
+      "reason": "Loose homelab shortcut. Group with homelab command links rather than mixed with documents.",
+      "risk": "low",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Cover Letter ATS.docx",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Personal Career Review\\Cover Letter ATS.docx",
+      "reason": "Career document sitting loose on Desktop. Stage with resume/career material for review and eventual merge into Resume or NAS personal archive.",
+      "risk": "medium",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Garrett Stephenson Resume_ATS 2026 (3).pdf",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Personal Career Review\\Garrett Stephenson Resume_ATS 2026 (3).pdf",
+      "reason": "Resume document sitting loose on Desktop. Stage with career material for review and eventual merge into Resume or NAS personal archive.",
+      "risk": "medium",
+      "approved": true,
+      "conflict": ""
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\AED Comparison Chart 9 19 23.pdf",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Business Review - Needs Backup Confirmation\\AED Comparison Chart 9 19 23.pdf",
+      "reason": "Likely CPR/business document. Keep blocked until business backup path is confirmed.",
+      "risk": "medium",
+      "approved": false,
+      "conflict": "Needs backup confirmed before business archival movement"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\HSI AED Order Request Form.xlsx",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Business Review - Needs Backup Confirmation\\HSI AED Order Request Form.xlsx",
+      "reason": "Likely CPR/business order form. Keep blocked until business backup path is confirmed.",
+      "risk": "medium",
+      "approved": false,
+      "conflict": "Needs backup confirmed before business archival movement"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\OPERATIONS_PENINSULACPR.txt",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Business Review - Needs Backup Confirmation\\OPERATIONS_PENINSULACPR.txt",
+      "reason": "Likely CPR business operations file. Keep blocked until business backup path is confirmed.",
+      "risk": "medium",
+      "approved": false,
+      "conflict": "Needs backup confirmed before business archival movement"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\ATS_LIFE_INSURANCE_BENEFICIARIES.pdf",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Private Sensitive Review\\ATS_LIFE_INSURANCE_BENEFICIARIES.pdf",
+      "reason": "Sensitive personal/insurance document. Do not auto-move until reviewed.",
+      "risk": "high",
+      "approved": false,
+      "conflict": "Sensitive personal document requires explicit review"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\I-9 Document.pdf",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Private Sensitive Review\\I-9 Document.pdf",
+      "reason": "Sensitive identity/employment document. Do not auto-move until reviewed.",
+      "risk": "high",
+      "approved": false,
+      "conflict": "Sensitive identity document requires explicit review"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Passwords.xlsx",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Security Secrets Review\\Passwords.xlsx",
+      "reason": "Credential-like file. Do not move automatically; handle with security plan/password manager decision.",
+      "risk": "high",
+      "approved": false,
+      "conflict": "Credential file requires explicit security review"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Mount & Blade II Bannerlord.url",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Game Shortcuts Review\\Mount & Blade II Bannerlord.url",
+      "reason": "Game shortcut can be grouped later if you want a cleaner Desktop, but it is not a storage/archive item.",
+      "risk": "low",
+      "approved": false,
+      "conflict": "Optional Desktop shortcut cleanup"
+    },
+    {
+      "action": "organize",
+      "source": "C:\\Users\\Garrett\\Desktop\\Shotgun King The Final Checkmate.url",
+      "dest": "C:\\Users\\Garrett\\Desktop\\Organized Staging - Desktop Phase 1\\Game Shortcuts Review\\Shotgun King The Final Checkmate.url",
+      "reason": "Game shortcut can be grouped later if you want a cleaner Desktop, but it is not a storage/archive item.",
+      "risk": "low",
+      "approved": false,
+      "conflict": "Optional Desktop shortcut cleanup"
+    }
+  ]
+}

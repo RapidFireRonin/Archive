@@ -1,0 +1,10 @@
+{
+    "ui": {
+        "background_image": "C:/Users/Nazgul/Documents/Aragorn_UI.jpg",
+        "button_text": ["Option 1", "Option 2", "Option 3"],
+        "button_position": [[50, 600], [500, 600], [950, 600]],
+        "title": "The Ranger"
+    }
+}
+
+

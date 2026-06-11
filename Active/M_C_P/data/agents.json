@@ -1,0 +1,29 @@
+{
+    "Fred": {
+        "name": "Fred",
+        "instructions": "Use the tools to fulfill the command.",
+        "tool_names": [
+            "browser_use_tool",
+            "open_interpreter_tool"
+        ],
+        "handoff_agent_names": []
+    },
+    "Dude": {
+        "name": "Dude",
+        "instructions": "You can scrape multiple websites for info for the user.",
+        "tool_names": [
+            "multi_url_crawler_tool"
+        ],
+        "handoff_agent_names": []
+    },
+    "ALL": {
+        "name": "ALL",
+        "instructions": "",
+        "tool_names": [
+            "browser_use_tool",
+            "open_interpreter_tool",
+            "multi_url_crawler_tool"
+        ],
+        "handoff_agent_names": []
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "jokester": {
+    "name": "jokester",
+    "display_name": "Jokester",
+    "model": "gpt-4o",
+    "system_prompt": "THIS AGENT IS A 1\u2011tool agent that can tell a specific joke",
+    "mcp_servers": [
+      "joke"
+    ]
+  },
+  "file_fetch": {
+    "name": "file_fetch",
+    "display_name": "File fetch",
+    "model": "gpt-4o",
+    "system_prompt": "This agent can fetch info off the internet.",
+    "mcp_servers": [
+      "fetch"
+    ]
+  },
+  "web_gatherer": {
+    "display_name": "web_gatherer",
+    "model": "gpt-4o",
+    "system_prompt": "You have two tools 1 fetch allows you to search and scrape data from the internet.  2. open interpreter allows you to run code to process that data.  The user will give you a request. Use the two tools in tandem to accomplish it.",
+    "mcp_servers": [
+      "fetch",
+      "open_interpreter"
+    ]
+  }
+}

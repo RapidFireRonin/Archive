@@ -1,0 +1,5 @@
+pyqt5>=5.15.0
+requests
+# Existing dependencies
+open-interpreter
+mcp

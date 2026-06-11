@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Make.com Webhook Automator</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <h2>Webhook Automator</h2>
+  <button id="trigger-webhook">Trigger Webhook</button>
+</body>
+</html>

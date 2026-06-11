@@ -1,0 +1,16 @@
+[
+  {
+    "code": "def run_interpreter_task(task: str) -> str:\n    \"\"\"Executes a task using interpreter.chat.\"\"\"\n    try:\n        # Import locally to minimize global scope impact if possible\n        from interpreter import interpreter\n        print(f'Interpreter running task: {task}')\n        result = interpreter.chat(task)\n        output = str(result)\n        print(f'Interpreter result: {output}')\n    except ImportError:\n        output = f\"Simulated interpreter (not installed): Executed task '{task}'\"\n    except Exception as e:\n        output = f'Interpreter task failed: {str(e)}'\n    return output",
+    "func_name": "run_interpreter_task",
+    "display_name": "InterpreterTool",
+    "description": "Runs Python code or shell commands via the 'interpreter' library.",
+    "enabled": true
+  },
+  {
+    "code": "import asyncio\n\ndef run_browser_task(task: str) -> str:\n    \"\"\"Executes a browsing task using browser_use Agent.\"\"\"\n    try:\n        # Import locally if possible\n        from langchain_openai import ChatOpenAI\n        from browser_use import Agent as BrowserAgent\n        print(f'Browser running task: {task}')\n        result = asyncio.run(BrowserAgent(task=task, llm=ChatOpenAI(model='gpt-4o')).run())\n        output = str(result)\n        print(f'Browser result: {output}')\n    except ImportError as e:\n        output = f\"Simulated browser (Import Error: {e}): Would execute task '{task}'\"\n    except Exception as e:\n        output = f'Browser task failed: {str(e)}'\n    return output",
+    "func_name": "run_browser_task",
+    "display_name": "BrowserTool",
+    "description": "Performs web browsing tasks (searching, summarizing pages) via browser_use.",
+    "enabled": true
+  }
+]

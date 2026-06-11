@@ -1,0 +1,4 @@
+2025-03-10 02:14:26,565 - INFO - 
+LiteLLM completion() model= o3-mini; provider = openai
+2025-03-10 02:14:41,781 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-03-10 02:14:41,787 - INFO - Wrapper: Completed Call, calling success_handler
